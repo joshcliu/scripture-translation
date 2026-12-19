@@ -1,0 +1,34 @@
+{
+  "validation_sha256": "c33dcc7c04f124d28511c8716e8e979d6aef0e3e98d24c5fe3006335468567cf",
+  "checkpoint": "runs/cpt-pilot-01-general/final",
+  "systems": {
+    "base": {
+      "all": {
+        "examples": 50,
+        "tokens": 50000,
+        "nll": 2.083958103027344,
+        "perplexity": 8.036214211070936
+      },
+      "spanish_after_english": {
+        "examples": 329,
+        "tokens": 14087,
+        "nll": 1.229133901124208,
+        "perplexity": 3.418267696042867
+      }
+    },
+    "general": {
+      "all": {
+        "examples": 50,
+        "tokens": 50000,
+        "nll": 1.8639683764648438,
+        "perplexity": 6.4492792247643305
+      },
+      "spanish_after_english": {
+        "examples": 329,
+        "tokens": 14087,
+        "nll": 0.7461949382840745,
+        "perplexity": 2.108960006963904
+      }
+    }
+  }
+}

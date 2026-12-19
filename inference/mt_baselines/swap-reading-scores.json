@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "google_editor": 1,
+    "qwen_editor": 2
+  },
+  "paired_against_editor": {
+    "google_editor": {
+      "corrected": 0,
+      "introduced": 1,
+      "different": 1,
+      "n": 48,
+      "error_change_pp_interval": [
+        0.0,
+        6.25
+      ],
+      "editor_voice_wins": 13,
+      "editor_voice_losses": 17,
+      "voice_ties": 16
+    }
+  }
+}

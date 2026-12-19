@@ -1,0 +1,16 @@
+{
+  "batches": 1475,
+  "batch_verse_ids_sha256": "6d2896c02569349698be7376a319b9c1bc5b0092f229e7b1f5439ec9e1db8032",
+  "token_counts": {
+    "english": {
+      "prompt_tokens": 3571898,
+      "target_tokens_with_eos": 967655,
+      "max_total_tokens": 428
+    },
+    "original": {
+      "prompt_tokens": 7312308,
+      "target_tokens_with_eos": 967655,
+      "max_total_tokens": 1048
+    }
+  }
+}

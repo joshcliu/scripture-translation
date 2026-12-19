@@ -6,10 +6,21 @@ import socket
 import ssl
 import time
 from dataclasses import asdict, dataclass
+from functools import lru_cache
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Callable
 from urllib import error, parse, request
+
+from .bible_books import (
+    CHAPTERS,
+    NEW_TESTAMENT_BOOKS as NEW_TESTAMENT_BOOKS,
+    OLD_TESTAMENT_BOOKS as OLD_TESTAMENT_BOOKS,
+    chapter_reference,
+    normalize_book_name,
+)
+from .file_io import atomic_text
 
 
 ENGLISH_BASE_URL = "https://text.recoveryversion.bible/"
@@ -97,88 +108,16 @@ BOOK_ALIASES = {
     "revelation": ["revelation", "rev"],
 }
 
-OLD_TESTAMENT_BOOKS = [
-    "Genesis",
-    "Exodus",
-    "Leviticus",
-    "Numbers",
-    "Deuteronomy",
-    "Joshua",
-    "Judges",
-    "Ruth",
-    "1Samuel",
-    "2Samuel",
-    "1Kings",
-    "2Kings",
-    "1Chronicles",
-    "2Chronicles",
-    "Ezra",
-    "Nehemiah",
-    "Esther",
-    "Job",
-    "Psalms",
-    "Proverbs",
-    "Ecclesiastes",
-    "SongofSongs",
-    "Isaiah",
-    "Jeremiah",
-    "Lamentations",
-    "Ezekiel",
-    "Daniel",
-    "Hosea",
-    "Joel",
-    "Amos",
-    "Obadiah",
-    "Jonah",
-    "Micah",
-    "Nahum",
-    "Habakkuk",
-    "Zephaniah",
-    "Haggai",
-    "Zechariah",
-    "Malachi",
-]
-
-NEW_TESTAMENT_BOOKS = [
-    "Matthew",
-    "Mark",
-    "Luke",
-    "John",
-    "Acts",
-    "Romans",
-    "1Corinthians",
-    "2Corinthians",
-    "Galatians",
-    "Ephesians",
-    "Philippians",
-    "Colossians",
-    "1Thessalonians",
-    "2Thessalonians",
-    "1Timothy",
-    "2Timothy",
-    "Titus",
-    "Philemon",
-    "Hebrews",
-    "James",
-    "1Peter",
-    "2Peter",
-    "1John",
-    "2John",
-    "3John",
-    "Jude",
-    "Revelation",
-]
-
 INDEX_LINK_RE = re.compile(r'<a[^>]+href="(?P<href>\d{2}_[^"]+_1\.htm)"[^>]*>(?P<label>.*?)</a>', re.IGNORECASE)
-CHAPTER_LINK_RE = re.compile(r'<a href="(?P<href>\d{2}_[^"]+_(?P<chapter>\d+)\.htm)">\d+</a>', re.IGNORECASE)
+CHAPTER_LINK_RE = re.compile(
+    r"""<a\b[^>]*?\bhref=["'](?P<href>\d{2}_[^/"'#]+_(?P<chapter>\d+)\.htm)(?:#[^"']*)?["'][^>]*>\s*(?P<label>\d+)\s*</a>""",
+    re.IGNORECASE,
+)
 TITLE_RE = re.compile(
     r"<title>\s*(?P<title>.*?)\s+(?:Recovery Version|Versi[oó]n Recobro)\s*</title>",
     re.IGNORECASE | re.DOTALL,
 )
-VERSE_RE = re.compile(
-    r'<p[^>]+id="(?P<anchor>[A-Za-z0-9]+?(?P<chapter>\d+)-(?P<verse>\d+))"[^>]*class="verse"[^>]*>(?P<body>.*?)</p>',
-    re.IGNORECASE | re.DOTALL,
-)
+VERSE_ID_RE = re.compile(r"[A-Za-z0-9]+?(\d+)-(\d+)")
 TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
 
@@ -234,10 +173,6 @@ def fetch_text(
     raise RuntimeError(f"Failed to fetch {url} after {attempts} attempts: {last_error}") from last_error
 
 
-def normalize_book_name(book: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "", book.lower())
-
-
 def get_site_base_url(site: str) -> str:
     try:
         return SITE_BASE_URLS[site]
@@ -266,19 +201,33 @@ def get_book_index(fetcher: Fetcher = fetch_text, base_url: str = BASE_URL) -> d
 
 def discover_chapter_urls(book: str, fetcher: Fetcher = fetch_text, base_url: str = BASE_URL) -> list[str]:
     book_links = get_book_index(fetcher=fetcher, base_url=base_url)
-    book_key = _resolve_book_key(book, book_links)
     try:
-        first_chapter_url = book_links[book_key]
+        first_chapter_url = book_links[_resolve_book_key(book, book_links)]
     except KeyError as exc:
-        supported = ", ".join(sorted(book_links))
-        raise ValueError(f"Unknown book '{book}'. Available normalized book keys include: {supported}") from exc
+        # The Spanish index currently lists only the NT. Both sites use the
+        # same canonical chapter filenames for the OT.
+        if base_url != SPANISH_BASE_URL:
+            raise ValueError(f"Book {book!r} is missing from {base_url}") from exc
+        english = get_book_index(fetcher=fetcher, base_url=ENGLISH_BASE_URL)
+        try:
+            filename = english[_resolve_book_key(book, english)].rsplit("/", 1)[1]
+        except KeyError:
+            raise ValueError(f"Unknown book {book!r}") from exc
+        first_chapter_url = parse.urljoin(base_url, filename)
 
+    canonical, _ = chapter_reference(first_chapter_url)
     html = fetcher(first_chapter_url)
-    chapter_matches = CHAPTER_LINK_RE.findall(html)
-    chapter_urls = [parse.urljoin(first_chapter_url, href) for href, _chapter in chapter_matches]
-    if not chapter_urls:
-        chapter_urls = [first_chapter_url]
-    return chapter_urls
+    urls = {1: first_chapter_url}
+    for match in CHAPTER_LINK_RE.finditer(html):
+        url = parse.urljoin(first_chapter_url, match["href"])
+        link_book, chapter = chapter_reference(url)
+        if link_book == canonical and chapter == int(match["label"]):
+            urls[chapter] = url
+    expected = set(range(1, CHAPTERS[canonical] + 1))
+    if urls.keys() != expected:
+        raise ValueError(f"Incomplete chapter navigation for {canonical} at {first_chapter_url}: "
+                         f"missing {sorted(expected - urls.keys())}, unexpected {sorted(urls.keys() - expected)}")
+    return [urls[chapter] for chapter in sorted(urls)]
 
 
 def scrape_book(
@@ -290,9 +239,13 @@ def scrape_book(
     delay_seconds: float = DEFAULT_CHAPTER_DELAY_SECONDS,
     language_code: str = "en",
 ) -> Path:
+    fetcher = lru_cache(maxsize=3)(fetcher)
     chapter_urls = discover_chapter_urls(book=book, fetcher=fetcher, base_url=base_url)
     if chapters is not None:
         allowed = set(chapters)
+        missing = allowed - {_chapter_from_url(url) for url in chapter_urls}
+        if missing:
+            raise ValueError(f"Unknown chapters for {book}: {sorted(missing)}")
         chapter_urls = [url for url in chapter_urls if _chapter_from_url(url) in allowed]
     if not chapter_urls:
         raise ValueError(f"No chapter URLs found for book '{book}' and chapters '{chapters}'")
@@ -305,8 +258,7 @@ def scrape_book(
             time.sleep(delay_seconds)
 
     output = Path(output_path)
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("w", encoding="utf-8") as handle:
+    with atomic_text(output) as handle:
         json.dump([asdict(verse) for verse in verses], handle, ensure_ascii=False, indent=2)
     return output
 
@@ -327,7 +279,7 @@ def scrape_books(
     written_paths: list[Path] = []
     for index, book in enumerate(books):
         output_path = output_root / f"recovery_version_{_slugify_book_name(book)}_{language_code}.json"
-        if skip_existing and output_path.exists():
+        if skip_existing and _complete_cached_book(output_path, book, base_url):
             written_paths.append(output_path)
             print(f"Skipping existing {output_path}")
             continue
@@ -347,20 +299,86 @@ def scrape_books(
     return written_paths
 
 
+def _complete_cached_book(path: Path, book: str, base_url: str) -> bool:
+    if not path.is_file():
+        return False
+    try:
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        seen: dict[int, int] = {}
+        for row in rows:
+            canonical, chapter = chapter_reference(row["source_url"])
+            if (not row["source_url"].startswith(base_url) or canonical != book
+                    or row["id"] != f"{normalize_book_name(book)}_{chapter}_{row['verse']}"
+                    or row["chapter"] != chapter or row["verse"] != seen.get(chapter, 0) + 1
+                    or not row["text"].strip()):
+                return False
+            seen[chapter] = row["verse"]
+        return set(seen) == set(range(1, CHAPTERS[book] + 1))
+    except (KeyError, ValueError, TypeError, AttributeError):
+        return False
+
+
+class _VerseParser(HTMLParser):
+    """Read verse paragraphs in order, omitting the site's leading bold reference."""
+
+    def __init__(self):
+        super().__init__()
+        self.paragraphs: list[tuple[str, str]] = []
+        self.anchor: str | None = None
+        self.parts: list[str] = []
+        self.in_label = False
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "p":
+            if self.anchor is not None:
+                raise ValueError(f"Unclosed verse paragraph {self.anchor}")
+            if "verse" in (attributes.get("class") or "").split():
+                self.anchor = attributes.get("id") or ""
+                self.parts = []
+        elif self.anchor is not None:
+            if tag == "b" and not "".join(self.parts).strip():
+                self.in_label = True
+            if tag == "br":
+                self.parts.append(" ")
+
+    def handle_endtag(self, tag):
+        if self.anchor is None:
+            return
+        if tag == "b":
+            self.in_label = False
+        if tag == "p":
+            self.paragraphs.append((self.anchor, WHITESPACE_RE.sub(" ", "".join(self.parts)).strip()))
+            self.anchor = None
+            self.in_label = False
+
+    def handle_data(self, data):
+        if self.anchor is not None and not self.in_label:
+            self.parts.append(data)
+
+
 def parse_chapter_page(html: str, source_url: str, canonical_book: str | None = None) -> list[VerseRecord]:
     title_match = TITLE_RE.search(html)
     if title_match is None and canonical_book is None:
         raise RuntimeError(f"Could not determine book title from {source_url}")
     book = _clean_text(title_match.group("title")) if title_match is not None else canonical_book or ""
-    canonical_slug = _slugify_book_name(canonical_book or book)
+    canonical, expected_chapter = chapter_reference(source_url)
+    canonical_slug = normalize_book_name(canonical)
+    book = re.sub(r"\s+\d+$", "", book).strip()
     verses: list[VerseRecord] = []
 
-    for match in VERSE_RE.finditer(html):
-        chapter = int(match.group("chapter"))
-        verse = int(match.group("verse"))
-        body = match.group("body")
-        body = re.sub(r"^\s*<b>.*?</b>\s*", "", body, count=1, flags=re.DOTALL)
-        text = _clean_text(body)
+    parser = _VerseParser()
+    parser.feed(html)
+    parser.close()
+    if parser.anchor is not None:
+        raise ValueError(f"Unclosed verse paragraph {parser.anchor} at {source_url}")
+    for anchor, text in parser.paragraphs:
+        match = VERSE_ID_RE.fullmatch(anchor)
+        if not match:
+            raise ValueError(f"Invalid verse anchor {anchor!r} at {source_url}")
+        chapter, verse = map(int, match.groups())
+        if chapter != expected_chapter or verse != len(verses) + 1 or not text:
+            raise ValueError(f"Invalid or out-of-order verse {chapter}:{verse} at {source_url}")
         verses.append(
             VerseRecord(
                 id=f"{canonical_slug}_{chapter}_{verse}",
@@ -395,6 +413,8 @@ def parse_chapter_selection(raw_value: str | None) -> list[int] | None:
             chapters.update(range(start, end + 1))
         else:
             chapters.add(int(item))
+    if not chapters or min(chapters) < 1:
+        raise ValueError(f"Invalid chapter selection {raw_value!r}")
     return sorted(chapters)
 
 

@@ -1,0 +1,330 @@
+{
+  "candidate": {
+    "all": {
+      "passages": 80,
+      "verses": 229,
+      "chrf_pp": 63.615465692217285,
+      "verbatim_verses": 1,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 80,
+      "poetry_break_count_matches": 13,
+      "passages_with_poetry_breaks": 14,
+      "jehova_count_matches": 18,
+      "passages_with_divine_name": 18,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 1,
+          "matches": 1
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 2,
+          "matches": 2
+        }
+      }
+    },
+    "diagnostics": {
+      "names_present": 61,
+      "names_expected": 63,
+      "negative_marker_present": 40,
+      "negative_marker_expected": 40
+    },
+    "OT": {
+      "passages": 40,
+      "verses": 119,
+      "chrf_pp": 65.54035602975978,
+      "verbatim_verses": 1,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 40,
+      "poetry_break_count_matches": 13,
+      "passages_with_poetry_breaks": 14,
+      "jehova_count_matches": 18,
+      "passages_with_divine_name": 18,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 1,
+          "matches": 1
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 0,
+          "matches": 0
+        }
+      }
+    },
+    "NT": {
+      "passages": 40,
+      "verses": 110,
+      "chrf_pp": 61.406934138106195,
+      "verbatim_verses": 0,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 40,
+      "poetry_break_count_matches": 0,
+      "passages_with_poetry_breaks": 0,
+      "jehova_count_matches": 0,
+      "passages_with_divine_name": 0,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 0,
+          "matches": 0
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 2,
+          "matches": 2
+        }
+      }
+    }
+  },
+  "previous": {
+    "all": {
+      "passages": 80,
+      "verses": 229,
+      "chrf_pp": 71.08332864038452,
+      "verbatim_verses": 8,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 80,
+      "poetry_break_count_matches": 13,
+      "passages_with_poetry_breaks": 14,
+      "jehova_count_matches": 18,
+      "passages_with_divine_name": 18,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 1,
+          "matches": 1
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 2,
+          "matches": 2
+        }
+      }
+    },
+    "diagnostics": {
+      "names_present": 62,
+      "names_expected": 63,
+      "negative_marker_present": 40,
+      "negative_marker_expected": 40
+    },
+    "OT": {
+      "passages": 40,
+      "verses": 119,
+      "chrf_pp": 73.81871720650203,
+      "verbatim_verses": 7,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 40,
+      "poetry_break_count_matches": 13,
+      "passages_with_poetry_breaks": 14,
+      "jehova_count_matches": 18,
+      "passages_with_divine_name": 18,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 1,
+          "matches": 1
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 0,
+          "matches": 0
+        }
+      }
+    },
+    "NT": {
+      "passages": 40,
+      "verses": 110,
+      "chrf_pp": 67.934378794872,
+      "verbatim_verses": 1,
+      "verbatim_passages": 0,
+      "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "empty": 0,
+      "token_limit": 0,
+      "verse_line_count_matches": 40,
+      "poetry_break_count_matches": 0,
+      "passages_with_poetry_breaks": 0,
+      "jehova_count_matches": 0,
+      "passages_with_divine_name": 0,
+      "term_presence": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "passages": 0,
+          "matches": 0
+        },
+        "compassions": {
+          "target": "compasiones",
+          "passages": 0,
+          "matches": 0
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "passages": 0,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "passages": 0,
+          "matches": 0
+        },
+        "soulish": {
+          "target": "anímico",
+          "passages": 0,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "passages": 0,
+          "matches": 0
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "passages": 2,
+          "matches": 2
+        }
+      }
+    }
+  }
+}

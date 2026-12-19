@@ -1,0 +1,44 @@
+{
+  "observed/judge": {
+    "caught": 9,
+    "false_alarms": 2,
+    "strict_pair_wins": 7,
+    "pair_ties": 5,
+    "pairs": 12
+  },
+  "observed/word_edits": {
+    "caught": 3,
+    "false_alarms": 2,
+    "strict_pair_wins": 8,
+    "pair_ties": 1,
+    "pairs": 12
+  },
+  "observed/chrf_loss": {
+    "caught": 6,
+    "false_alarms": 1,
+    "strict_pair_wins": 9,
+    "pair_ties": 0,
+    "pairs": 12
+  },
+  "edited/judge": {
+    "caught": 12,
+    "false_alarms": 1,
+    "strict_pair_wins": 11,
+    "pair_ties": 1,
+    "pairs": 12
+  },
+  "edited/word_edits": {
+    "caught": 3,
+    "false_alarms": 3,
+    "strict_pair_wins": 4,
+    "pair_ties": 2,
+    "pairs": 12
+  },
+  "edited/chrf_loss": {
+    "caught": 3,
+    "false_alarms": 6,
+    "strict_pair_wins": 5,
+    "pair_ties": 0,
+    "pairs": 12
+  }
+}

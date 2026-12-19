@@ -1,0 +1,51 @@
+{
+  "collected": "2026-12-10",
+  "source_panel_sha256": "854bc628aa8fdc14918c3093357fb289d7ef37e615fe7c895c627c1de189ddb6",
+  "reading_ids_sha256": "94bb270d8b612ffe63ba8a016315306a8bbd8c45e24c6dd2bad72c2b56f69c65",
+  "source_verses": 96,
+  "source_characters": 12840,
+  "source_language": "en",
+  "target_language": "es",
+  "google": {
+    "product": "Google Translate on the web",
+    "surface": "Text translation",
+    "displayed_model": "Advanced",
+    "unit": "One English verse per input",
+    "gender_variants": {
+      "ephesians_2_1": {
+        "selection": "first displayed",
+        "also_displayed": "Y tú, aunque muerto en tus ofensas y pecados,"
+      }
+    }
+  },
+  "opus": {
+    "repository": "Helsinki-NLP/opus-mt-en-es",
+    "revision": "5bc4493d463cf000c1f0b50f8d56886a392ed4ab",
+    "sha256": {
+      "config.json": "666ad3c2943674b6a789e311d221e44ec23e27f1bd9727930754bf773ec8e464",
+      "generation_config.json": "837839ed0534a27084f9b980fc33f47729052dd89cb26cca7ac830765ed30e49",
+      "pytorch_model.bin": "befce0f620e8e63f83bbb7f0818eb51d541cba28057a7cc14b00466d85c4994c",
+      "source.spm": "4dd547c24816a335e7b0b2e63376a8f1b3cbfc671eda5ab808dd44fdadaa8791",
+      "target.spm": "e236ee6d866b635c0142114f8647f39831f9d92534aa2aad75c942f6a78ad0e3",
+      "tokenizer_config.json": "9859e3f8f73e2f50ab3e5cc2de432645347432956df4772d33209a346dd97f3b",
+      "vocab.json": "257f346d7a6b2ecceafcca8ba05648ce2fd68dfaf105fb0e913dca7198f3f6d5"
+    },
+    "transformers": "5.3.0",
+    "num_beams": 4,
+    "do_sample": false
+  },
+  "gemma": {
+    "model": "gemma-31b",
+    "manifest": "../model_sizes/models.json",
+    "context_per_slot": 4096,
+    "slots": 5,
+    "temperature": 0
+  },
+  "generation_sha256": {
+    "google": "2560ec266d0f857013b858e4623f6febe83c2f601d7721b1b8555a85f02029a4",
+    "opus": "f6c5d13f18ec681ca3cf98c4d4b1fcf868f84e20d207201ed20be6191f50c770",
+    "gemma": "6d47bc40264c2dfd36cc3d292204646a3770174f2a7717530d744b5f952e748b",
+    "swap": "b5b42aecf0c4914e9d4aec962b0701988f11f9116a90dcc1f955964b47980c3b"
+  },
+  "published_spanish_sha256": "70ffa50b6bf266fe8d3bec6c8201fae7042647e103f9f862f67856c2733d6023"
+}

@@ -1,0 +1,2233 @@
+{
+  "verses": 3043,
+  "chapters": 119,
+  "sources": {
+    "draft-english": {
+      "file": "draft-english.jsonl",
+      "sha256": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e",
+      "run": {
+        "version": "recovery-en-es-v1",
+        "name": "runs/aligned-02-english/step-1475",
+        "base_models": [
+          "Qwen/Qwen3-4B-Base"
+        ],
+        "project_checkpoints": [
+          {
+            "train_sha256": "3bab7c9cc16ee62e1170ff51b101b10e5651c9f7241426a1ef170c0d17fab6c4",
+            "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+          }
+        ],
+        "training_record_sha256": "65524c9f7c94d7024585b6d48b887826fff1f200d4192d56b2440a42117a5b60",
+        "retrieval_sha256": [
+          "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a"
+        ],
+        "target_access": "protected-training-only",
+        "prompt_format": "marked",
+        "examples": 2,
+        "original_missing_fallback_to_english": 0,
+        "inputs_sha256": "a9c496b320d028f15a4ef28f1c8045b76075b0afeeae3f421dce7eb33c87c879",
+        "predictions_sha256": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e"
+      },
+      "archive_stop_reasons_before_subsetting": {
+        "eos": 3043
+      }
+    },
+    "draft-original": {
+      "file": "draft-original.jsonl",
+      "sha256": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b",
+      "run": {
+        "version": "recovery-en-es-v1",
+        "name": "runs/aligned-02-original/step-1475",
+        "base_models": [
+          "Qwen/Qwen3-4B-Base"
+        ],
+        "project_checkpoints": [
+          {
+            "train_sha256": "3bab7c9cc16ee62e1170ff51b101b10e5651c9f7241426a1ef170c0d17fab6c4",
+            "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+          }
+        ],
+        "training_record_sha256": "7599ed59547dc9babe9d51426ccabee26ef92fec5a1c8734a1242fc720029836",
+        "retrieval_sha256": [
+          "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a"
+        ],
+        "target_access": "protected-training-only",
+        "prompt_format": "marked-original",
+        "examples": 2,
+        "original_missing_fallback_to_english": 42,
+        "inputs_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+        "predictions_sha256": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b"
+      },
+      "archive_stop_reasons_before_subsetting": {
+        "eos": 3043
+      }
+    },
+    "edited-english": {
+      "file": "edited-english.jsonl",
+      "sha256": "ce817a277379a9fc22c8e52f6de007eb23cecd8b73f4d6b602aeec55245917f5",
+      "run": {
+        "name": "Gemma revision of english-trained Qwen",
+        "shard_settings": [
+          {
+            "input_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+            "training_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+            "model": {
+              "tier": "large",
+              "repo": "ggml-org/gemma-4-31B-it-GGUF",
+              "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+              "file": "gemma-4-31B-it-Q8_0.gguf",
+              "sha256": "fcd52cebacb165a98df5abe6fb70dbf076835f4a06e064ffb33dd739b8835c9c"
+            },
+            "drafts": {
+              "draft-english": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e",
+              "draft-original": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b"
+            },
+            "seed": 61206,
+            "temperature": 0,
+            "examples": 12,
+            "slots": 5,
+            "context_per_slot": 4096,
+            "prompt_function_sha256": "f6a1522c8cb3f7e38702bcd41d0d240a300313d8afaa74f61afcc66a92fe553c",
+            "shard": 0,
+            "shards": 2
+          },
+          {
+            "input_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+            "training_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+            "model": {
+              "tier": "large",
+              "repo": "ggml-org/gemma-4-31B-it-GGUF",
+              "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+              "file": "gemma-4-31B-it-Q8_0.gguf",
+              "sha256": "fcd52cebacb165a98df5abe6fb70dbf076835f4a06e064ffb33dd739b8835c9c"
+            },
+            "drafts": {
+              "draft-english": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e",
+              "draft-original": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b"
+            },
+            "seed": 61206,
+            "temperature": 0,
+            "examples": 12,
+            "slots": 5,
+            "context_per_slot": 4096,
+            "prompt_function_sha256": "f6a1522c8cb3f7e38702bcd41d0d240a300313d8afaa74f61afcc66a92fe553c",
+            "shard": 1,
+            "shards": 2
+          }
+        ],
+        "original_available": 3001,
+        "verses": 3043,
+        "predictions_sha256": "ce817a277379a9fc22c8e52f6de007eb23cecd8b73f4d6b602aeec55245917f5"
+      },
+      "archive_stop_reasons_before_subsetting": {
+        "stop": 3043
+      }
+    },
+    "edited-original": {
+      "file": "edited-original.jsonl",
+      "sha256": "783b7b1686b6ab77e2881c955539a2e7f4969b664696bfe6af1909f6f5df19bd",
+      "run": {
+        "name": "Gemma revision of original-trained Qwen",
+        "shard_settings": [
+          {
+            "input_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+            "training_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+            "model": {
+              "tier": "large",
+              "repo": "ggml-org/gemma-4-31B-it-GGUF",
+              "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+              "file": "gemma-4-31B-it-Q8_0.gguf",
+              "sha256": "fcd52cebacb165a98df5abe6fb70dbf076835f4a06e064ffb33dd739b8835c9c"
+            },
+            "drafts": {
+              "draft-english": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e",
+              "draft-original": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b"
+            },
+            "seed": 61206,
+            "temperature": 0,
+            "examples": 12,
+            "slots": 5,
+            "context_per_slot": 4096,
+            "prompt_function_sha256": "f6a1522c8cb3f7e38702bcd41d0d240a300313d8afaa74f61afcc66a92fe553c",
+            "shard": 0,
+            "shards": 2
+          },
+          {
+            "input_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+            "training_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+            "model": {
+              "tier": "large",
+              "repo": "ggml-org/gemma-4-31B-it-GGUF",
+              "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+              "file": "gemma-4-31B-it-Q8_0.gguf",
+              "sha256": "fcd52cebacb165a98df5abe6fb70dbf076835f4a06e064ffb33dd739b8835c9c"
+            },
+            "drafts": {
+              "draft-english": "8ca96754be98b2f010b198d5159237157fc2cf264475f4a0d8e55dfc106f8c2e",
+              "draft-original": "11366237db52a462a5417d23e4df9df1cb05017db0719e132def56a085caf77b"
+            },
+            "seed": 61206,
+            "temperature": 0,
+            "examples": 12,
+            "slots": 5,
+            "context_per_slot": 4096,
+            "prompt_function_sha256": "f6a1522c8cb3f7e38702bcd41d0d240a300313d8afaa74f61afcc66a92fe553c",
+            "shard": 1,
+            "shards": 2
+          }
+        ],
+        "original_available": 3001,
+        "verses": 3043,
+        "predictions_sha256": "783b7b1686b6ab77e2881c955539a2e7f4969b664696bfe6af1909f6f5df19bd"
+      },
+      "archive_stop_reasons_before_subsetting": {
+        "stop": 3043
+      }
+    },
+    "google": {
+      "file": "google.jsonl",
+      "sha256": "c0b6d956840f45628f5365a907d273693fc1aefc6ecbadb2180f6eb33a965ee2",
+      "run": {
+        "name": "Google Translate via Google Sheets",
+        "formula": "GOOGLETRANSLATE(english_cell,\"en\",\"es\")",
+        "source_unit": "one verse per formula",
+        "sheet": "1onzdMRBzGX260-3podq_Dp7m2zfLDZ8kDQlljABzDlU",
+        "verses": 3043,
+        "languages": [
+          "en",
+          "es"
+        ],
+        "model_revision": null,
+        "collected": "2026-12-10",
+        "predictions_sha256": "c0b6d956840f45628f5365a907d273693fc1aefc6ecbadb2180f6eb33a965ee2",
+        "source_bundle_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+        "sheet_range": "Verses!D6:D3048",
+        "input_characters": 407773,
+        "collection": "Native Sheets CSV export with all English sources and IDs checked against the frozen development bundle",
+        "csv_sha256": "07dc9f1847b78dfaecd31f7e901b4b91bb0650dc24a52299f33cc55f01d8b636"
+      },
+      "archive_stop_reasons_before_subsetting": {}
+    }
+  },
+  "systems": {
+    "draft-english": {
+      "balanced_chrf": 69.55405180988531,
+      "corpus_chrf": 71.43643270976774,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "verses": 3043,
+      "chapters": 119,
+      "verbatim": 71,
+      "empty": 0,
+      "edition_terms": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "eligible_verses": 20,
+          "matches": 20
+        },
+        "compassions": {
+          "target": "compasiones",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "soulish": {
+          "target": "anímico",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "age": {
+          "target": "siglo",
+          "eligible_verses": 4,
+          "matches": 4
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "eligible_verses": 8,
+          "matches": 8
+        }
+      },
+      "poetry_breaks": {
+        "eligible_verses": 781,
+        "matching_counts": 769
+      },
+      "sections": {
+        "Law": {
+          "chapters": 19,
+          "verses": 596,
+          "mean_chapter_chrf": 73.23980948450593
+        },
+        "History": {
+          "chapters": 25,
+          "verses": 637,
+          "mean_chapter_chrf": 73.63119065628628
+        },
+        "Poetry and Wisdom": {
+          "chapters": 22,
+          "verses": 390,
+          "mean_chapter_chrf": 71.18252979000485
+        },
+        "Prophets": {
+          "chapters": 27,
+          "verses": 602,
+          "mean_chapter_chrf": 71.21941479717898
+        },
+        "Gospels": {
+          "chapters": 12,
+          "verses": 477,
+          "mean_chapter_chrf": 72.0674492905861
+        },
+        "Acts": {
+          "chapters": 4,
+          "verses": 151,
+          "mean_chapter_chrf": 61.833551626121235
+        },
+        "Romans to Philemon": {
+          "chapters": 4,
+          "verses": 85,
+          "mean_chapter_chrf": 62.939035558420095
+        },
+        "Hebrews to Revelation": {
+          "chapters": 6,
+          "verses": 105,
+          "mean_chapter_chrf": 70.31943327597895
+        }
+      },
+      "books": {
+        "1chronicles": {
+          "chapters": 1,
+          "mean_chapter_chrf": 77.40519278077049
+        },
+        "1corinthians": {
+          "chapters": 3,
+          "mean_chapter_chrf": 63.165362328242324
+        },
+        "1john": {
+          "chapters": 1,
+          "mean_chapter_chrf": 76.87564590060735
+        },
+        "1kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 71.88197069981749
+        },
+        "1samuel": {
+          "chapters": 5,
+          "mean_chapter_chrf": 70.24124296641885
+        },
+        "2chronicles": {
+          "chapters": 4,
+          "mean_chapter_chrf": 79.6758424284982
+        },
+        "2kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 74.18203524054962
+        },
+        "2samuel": {
+          "chapters": 3,
+          "mean_chapter_chrf": 75.99564602249293
+        },
+        "acts": {
+          "chapters": 4,
+          "mean_chapter_chrf": 61.833551626121235
+        },
+        "amos": {
+          "chapters": 2,
+          "mean_chapter_chrf": 73.44548024165366
+        },
+        "daniel": {
+          "chapters": 1,
+          "mean_chapter_chrf": 69.04722647725386
+        },
+        "deuteronomy": {
+          "chapters": 9,
+          "mean_chapter_chrf": 71.83432709939747
+        },
+        "ecclesiastes": {
+          "chapters": 2,
+          "mean_chapter_chrf": 67.85247992405617
+        },
+        "esther": {
+          "chapters": 1,
+          "mean_chapter_chrf": 66.8929550696313
+        },
+        "exodus": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.52987697736057
+        },
+        "ezekiel": {
+          "chapters": 2,
+          "mean_chapter_chrf": 72.56477752284366
+        },
+        "genesis": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.07096187020632
+        },
+        "haggai": {
+          "chapters": 1,
+          "mean_chapter_chrf": 75.97278111276636
+        },
+        "hebrews": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.77642752833058
+        },
+        "hosea": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.35700089234398
+        },
+        "isaiah": {
+          "chapters": 9,
+          "mean_chapter_chrf": 68.76565237887093
+        },
+        "james": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.832058766490206
+        },
+        "jeremiah": {
+          "chapters": 5,
+          "mean_chapter_chrf": 76.64735801800519
+        },
+        "job": {
+          "chapters": 4,
+          "mean_chapter_chrf": 62.532285944803796
+        },
+        "john": {
+          "chapters": 5,
+          "mean_chapter_chrf": 71.78355833347523
+        },
+        "jonah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 67.05415608704803
+        },
+        "joshua": {
+          "chapters": 2,
+          "mean_chapter_chrf": 77.01629092757764
+        },
+        "lamentations": {
+          "chapters": 3,
+          "mean_chapter_chrf": 69.47337669515898
+        },
+        "leviticus": {
+          "chapters": 1,
+          "mean_chapter_chrf": 79.08807745491539
+        },
+        "malachi": {
+          "chapters": 1,
+          "mean_chapter_chrf": 73.95072915017208
+        },
+        "mark": {
+          "chapters": 2,
+          "mean_chapter_chrf": 72.37112747550066
+        },
+        "matthew": {
+          "chapters": 5,
+          "mean_chapter_chrf": 72.22986897373113
+        },
+        "numbers": {
+          "chapters": 1,
+          "mean_chapter_chrf": 79.55600346585229
+        },
+        "proverbs": {
+          "chapters": 1,
+          "mean_chapter_chrf": 66.61282456361515
+        },
+        "psalms": {
+          "chapters": 15,
+          "mean_chapter_chrf": 74.23791514594426
+        },
+        "revelation": {
+          "chapters": 3,
+          "mean_chapter_chrf": 72.47748915348186
+        },
+        "romans": {
+          "chapters": 1,
+          "mean_chapter_chrf": 62.260055248953414
+        },
+        "ruth": {
+          "chapters": 1,
+          "mean_chapter_chrf": 60.296490326565646
+        },
+        "zephaniah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.97399868991249
+        }
+      },
+      "chapter_chrf": {
+        "genesis_5": 87.14641191204812,
+        "genesis_27": 64.47218266879332,
+        "genesis_32": 71.62209181616925,
+        "genesis_45": 69.04316108381458,
+        "exodus_11": 73.5130313796235,
+        "exodus_12": 73.19624762368508,
+        "exodus_15": 75.4157441866717,
+        "exodus_18": 71.994484719462,
+        "leviticus_1": 79.08807745491539,
+        "numbers_32": 79.55600346585229,
+        "deuteronomy_1": 73.3366552501638,
+        "deuteronomy_3": 77.31990073177624,
+        "deuteronomy_7": 69.23604609533417,
+        "deuteronomy_12": 69.99369473441305,
+        "deuteronomy_20": 71.00933226001031,
+        "deuteronomy_24": 64.03078339837332,
+        "deuteronomy_28": 69.03670945506454,
+        "deuteronomy_29": 75.68025493053446,
+        "deuteronomy_34": 76.86556703890737,
+        "joshua_5": 76.04332288272026,
+        "joshua_24": 77.98925897243501,
+        "ruth_3": 60.296490326565646,
+        "1samuel_1": 70.94838145154912,
+        "1samuel_6": 71.74110517594362,
+        "1samuel_8": 69.88686262484177,
+        "1samuel_19": 72.70047449518542,
+        "1samuel_20": 65.92939108457436,
+        "2samuel_4": 74.59952331096099,
+        "2samuel_5": 82.62915887335282,
+        "2samuel_15": 70.75825588316498,
+        "1kings_6": 70.04702565687441,
+        "1kings_9": 77.14013228670245,
+        "1kings_18": 69.70799788366394,
+        "1kings_19": 70.63272697202916,
+        "2kings_1": 73.02142786529477,
+        "2kings_3": 74.98105387028065,
+        "2kings_5": 72.3251796186198,
+        "2kings_10": 76.40047960800327,
+        "1chronicles_27": 77.40519278077049,
+        "2chronicles_7": 79.01325893989407,
+        "2chronicles_12": 83.29913315476946,
+        "2chronicles_16": 74.80583968661688,
+        "2chronicles_36": 81.5851379327124,
+        "esther_7": 66.8929550696313,
+        "job_5": 60.586177557886764,
+        "job_10": 62.031399795523654,
+        "job_14": 65.26978514678376,
+        "job_36": 62.24178127902101,
+        "psalms_4": 82.77985901764396,
+        "psalms_21": 74.47418306454445,
+        "psalms_31": 73.1303656515802,
+        "psalms_32": 69.3573895390674,
+        "psalms_49": 71.10263678223417,
+        "psalms_53": 82.40533932865549,
+        "psalms_74": 77.03271910787083,
+        "psalms_76": 69.50476513914732,
+        "psalms_94": 77.52240286025986,
+        "psalms_97": 72.81807794969572,
+        "psalms_101": 74.07893293858638,
+        "psalms_140": 69.68345472499749,
+        "psalms_141": 69.86208687820854,
+        "psalms_144": 73.95094588923317,
+        "psalms_147": 75.86556831743894,
+        "proverbs_30": 66.61282456361515,
+        "ecclesiastes_1": 66.50655009079829,
+        "ecclesiastes_8": 69.19840975731405,
+        "isaiah_5": 69.03373451000073,
+        "isaiah_21": 67.72277951427392,
+        "isaiah_26": 67.95241169536325,
+        "isaiah_46": 66.29640206921539,
+        "isaiah_47": 69.61474861042291,
+        "isaiah_50": 67.89889528429069,
+        "isaiah_53": 66.64362854178333,
+        "isaiah_59": 74.10051000476928,
+        "isaiah_62": 69.6277611797188,
+        "jeremiah_25": 79.87581379973894,
+        "jeremiah_34": 76.48751065778333,
+        "jeremiah_41": 77.50706633568298,
+        "jeremiah_46": 78.53410783377532,
+        "jeremiah_48": 70.83229146304541,
+        "lamentations_2": 72.4307194748653,
+        "lamentations_3": 67.26839011006736,
+        "lamentations_5": 68.72102050054426,
+        "ezekiel_3": 71.71073915063508,
+        "ezekiel_31": 73.41881589505223,
+        "daniel_3": 69.04722647725386,
+        "hosea_13": 65.35700089234398,
+        "amos_2": 78.8431789490792,
+        "amos_6": 68.04778153422811,
+        "jonah_1": 67.05415608704803,
+        "zephaniah_3": 68.97399868991249,
+        "haggai_1": 75.97278111276636,
+        "malachi_1": 73.95072915017208,
+        "matthew_2": 70.20762352468101,
+        "matthew_9": 74.37210032950361,
+        "matthew_14": 73.23232782080228,
+        "matthew_21": 73.2064443029385,
+        "matthew_28": 70.13084889073026,
+        "mark_3": 71.40925442066646,
+        "mark_8": 73.33300053033484,
+        "john_4": 71.45852235563675,
+        "john_5": 71.21807491824454,
+        "john_8": 68.38018665804937,
+        "john_12": 72.37565362692078,
+        "john_14": 75.48535410852469,
+        "acts_10": 64.32540321296128,
+        "acts_12": 60.88688927066512,
+        "acts_20": 58.51570117833311,
+        "acts_21": 63.60621284252544,
+        "romans_12": 62.260055248953414,
+        "1corinthians_2": 71.11014497238544,
+        "1corinthians_4": 58.53935764768933,
+        "1corinthians_9": 59.8465843646522,
+        "hebrews_2": 63.77642752833058,
+        "james_5": 63.832058766490206,
+        "1john_5": 76.87564590060735,
+        "revelation_4": 76.84452743562746,
+        "revelation_6": 68.88598660369925,
+        "revelation_17": 71.70195342111887
+      }
+    },
+    "draft-original": {
+      "balanced_chrf": 70.53017250067836,
+      "corpus_chrf": 72.34101560544231,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "verses": 3043,
+      "chapters": 119,
+      "verbatim": 73,
+      "empty": 0,
+      "edition_terms": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "eligible_verses": 20,
+          "matches": 19
+        },
+        "compassions": {
+          "target": "compasiones",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "soulish": {
+          "target": "anímico",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "age": {
+          "target": "siglo",
+          "eligible_verses": 4,
+          "matches": 4
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "eligible_verses": 8,
+          "matches": 8
+        }
+      },
+      "poetry_breaks": {
+        "eligible_verses": 781,
+        "matching_counts": 766
+      },
+      "sections": {
+        "Law": {
+          "chapters": 19,
+          "verses": 596,
+          "mean_chapter_chrf": 74.90161427820658
+        },
+        "History": {
+          "chapters": 25,
+          "verses": 637,
+          "mean_chapter_chrf": 73.67455293868463
+        },
+        "Poetry and Wisdom": {
+          "chapters": 22,
+          "verses": 390,
+          "mean_chapter_chrf": 71.3127700336798
+        },
+        "Prophets": {
+          "chapters": 27,
+          "verses": 602,
+          "mean_chapter_chrf": 72.1863988717744
+        },
+        "Gospels": {
+          "chapters": 12,
+          "verses": 477,
+          "mean_chapter_chrf": 73.04222416282803
+        },
+        "Acts": {
+          "chapters": 4,
+          "verses": 151,
+          "mean_chapter_chrf": 63.67748737366414
+        },
+        "Romans to Philemon": {
+          "chapters": 4,
+          "verses": 85,
+          "mean_chapter_chrf": 64.66916523653767
+        },
+        "Hebrews to Revelation": {
+          "chapters": 6,
+          "verses": 105,
+          "mean_chapter_chrf": 70.77716711005168
+        }
+      },
+      "books": {
+        "1chronicles": {
+          "chapters": 1,
+          "mean_chapter_chrf": 77.11368283754734
+        },
+        "1corinthians": {
+          "chapters": 3,
+          "mean_chapter_chrf": 64.55181071642401
+        },
+        "1john": {
+          "chapters": 1,
+          "mean_chapter_chrf": 77.97621877872291
+        },
+        "1kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 72.16845493155424
+        },
+        "1samuel": {
+          "chapters": 5,
+          "mean_chapter_chrf": 70.11389894992789
+        },
+        "2chronicles": {
+          "chapters": 4,
+          "mean_chapter_chrf": 80.12568224943924
+        },
+        "2kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 74.24435936829748
+        },
+        "2samuel": {
+          "chapters": 3,
+          "mean_chapter_chrf": 75.1477788621007
+        },
+        "acts": {
+          "chapters": 4,
+          "mean_chapter_chrf": 63.67748737366414
+        },
+        "amos": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.69596247780967
+        },
+        "daniel": {
+          "chapters": 1,
+          "mean_chapter_chrf": 69.36202437888662
+        },
+        "deuteronomy": {
+          "chapters": 9,
+          "mean_chapter_chrf": 74.9450433943441
+        },
+        "ecclesiastes": {
+          "chapters": 2,
+          "mean_chapter_chrf": 67.2476766964632
+        },
+        "esther": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.8592672831642
+        },
+        "exodus": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.73686862068655
+        },
+        "ezekiel": {
+          "chapters": 2,
+          "mean_chapter_chrf": 72.44072674124223
+        },
+        "genesis": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.44863913479672
+        },
+        "haggai": {
+          "chapters": 1,
+          "mean_chapter_chrf": 77.33311032602404
+        },
+        "hebrews": {
+          "chapters": 1,
+          "mean_chapter_chrf": 62.8365235604784
+        },
+        "hosea": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.92270611088937
+        },
+        "isaiah": {
+          "chapters": 9,
+          "mean_chapter_chrf": 70.07661255657308
+        },
+        "james": {
+          "chapters": 1,
+          "mean_chapter_chrf": 64.70727338528958
+        },
+        "jeremiah": {
+          "chapters": 5,
+          "mean_chapter_chrf": 76.78145972257667
+        },
+        "job": {
+          "chapters": 4,
+          "mean_chapter_chrf": 63.135712144356354
+        },
+        "john": {
+          "chapters": 5,
+          "mean_chapter_chrf": 73.9257843446838
+        },
+        "jonah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 67.73572649743481
+        },
+        "joshua": {
+          "chapters": 2,
+          "mean_chapter_chrf": 77.69525281300146
+        },
+        "lamentations": {
+          "chapters": 3,
+          "mean_chapter_chrf": 70.08280424932182
+        },
+        "leviticus": {
+          "chapters": 1,
+          "mean_chapter_chrf": 78.4486005186569
+        },
+        "malachi": {
+          "chapters": 1,
+          "mean_chapter_chrf": 76.30828252033923
+        },
+        "mark": {
+          "chapters": 2,
+          "mean_chapter_chrf": 71.86012940401955
+        },
+        "matthew": {
+          "chapters": 5,
+          "mean_chapter_chrf": 72.63150188449568
+        },
+        "numbers": {
+          "chapters": 1,
+          "mean_chapter_chrf": 81.43464919623817
+        },
+        "proverbs": {
+          "chapters": 1,
+          "mean_chapter_chrf": 67.02862824380314
+        },
+        "psalms": {
+          "chapters": 15,
+          "mean_chapter_chrf": 74.32094070178671
+        },
+        "revelation": {
+          "chapters": 3,
+          "mean_chapter_chrf": 73.04766231193973
+        },
+        "romans": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.02122879687863
+        },
+        "ruth": {
+          "chapters": 1,
+          "mean_chapter_chrf": 61.33355018729593
+        },
+        "zephaniah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.25231689622444
+        }
+      },
+      "chapter_chrf": {
+        "genesis_5": 86.88548282677024,
+        "genesis_27": 64.7479479135898,
+        "genesis_32": 70.88822317503427,
+        "genesis_45": 71.27290262379256,
+        "exodus_11": 74.19374056907219,
+        "exodus_12": 73.62071341035647,
+        "exodus_15": 76.01080196927813,
+        "exodus_18": 71.12221853403943,
+        "leviticus_1": 78.4486005186569,
+        "numbers_32": 81.43464919623817,
+        "deuteronomy_1": 75.36653304963328,
+        "deuteronomy_3": 78.57115847183711,
+        "deuteronomy_7": 74.17624637430114,
+        "deuteronomy_12": 77.5011598979498,
+        "deuteronomy_20": 73.93069560707069,
+        "deuteronomy_24": 66.2020907367106,
+        "deuteronomy_28": 74.02489530299125,
+        "deuteronomy_29": 78.32521167165939,
+        "deuteronomy_34": 76.40739943694366,
+        "joshua_5": 76.7926884591454,
+        "joshua_24": 78.59781716685752,
+        "ruth_3": 61.33355018729593,
+        "1samuel_1": 69.1393709685863,
+        "1samuel_6": 72.4565002127091,
+        "1samuel_8": 71.48168572740657,
+        "1samuel_19": 72.35929179912158,
+        "1samuel_20": 65.1326460418159,
+        "2samuel_4": 74.1054882211629,
+        "2samuel_5": 80.54817520264747,
+        "2samuel_15": 70.78967316249171,
+        "1kings_6": 69.52960566385389,
+        "1kings_9": 77.87931538890842,
+        "1kings_18": 69.96748988794047,
+        "1kings_19": 71.2974087855142,
+        "2kings_1": 74.53583300238455,
+        "2kings_3": 75.21919605294097,
+        "2kings_5": 71.80556885844486,
+        "2kings_10": 75.41683955941956,
+        "1chronicles_27": 77.11368283754734,
+        "2chronicles_7": 79.38795108995517,
+        "2chronicles_12": 82.74549585145274,
+        "2chronicles_16": 76.37075051597076,
+        "2chronicles_36": 81.9985315403783,
+        "esther_7": 65.8592672831642,
+        "job_5": 62.02134207976447,
+        "job_10": 62.69220136933391,
+        "job_14": 64.14289148502623,
+        "job_36": 63.68641364330081,
+        "psalms_4": 83.04442380049011,
+        "psalms_21": 74.04251364254301,
+        "psalms_31": 71.5483929626889,
+        "psalms_32": 68.9849815414834,
+        "psalms_49": 70.12112813931718,
+        "psalms_53": 79.39862840861245,
+        "psalms_74": 77.70150148818124,
+        "psalms_76": 67.59343256498789,
+        "psalms_94": 76.15790101319807,
+        "psalms_97": 76.85973689815687,
+        "psalms_101": 73.71940025735209,
+        "psalms_140": 72.55483126921933,
+        "psalms_141": 69.93936590655547,
+        "psalms_144": 75.02196296574427,
+        "psalms_147": 78.1259096682703,
+        "proverbs_30": 67.02862824380314,
+        "ecclesiastes_1": 68.71708157512347,
+        "ecclesiastes_8": 65.77827181780293,
+        "isaiah_5": 71.18029250020676,
+        "isaiah_21": 70.91013562281749,
+        "isaiah_26": 70.53817246494827,
+        "isaiah_46": 67.12535258508011,
+        "isaiah_47": 69.72990759400273,
+        "isaiah_50": 70.74923721791426,
+        "isaiah_53": 67.39129554203504,
+        "isaiah_59": 72.4563046054906,
+        "isaiah_62": 70.60881487666254,
+        "jeremiah_25": 79.94657314895903,
+        "jeremiah_34": 77.68838678015315,
+        "jeremiah_41": 76.58684953390826,
+        "jeremiah_46": 78.73842068187005,
+        "jeremiah_48": 70.94706846799288,
+        "lamentations_2": 73.51585504830804,
+        "lamentations_3": 67.86487770681528,
+        "lamentations_5": 68.86767999284216,
+        "ezekiel_3": 70.95993235681426,
+        "ezekiel_31": 73.9215211256702,
+        "daniel_3": 69.36202437888662,
+        "hosea_13": 65.92270611088937,
+        "amos_2": 80.3410869110919,
+        "amos_6": 71.05083804452742,
+        "jonah_1": 67.73572649743481,
+        "zephaniah_3": 71.25231689622444,
+        "haggai_1": 77.33311032602404,
+        "malachi_1": 76.30828252033923,
+        "matthew_2": 72.67382548439146,
+        "matthew_9": 73.56069723166725,
+        "matthew_14": 73.30063978679264,
+        "matthew_21": 74.61324316687595,
+        "matthew_28": 69.00910375275112,
+        "mark_3": 70.55482034412016,
+        "mark_8": 73.16543846391893,
+        "john_4": 72.8694399416911,
+        "john_5": 73.19945437708814,
+        "john_8": 71.20557748907834,
+        "john_12": 75.53990881507208,
+        "john_14": 76.81454110048934,
+        "acts_10": 65.17561450987967,
+        "acts_12": 64.85923549073107,
+        "acts_20": 59.926107550195795,
+        "acts_21": 64.74899194385004,
+        "romans_12": 65.02122879687863,
+        "1corinthians_2": 71.88435320817072,
+        "1corinthians_4": 60.23291229875255,
+        "1corinthians_9": 61.538166642348756,
+        "hebrews_2": 62.8365235604784,
+        "james_5": 64.70727338528958,
+        "1john_5": 77.97621877872291,
+        "revelation_4": 76.88683254651214,
+        "revelation_6": 69.83095753123429,
+        "revelation_17": 72.42519685807277
+      }
+    },
+    "edited-english": {
+      "balanced_chrf": 72.32340619936599,
+      "corpus_chrf": 73.70938990753035,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "verses": 3043,
+      "chapters": 119,
+      "verbatim": 85,
+      "empty": 0,
+      "edition_terms": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "eligible_verses": 20,
+          "matches": 20
+        },
+        "compassions": {
+          "target": "compasiones",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "soulish": {
+          "target": "anímico",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "age": {
+          "target": "siglo",
+          "eligible_verses": 4,
+          "matches": 4
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "eligible_verses": 8,
+          "matches": 8
+        }
+      },
+      "poetry_breaks": {
+        "eligible_verses": 781,
+        "matching_counts": 772
+      },
+      "sections": {
+        "Law": {
+          "chapters": 19,
+          "verses": 596,
+          "mean_chapter_chrf": 74.85523241659732
+        },
+        "History": {
+          "chapters": 25,
+          "verses": 637,
+          "mean_chapter_chrf": 75.44038441823659
+        },
+        "Poetry and Wisdom": {
+          "chapters": 22,
+          "verses": 390,
+          "mean_chapter_chrf": 73.82011563768607
+        },
+        "Prophets": {
+          "chapters": 27,
+          "verses": 602,
+          "mean_chapter_chrf": 73.44049891261128
+        },
+        "Gospels": {
+          "chapters": 12,
+          "verses": 477,
+          "mean_chapter_chrf": 74.23841994697932
+        },
+        "Acts": {
+          "chapters": 4,
+          "verses": 151,
+          "mean_chapter_chrf": 65.54133476788792
+        },
+        "Romans to Philemon": {
+          "chapters": 4,
+          "verses": 85,
+          "mean_chapter_chrf": 67.83657016399358
+        },
+        "Hebrews to Revelation": {
+          "chapters": 6,
+          "verses": 105,
+          "mean_chapter_chrf": 73.41469333093583
+        }
+      },
+      "books": {
+        "1chronicles": {
+          "chapters": 1,
+          "mean_chapter_chrf": 76.23076849402162
+        },
+        "1corinthians": {
+          "chapters": 3,
+          "mean_chapter_chrf": 66.59680976024856
+        },
+        "1john": {
+          "chapters": 1,
+          "mean_chapter_chrf": 79.32980686353429
+        },
+        "1kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 74.20421237600868
+        },
+        "1samuel": {
+          "chapters": 5,
+          "mean_chapter_chrf": 72.12354633494458
+        },
+        "2chronicles": {
+          "chapters": 4,
+          "mean_chapter_chrf": 81.04339162192008
+        },
+        "2kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 75.14090485038336
+        },
+        "2samuel": {
+          "chapters": 3,
+          "mean_chapter_chrf": 78.20814567978555
+        },
+        "acts": {
+          "chapters": 4,
+          "mean_chapter_chrf": 65.54133476788792
+        },
+        "amos": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.00593796235934
+        },
+        "daniel": {
+          "chapters": 1,
+          "mean_chapter_chrf": 74.79961486302398
+        },
+        "deuteronomy": {
+          "chapters": 9,
+          "mean_chapter_chrf": 73.98772531087447
+        },
+        "ecclesiastes": {
+          "chapters": 2,
+          "mean_chapter_chrf": 69.95661692801013
+        },
+        "esther": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.06762887722088
+        },
+        "exodus": {
+          "chapters": 4,
+          "mean_chapter_chrf": 75.44713185844819
+        },
+        "ezekiel": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.08414874731702
+        },
+        "genesis": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.45272351960637
+        },
+        "haggai": {
+          "chapters": 1,
+          "mean_chapter_chrf": 81.13263649161411
+        },
+        "hebrews": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.90154807959487
+        },
+        "hosea": {
+          "chapters": 1,
+          "mean_chapter_chrf": 67.98990474690628
+        },
+        "isaiah": {
+          "chapters": 9,
+          "mean_chapter_chrf": 71.26744406874577
+        },
+        "james": {
+          "chapters": 1,
+          "mean_chapter_chrf": 70.7308560899421
+        },
+        "jeremiah": {
+          "chapters": 5,
+          "mean_chapter_chrf": 77.84888924774297
+        },
+        "job": {
+          "chapters": 4,
+          "mean_chapter_chrf": 66.00043782812291
+        },
+        "john": {
+          "chapters": 5,
+          "mean_chapter_chrf": 73.9650185121804
+        },
+        "jonah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.20640606058728
+        },
+        "joshua": {
+          "chapters": 2,
+          "mean_chapter_chrf": 79.09230853194572
+        },
+        "lamentations": {
+          "chapters": 3,
+          "mean_chapter_chrf": 71.22220309708393
+        },
+        "leviticus": {
+          "chapters": 1,
+          "mean_chapter_chrf": 80.10418353859356
+        },
+        "malachi": {
+          "chapters": 1,
+          "mean_chapter_chrf": 75.35637417555802
+        },
+        "mark": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.27777534729495
+        },
+        "matthew": {
+          "chapters": 5,
+          "mean_chapter_chrf": 74.09607922165202
+        },
+        "numbers": {
+          "chapters": 1,
+          "mean_chapter_chrf": 80.656283066667
+        },
+        "proverbs": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.98797501971127
+        },
+        "psalms": {
+          "chapters": 15,
+          "mean_chapter_chrf": 76.7426389227247
+        },
+        "revelation": {
+          "chapters": 3,
+          "mean_chapter_chrf": 74.84198298418124
+        },
+        "romans": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.55585137522864
+        },
+        "ruth": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.73039191345284
+        },
+        "zephaniah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 70.91030873478337
+        }
+      },
+      "chapter_chrf": {
+        "genesis_5": 82.31125405063655,
+        "genesis_27": 65.16826531833176,
+        "genesis_32": 73.43163703730747,
+        "genesis_45": 72.89973767214968,
+        "exodus_11": 74.35368097178674,
+        "exodus_12": 75.4522633286517,
+        "exodus_15": 78.01854092746103,
+        "exodus_18": 73.96404220589329,
+        "leviticus_1": 80.10418353859356,
+        "numbers_32": 80.656283066667,
+        "deuteronomy_1": 75.40242276562675,
+        "deuteronomy_3": 80.91335254983953,
+        "deuteronomy_7": 70.04647299196037,
+        "deuteronomy_12": 73.31610818734957,
+        "deuteronomy_20": 73.89870753684085,
+        "deuteronomy_24": 67.36206137003488,
+        "deuteronomy_28": 72.37440593903163,
+        "deuteronomy_29": 76.85629204870362,
+        "deuteronomy_34": 75.719704408483,
+        "joshua_5": 78.85381000585998,
+        "joshua_24": 79.33080705803145,
+        "ruth_3": 63.73039191345284,
+        "1samuel_1": 72.51954694291949,
+        "1samuel_6": 74.02575040007821,
+        "1samuel_8": 70.71821126342269,
+        "1samuel_19": 75.14619993155254,
+        "1samuel_20": 68.20802313674993,
+        "2samuel_4": 76.21285525153868,
+        "2samuel_5": 86.82051094621761,
+        "2samuel_15": 71.59107084160034,
+        "1kings_6": 71.23745832752473,
+        "1kings_9": 78.92196013351325,
+        "1kings_18": 74.11017494780697,
+        "1kings_19": 72.54725609518981,
+        "2kings_1": 74.46329889613152,
+        "2kings_3": 77.35284985356378,
+        "2kings_5": 72.65538738825745,
+        "2kings_10": 76.09208326358072,
+        "1chronicles_27": 76.23076849402162,
+        "2chronicles_7": 80.2360669685453,
+        "2chronicles_12": 83.20532258326622,
+        "2chronicles_16": 79.83875904773117,
+        "2chronicles_36": 80.8934178881376,
+        "esther_7": 71.06762887722088,
+        "job_5": 63.59696476628055,
+        "job_10": 67.22014897147584,
+        "job_14": 68.52243119372841,
+        "job_36": 64.66220638100684,
+        "psalms_4": 83.51813261333993,
+        "psalms_21": 76.64176877525986,
+        "psalms_31": 76.45934488437992,
+        "psalms_32": 72.68386764879776,
+        "psalms_49": 73.02109844152541,
+        "psalms_53": 81.62837916109176,
+        "psalms_74": 79.09302286085124,
+        "psalms_76": 71.99207260232974,
+        "psalms_94": 78.71454410668726,
+        "psalms_97": 78.84116875893721,
+        "psalms_101": 75.67466417699119,
+        "psalms_140": 72.61575648446966,
+        "psalms_141": 71.11312103488295,
+        "psalms_144": 79.57189787674842,
+        "psalms_147": 79.57074441457802,
+        "proverbs_30": 68.98797501971127,
+        "ecclesiastes_1": 69.5067027654323,
+        "ecclesiastes_8": 70.40653109058799,
+        "isaiah_5": 71.98095900509817,
+        "isaiah_21": 69.38561036779925,
+        "isaiah_26": 73.37038765993597,
+        "isaiah_46": 65.925562416903,
+        "isaiah_47": 74.73997179958675,
+        "isaiah_50": 70.1998623659986,
+        "isaiah_53": 68.43994511951853,
+        "isaiah_59": 75.19126054555667,
+        "isaiah_62": 72.17343733831504,
+        "jeremiah_25": 80.26935591649953,
+        "jeremiah_34": 77.27922217718185,
+        "jeremiah_41": 77.85930436266294,
+        "jeremiah_46": 80.7420459559246,
+        "jeremiah_48": 73.09451782644597,
+        "lamentations_2": 73.0584297691951,
+        "lamentations_3": 70.16387954166913,
+        "lamentations_5": 70.44429998038756,
+        "ezekiel_3": 75.39270354415734,
+        "ezekiel_31": 74.77559395047668,
+        "daniel_3": 74.79961486302398,
+        "hosea_13": 67.98990474690628,
+        "amos_2": 80.76206062152373,
+        "amos_6": 69.24981530319495,
+        "jonah_1": 68.20640606058728,
+        "zephaniah_3": 70.91030873478337,
+        "haggai_1": 81.13263649161411,
+        "malachi_1": 75.35637417555802,
+        "matthew_2": 70.57929974964611,
+        "matthew_9": 77.012864284822,
+        "matthew_14": 76.59735777805197,
+        "matthew_21": 76.49370040050928,
+        "matthew_28": 69.7971738952307,
+        "mark_3": 75.18030278229273,
+        "mark_8": 75.37524791229716,
+        "john_4": 72.66799998710341,
+        "john_5": 72.71681841137149,
+        "john_8": 70.70537926371271,
+        "john_12": 75.44576193400547,
+        "john_14": 78.28913296470887,
+        "acts_10": 68.94206367138602,
+        "acts_12": 64.67456210447241,
+        "acts_20": 62.64184917488769,
+        "acts_21": 65.90686412080555,
+        "romans_12": 71.55585137522864,
+        "1corinthians_2": 73.13604256587037,
+        "1corinthians_4": 61.96146326601728,
+        "1corinthians_9": 64.69292344885802,
+        "hebrews_2": 65.90154807959487,
+        "james_5": 70.7308560899421,
+        "1john_5": 79.32980686353429,
+        "revelation_4": 76.87715433301166,
+        "revelation_6": 72.17306221987145,
+        "revelation_17": 75.47573239966063
+      }
+    },
+    "edited-original": {
+      "balanced_chrf": 72.76255416127157,
+      "corpus_chrf": 74.1498736587443,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "verses": 3043,
+      "chapters": 119,
+      "verbatim": 99,
+      "empty": 0,
+      "edition_terms": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "eligible_verses": 20,
+          "matches": 20
+        },
+        "compassions": {
+          "target": "compasiones",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "soulish": {
+          "target": "anímico",
+          "eligible_verses": 1,
+          "matches": 1
+        },
+        "age": {
+          "target": "siglo",
+          "eligible_verses": 4,
+          "matches": 4
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "eligible_verses": 8,
+          "matches": 8
+        }
+      },
+      "poetry_breaks": {
+        "eligible_verses": 781,
+        "matching_counts": 771
+      },
+      "sections": {
+        "Law": {
+          "chapters": 19,
+          "verses": 596,
+          "mean_chapter_chrf": 75.77710261594561
+        },
+        "History": {
+          "chapters": 25,
+          "verses": 637,
+          "mean_chapter_chrf": 75.43694705342344
+        },
+        "Poetry and Wisdom": {
+          "chapters": 22,
+          "verses": 390,
+          "mean_chapter_chrf": 73.83724369347135
+        },
+        "Prophets": {
+          "chapters": 27,
+          "verses": 602,
+          "mean_chapter_chrf": 73.94745497906739
+        },
+        "Gospels": {
+          "chapters": 12,
+          "verses": 477,
+          "mean_chapter_chrf": 74.58696793112446
+        },
+        "Acts": {
+          "chapters": 4,
+          "verses": 151,
+          "mean_chapter_chrf": 65.74679023836546
+        },
+        "Romans to Philemon": {
+          "chapters": 4,
+          "verses": 85,
+          "mean_chapter_chrf": 68.73189071194653
+        },
+        "Hebrews to Revelation": {
+          "chapters": 6,
+          "verses": 105,
+          "mean_chapter_chrf": 74.03603606682834
+        }
+      },
+      "books": {
+        "1chronicles": {
+          "chapters": 1,
+          "mean_chapter_chrf": 76.28109191679565
+        },
+        "1corinthians": {
+          "chapters": 3,
+          "mean_chapter_chrf": 67.92906283336055
+        },
+        "1john": {
+          "chapters": 1,
+          "mean_chapter_chrf": 80.1544735304385
+        },
+        "1kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 74.63555235246007
+        },
+        "1samuel": {
+          "chapters": 5,
+          "mean_chapter_chrf": 71.90331393019108
+        },
+        "2chronicles": {
+          "chapters": 4,
+          "mean_chapter_chrf": 81.38715829263445
+        },
+        "2kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 75.23205268489971
+        },
+        "2samuel": {
+          "chapters": 3,
+          "mean_chapter_chrf": 77.92045454590414
+        },
+        "acts": {
+          "chapters": 4,
+          "mean_chapter_chrf": 65.74679023836546
+        },
+        "amos": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.7534392015094
+        },
+        "daniel": {
+          "chapters": 1,
+          "mean_chapter_chrf": 75.58623261971219
+        },
+        "deuteronomy": {
+          "chapters": 9,
+          "mean_chapter_chrf": 75.25262211975624
+        },
+        "ecclesiastes": {
+          "chapters": 2,
+          "mean_chapter_chrf": 69.9677301798261
+        },
+        "esther": {
+          "chapters": 1,
+          "mean_chapter_chrf": 69.98108869505407
+        },
+        "exodus": {
+          "chapters": 4,
+          "mean_chapter_chrf": 76.34746074916211
+        },
+        "ezekiel": {
+          "chapters": 2,
+          "mean_chapter_chrf": 76.67662357588875
+        },
+        "genesis": {
+          "chapters": 4,
+          "mean_chapter_chrf": 73.9140186408695
+        },
+        "haggai": {
+          "chapters": 1,
+          "mean_chapter_chrf": 81.87929079931902
+        },
+        "hebrews": {
+          "chapters": 1,
+          "mean_chapter_chrf": 65.52975105185241
+        },
+        "hosea": {
+          "chapters": 1,
+          "mean_chapter_chrf": 67.32932787594957
+        },
+        "isaiah": {
+          "chapters": 9,
+          "mean_chapter_chrf": 71.76302292774652
+        },
+        "james": {
+          "chapters": 1,
+          "mean_chapter_chrf": 72.35764972730632
+        },
+        "jeremiah": {
+          "chapters": 5,
+          "mean_chapter_chrf": 78.3190281299181
+        },
+        "job": {
+          "chapters": 4,
+          "mean_chapter_chrf": 65.71234109357252
+        },
+        "john": {
+          "chapters": 5,
+          "mean_chapter_chrf": 74.55151641898121
+        },
+        "jonah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.75202643292704
+        },
+        "joshua": {
+          "chapters": 2,
+          "mean_chapter_chrf": 78.7395421335562
+        },
+        "lamentations": {
+          "chapters": 3,
+          "mean_chapter_chrf": 70.92866525533054
+        },
+        "leviticus": {
+          "chapters": 1,
+          "mean_chapter_chrf": 80.22842988943387
+        },
+        "malachi": {
+          "chapters": 1,
+          "mean_chapter_chrf": 76.51871483630909
+        },
+        "mark": {
+          "chapters": 2,
+          "mean_chapter_chrf": 75.86874918482187
+        },
+        "matthew": {
+          "chapters": 5,
+          "mean_chapter_chrf": 74.10970694178876
+        },
+        "numbers": {
+          "chapters": 1,
+          "mean_chapter_chrf": 81.21700317560006
+        },
+        "proverbs": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.02369475361459
+        },
+        "psalms": {
+          "chapters": 15,
+          "mean_chapter_chrf": 76.90738945125419
+        },
+        "revelation": {
+          "chapters": 3,
+          "mean_chapter_chrf": 75.39144736379095
+        },
+        "romans": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.14037434770451
+        },
+        "ruth": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.885424847979024
+        },
+        "zephaniah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.40722355050536
+        }
+      },
+      "chapter_chrf": {
+        "genesis_5": 82.75562394531364,
+        "genesis_27": 66.5261887472485,
+        "genesis_32": 73.12179138773533,
+        "genesis_45": 73.2524704831805,
+        "exodus_11": 76.06497626835028,
+        "exodus_12": 75.83287526253139,
+        "exodus_15": 78.98273297859997,
+        "exodus_18": 74.50925848716678,
+        "leviticus_1": 80.22842988943387,
+        "numbers_32": 81.21700317560006,
+        "deuteronomy_1": 75.40569787768061,
+        "deuteronomy_3": 81.29633785051563,
+        "deuteronomy_7": 72.80757589552722,
+        "deuteronomy_12": 74.76219117836625,
+        "deuteronomy_20": 76.02104480958404,
+        "deuteronomy_24": 68.7812377295437,
+        "deuteronomy_28": 75.27137033465058,
+        "deuteronomy_29": 77.44170227489803,
+        "deuteronomy_34": 75.48644112704007,
+        "joshua_5": 78.21240836523474,
+        "joshua_24": 79.26667590187765,
+        "ruth_3": 63.885424847979024,
+        "1samuel_1": 71.88435848443682,
+        "1samuel_6": 73.85436173389411,
+        "1samuel_8": 71.44683888684139,
+        "1samuel_19": 73.91927733606917,
+        "1samuel_20": 68.4117332097139,
+        "2samuel_4": 76.39785291519058,
+        "2samuel_5": 85.8967231507632,
+        "2samuel_15": 71.46678757175864,
+        "1kings_6": 71.33197075461581,
+        "1kings_9": 79.04048608239567,
+        "1kings_18": 74.94227297493748,
+        "1kings_19": 73.22747959789132,
+        "2kings_1": 74.51676106523632,
+        "2kings_3": 78.25042628420297,
+        "2kings_5": 71.7054809773917,
+        "2kings_10": 76.45554241276788,
+        "1chronicles_27": 76.28109191679565,
+        "2chronicles_7": 80.4845203537555,
+        "2chronicles_12": 84.18552944282655,
+        "2chronicles_16": 79.51114143200107,
+        "2chronicles_36": 81.3674419419547,
+        "esther_7": 69.98108869505407,
+        "job_5": 62.980706992341354,
+        "job_10": 66.81957545181034,
+        "job_14": 68.09270901681538,
+        "job_36": 64.95637291332298,
+        "psalms_4": 83.02477148345197,
+        "psalms_21": 75.9386016376127,
+        "psalms_31": 76.78769632972602,
+        "psalms_32": 72.18557375251727,
+        "psalms_49": 73.33228807139771,
+        "psalms_53": 79.4787055528311,
+        "psalms_74": 80.46026179317107,
+        "psalms_76": 70.18275241563273,
+        "psalms_94": 78.7436730024865,
+        "psalms_97": 79.19325706652445,
+        "psalms_101": 76.4325886537316,
+        "psalms_140": 74.93190607209755,
+        "psalms_141": 72.19279968827014,
+        "psalms_144": 79.16804879492112,
+        "psalms_147": 81.55791745444098,
+        "proverbs_30": 68.02369475361459,
+        "ecclesiastes_1": 69.76267816903461,
+        "ecclesiastes_8": 70.1727821906176,
+        "isaiah_5": 72.41140429145996,
+        "isaiah_21": 71.25250509708371,
+        "isaiah_26": 74.8664263713795,
+        "isaiah_46": 67.28447664078719,
+        "isaiah_47": 73.74332921132333,
+        "isaiah_50": 71.59887023892468,
+        "isaiah_53": 69.16450611112066,
+        "isaiah_59": 73.9210118381099,
+        "isaiah_62": 71.62467654952968,
+        "jeremiah_25": 81.0171420275549,
+        "jeremiah_34": 79.12904135562033,
+        "jeremiah_41": 77.49845358820163,
+        "jeremiah_46": 80.90085896371868,
+        "jeremiah_48": 73.04964471449495,
+        "lamentations_2": 73.56245412396842,
+        "lamentations_3": 70.1903999386102,
+        "lamentations_5": 69.03314170341301,
+        "ezekiel_3": 77.15711703977429,
+        "ezekiel_31": 76.19613011200322,
+        "daniel_3": 75.58623261971219,
+        "hosea_13": 67.32932787594957,
+        "amos_2": 80.09280052361296,
+        "amos_6": 71.41407787940582,
+        "jonah_1": 68.75202643292704,
+        "zephaniah_3": 71.40722355050536,
+        "haggai_1": 81.87929079931902,
+        "malachi_1": 76.51871483630909,
+        "matthew_2": 70.85825929214242,
+        "matthew_9": 74.9149315295528,
+        "matthew_14": 77.93554808396598,
+        "matthew_21": 77.4564552891689,
+        "matthew_28": 69.38334051411368,
+        "mark_3": 74.90406396010802,
+        "mark_8": 76.83343440953571,
+        "john_4": 72.75576804803056,
+        "john_5": 73.81236594050125,
+        "john_8": 71.42654589030559,
+        "john_12": 76.20226718633198,
+        "john_14": 78.56063502973669,
+        "acts_10": 67.86718922708013,
+        "acts_12": 66.07807635918932,
+        "acts_20": 62.19461434287602,
+        "acts_21": 66.8472810243164,
+        "romans_12": 71.14037434770451,
+        "1corinthians_2": 74.16309292648693,
+        "1corinthians_4": 64.55735006940051,
+        "1corinthians_9": 65.0667455041942,
+        "hebrews_2": 65.52975105185241,
+        "james_5": 72.35764972730632,
+        "1john_5": 80.1544735304385,
+        "revelation_4": 78.25682003397006,
+        "revelation_6": 72.87564794546029,
+        "revelation_17": 75.04187411194249
+      }
+    },
+    "google": {
+      "balanced_chrf": 65.47515656327954,
+      "corpus_chrf": 66.14892078288084,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+      "verses": 3043,
+      "chapters": 119,
+      "verbatim": 17,
+      "empty": 0,
+      "edition_terms": {
+        "lovingkindness": {
+          "target": "benevolencia amorosa",
+          "eligible_verses": 20,
+          "matches": 0
+        },
+        "compassions": {
+          "target": "compasiones",
+          "eligible_verses": 2,
+          "matches": 1
+        },
+        "Spirit of reality": {
+          "target": "Espíritu de realidad",
+          "eligible_verses": 1,
+          "matches": 0
+        },
+        "Comforter": {
+          "target": "Consolador",
+          "eligible_verses": 2,
+          "matches": 2
+        },
+        "soulish": {
+          "target": "anímico",
+          "eligible_verses": 1,
+          "matches": 0
+        },
+        "age": {
+          "target": "siglo",
+          "eligible_verses": 4,
+          "matches": 1
+        },
+        "Son of Man": {
+          "target": "Hijo del Hombre",
+          "eligible_verses": 8,
+          "matches": 8
+        }
+      },
+      "poetry_breaks": {
+        "eligible_verses": 781,
+        "matching_counts": 755
+      },
+      "sections": {
+        "Law": {
+          "chapters": 19,
+          "verses": 596,
+          "mean_chapter_chrf": 67.36758488388726
+        },
+        "History": {
+          "chapters": 25,
+          "verses": 637,
+          "mean_chapter_chrf": 67.86174175697103
+        },
+        "Poetry and Wisdom": {
+          "chapters": 22,
+          "verses": 390,
+          "mean_chapter_chrf": 64.6496353494225
+        },
+        "Prophets": {
+          "chapters": 27,
+          "verses": 602,
+          "mean_chapter_chrf": 65.756824909595
+        },
+        "Gospels": {
+          "chapters": 12,
+          "verses": 477,
+          "mean_chapter_chrf": 64.7732917463561
+        },
+        "Acts": {
+          "chapters": 4,
+          "verses": 151,
+          "mean_chapter_chrf": 58.70029031747793
+        },
+        "Romans to Philemon": {
+          "chapters": 4,
+          "verses": 85,
+          "mean_chapter_chrf": 63.78430484455583
+        },
+        "Hebrews to Revelation": {
+          "chapters": 6,
+          "verses": 105,
+          "mean_chapter_chrf": 70.90757869797064
+        }
+      },
+      "books": {
+        "1chronicles": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.2947173627102
+        },
+        "1corinthians": {
+          "chapters": 3,
+          "mean_chapter_chrf": 63.769639133993984
+        },
+        "1john": {
+          "chapters": 1,
+          "mean_chapter_chrf": 73.62587352348764
+        },
+        "1kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 68.68279541129924
+        },
+        "1samuel": {
+          "chapters": 5,
+          "mean_chapter_chrf": 64.27740168853303
+        },
+        "2chronicles": {
+          "chapters": 4,
+          "mean_chapter_chrf": 71.97129056558356
+        },
+        "2kings": {
+          "chapters": 4,
+          "mean_chapter_chrf": 67.9180453916445
+        },
+        "2samuel": {
+          "chapters": 3,
+          "mean_chapter_chrf": 67.52195530829862
+        },
+        "acts": {
+          "chapters": 4,
+          "mean_chapter_chrf": 58.70029031747793
+        },
+        "amos": {
+          "chapters": 2,
+          "mean_chapter_chrf": 65.5648346580108
+        },
+        "daniel": {
+          "chapters": 1,
+          "mean_chapter_chrf": 71.19244613628197
+        },
+        "deuteronomy": {
+          "chapters": 9,
+          "mean_chapter_chrf": 66.60106717429666
+        },
+        "ecclesiastes": {
+          "chapters": 2,
+          "mean_chapter_chrf": 63.33256111787371
+        },
+        "esther": {
+          "chapters": 1,
+          "mean_chapter_chrf": 62.526951899198146
+        },
+        "exodus": {
+          "chapters": 4,
+          "mean_chapter_chrf": 66.6129097862313
+        },
+        "ezekiel": {
+          "chapters": 2,
+          "mean_chapter_chrf": 65.89221806337665
+        },
+        "genesis": {
+          "chapters": 4,
+          "mean_chapter_chrf": 67.36405487974808
+        },
+        "haggai": {
+          "chapters": 1,
+          "mean_chapter_chrf": 73.7301518631659
+        },
+        "hebrews": {
+          "chapters": 1,
+          "mean_chapter_chrf": 64.01437673771183
+        },
+        "hosea": {
+          "chapters": 1,
+          "mean_chapter_chrf": 60.85514430213185
+        },
+        "isaiah": {
+          "chapters": 9,
+          "mean_chapter_chrf": 63.60818359682334
+        },
+        "james": {
+          "chapters": 1,
+          "mean_chapter_chrf": 62.28386463715243
+        },
+        "jeremiah": {
+          "chapters": 5,
+          "mean_chapter_chrf": 69.73719620000337
+        },
+        "job": {
+          "chapters": 4,
+          "mean_chapter_chrf": 59.254808924924724
+        },
+        "john": {
+          "chapters": 5,
+          "mean_chapter_chrf": 66.8730088938228
+        },
+        "jonah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 61.939591557051
+        },
+        "joshua": {
+          "chapters": 2,
+          "mean_chapter_chrf": 71.55775714821542
+        },
+        "lamentations": {
+          "chapters": 3,
+          "mean_chapter_chrf": 63.637257950286106
+        },
+        "leviticus": {
+          "chapters": 1,
+          "mean_chapter_chrf": 70.59140752077691
+        },
+        "malachi": {
+          "chapters": 1,
+          "mean_chapter_chrf": 68.95123740359398
+        },
+        "mark": {
+          "chapters": 2,
+          "mean_chapter_chrf": 63.12340306197513
+        },
+        "matthew": {
+          "chapters": 5,
+          "mean_chapter_chrf": 63.333530072641764
+        },
+        "numbers": {
+          "chapters": 1,
+          "mean_chapter_chrf": 74.07524204049368
+        },
+        "proverbs": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.02896765633217
+        },
+        "psalms": {
+          "chapters": 15,
+          "mean_chapter_chrf": 66.37191013970109
+        },
+        "revelation": {
+          "chapters": 3,
+          "mean_chapter_chrf": 75.1737857631573
+        },
+        "romans": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.828301976241356
+        },
+        "ruth": {
+          "chapters": 1,
+          "mean_chapter_chrf": 61.36496052426651
+        },
+        "zephaniah": {
+          "chapters": 1,
+          "mean_chapter_chrf": 63.78018863178014
+        }
+      },
+      "chapter_chrf": {
+        "genesis_5": 77.54164610356668,
+        "genesis_27": 62.744281333928654,
+        "genesis_32": 66.5009305931366,
+        "genesis_45": 62.66936148836041,
+        "exodus_11": 65.029656048667,
+        "exodus_12": 69.49769667759718,
+        "exodus_15": 66.5294108058095,
+        "exodus_18": 65.39487561285154,
+        "leviticus_1": 70.59140752077691,
+        "numbers_32": 74.07524204049368,
+        "deuteronomy_1": 67.30485511985117,
+        "deuteronomy_3": 74.57864402519462,
+        "deuteronomy_7": 61.848946944940394,
+        "deuteronomy_12": 63.44198374303836,
+        "deuteronomy_20": 65.91828237810722,
+        "deuteronomy_24": 56.16038945382097,
+        "deuteronomy_28": 64.6236112656201,
+        "deuteronomy_29": 70.43524351455834,
+        "deuteronomy_34": 75.09764812353872,
+        "joshua_5": 70.68629232840652,
+        "joshua_24": 72.42922196802431,
+        "ruth_3": 61.36496052426651,
+        "1samuel_1": 65.70631059730492,
+        "1samuel_6": 63.342342009425714,
+        "1samuel_8": 64.93736483691418,
+        "1samuel_19": 66.19599984031701,
+        "1samuel_20": 61.20499115870335,
+        "2samuel_4": 68.32798622190062,
+        "2samuel_5": 69.13780087213094,
+        "2samuel_15": 65.1000788308643,
+        "1kings_6": 67.21419561174895,
+        "1kings_9": 71.25937469642292,
+        "1kings_18": 68.40634647862308,
+        "1kings_19": 67.85126485840199,
+        "2kings_1": 67.09730780674732,
+        "2kings_3": 70.30733699068081,
+        "2kings_5": 65.30415693130611,
+        "2kings_10": 68.96337983784376,
+        "1chronicles_27": 71.2947173627102,
+        "2chronicles_7": 71.95723170884018,
+        "2chronicles_12": 74.6386200202852,
+        "2chronicles_16": 65.43354488599155,
+        "2chronicles_36": 75.85576564721727,
+        "esther_7": 62.526951899198146,
+        "job_5": 57.83939282625625,
+        "job_10": 58.45427814393602,
+        "job_14": 63.39869662937767,
+        "job_36": 57.326868100128955,
+        "psalms_4": 69.26813940998596,
+        "psalms_21": 64.49072316526141,
+        "psalms_31": 63.59106603843742,
+        "psalms_32": 65.3891391534728,
+        "psalms_49": 69.0318386191592,
+        "psalms_53": 72.63330918404131,
+        "psalms_74": 68.5740713716999,
+        "psalms_76": 62.43837012866153,
+        "psalms_94": 71.20930747562772,
+        "psalms_97": 62.315877392779896,
+        "psalms_101": 65.28029143083585,
+        "psalms_140": 61.480433150070226,
+        "psalms_141": 65.97098420627555,
+        "psalms_144": 64.91954883639033,
+        "psalms_147": 68.98555253281727,
+        "proverbs_30": 63.02896765633217,
+        "ecclesiastes_1": 62.6012071727297,
+        "ecclesiastes_8": 64.06391506301772,
+        "isaiah_5": 64.24551459819575,
+        "isaiah_21": 64.08193833688183,
+        "isaiah_26": 65.0452230715405,
+        "isaiah_46": 55.54272597479527,
+        "isaiah_47": 64.78035101237755,
+        "isaiah_50": 66.6509151254597,
+        "isaiah_53": 66.95596176543319,
+        "isaiah_59": 64.88327793978098,
+        "isaiah_62": 60.287744546945255,
+        "jeremiah_25": 71.87669841790795,
+        "jeremiah_34": 73.05643009496552,
+        "jeremiah_41": 72.30442293915745,
+        "jeremiah_46": 68.01977221056008,
+        "jeremiah_48": 63.42865733742586,
+        "lamentations_2": 66.31076353854189,
+        "lamentations_3": 60.0922105506278,
+        "lamentations_5": 64.50879976168864,
+        "ezekiel_3": 65.9411850937538,
+        "ezekiel_31": 65.8432510329995,
+        "daniel_3": 71.19244613628197,
+        "hosea_13": 60.85514430213185,
+        "amos_2": 64.68738838546587,
+        "amos_6": 66.44228093055571,
+        "jonah_1": 61.939591557051,
+        "zephaniah_3": 63.78018863178014,
+        "haggai_1": 73.7301518631659,
+        "malachi_1": 68.95123740359398,
+        "matthew_2": 63.70280008922929,
+        "matthew_9": 65.08824863151793,
+        "matthew_14": 60.22688000857749,
+        "matthew_21": 63.5801737547706,
+        "matthew_28": 64.06954787911353,
+        "mark_3": 61.60298518861539,
+        "mark_8": 64.64382093533487,
+        "john_4": 66.59994151733025,
+        "john_5": 67.0651056770126,
+        "john_8": 62.85535650367561,
+        "john_12": 67.58698771223177,
+        "john_14": 70.25765305886375,
+        "acts_10": 59.604647241484635,
+        "acts_12": 56.96164096993137,
+        "acts_20": 59.299966193007,
+        "acts_21": 58.9349068654887,
+        "romans_12": 63.828301976241356,
+        "1corinthians_2": 73.29250218690223,
+        "1corinthians_4": 59.71613473165868,
+        "1corinthians_9": 58.300280483421055,
+        "hebrews_2": 64.01437673771183,
+        "james_5": 62.28386463715243,
+        "1john_5": 73.62587352348764,
+        "revelation_4": 76.26604498279602,
+        "revelation_6": 75.80464585497415,
+        "revelation_17": 73.45066645170174
+      }
+    }
+  },
+  "comparisons": {
+    "edited-english minus google": {
+      "balanced_delta": 6.84824963608645,
+      "paired_chapter_95_interval": [
+        6.138638371250417,
+        7.559458288711298
+      ],
+      "chapters_won": 117,
+      "chapters_tied": 0,
+      "chapters_lost": 2,
+      "by_section": {
+        "Law": 7.4876475327100565,
+        "History": 7.578642661265562,
+        "Poetry and Wisdom": 9.170480288263576,
+        "Prophets": 7.683674003016279,
+        "Gospels": 9.465128200623226,
+        "Acts": 6.8410444504099885,
+        "Romans to Philemon": 4.052265319437758,
+        "Hebrews to Revelation": 2.507114632965198
+      },
+      "largest_drops": {
+        "revelation_6": -3.6315836351027,
+        "1corinthians_2": -0.15645962103185695,
+        "revelation_4": 0.6111093502156422,
+        "deuteronomy_34": 0.6220562849442786,
+        "isaiah_53": 1.483983354085339
+      }
+    },
+    "edited-original minus google": {
+      "balanced_delta": 7.287397597992026,
+      "paired_chapter_95_interval": [
+        6.586755177300287,
+        7.996006171927001
+      ],
+      "chapters_won": 118,
+      "chapters_tied": 0,
+      "chapters_lost": 1,
+      "by_section": {
+        "Law": 8.409517732058347,
+        "History": 7.57520529645241,
+        "Poetry and Wisdom": 9.187608344048854,
+        "Prophets": 8.190630069472391,
+        "Gospels": 9.813676184768369,
+        "Acts": 7.046499920887534,
+        "Romans to Philemon": 4.947585867390707,
+        "Hebrews to Revelation": 3.1284573688577098
+      },
+      "largest_drops": {
+        "revelation_6": -2.9289979095138676,
+        "deuteronomy_34": 0.38879300350134827,
+        "1corinthians_2": 0.8705907395846992,
+        "hebrews_2": 1.5153743141405869,
+        "revelation_17": 1.5912076602407552
+      }
+    },
+    "edited-original minus edited-english": {
+      "balanced_delta": 0.4391479619055758,
+      "paired_chapter_95_interval": [
+        0.21130007987736732,
+        0.666848451731991
+      ],
+      "chapters_won": 80,
+      "chapters_tied": 0,
+      "chapters_lost": 39,
+      "by_section": {
+        "Law": 0.921870199348291,
+        "History": -0.003437364813152044,
+        "Poetry and Wisdom": 0.017128055785278207,
+        "Prophets": 0.5069560664561124,
+        "Gospels": 0.3485479841451422,
+        "Acts": 0.20545547047754553,
+        "Romans to Philemon": 0.8953205479529487,
+        "Hebrews to Revelation": 0.6213427358925117
+      },
+      "largest_drops": {
+        "psalms_53": -2.149673608260656,
+        "matthew_9": -2.0979327552691984,
+        "psalms_76": -1.8093201866970077,
+        "lamentations_5": -1.4111582769745468,
+        "isaiah_59": -1.2702487074467683
+      }
+    },
+    "edited-english minus draft-english": {
+      "balanced_delta": 2.7693543894806822,
+      "paired_chapter_95_interval": [
+        2.3498341298553633,
+        3.232015946080433
+      ],
+      "chapters_won": 110,
+      "chapters_tied": 0,
+      "chapters_lost": 9,
+      "by_section": {
+        "Law": 1.6154229320913913,
+        "History": 1.8091937619503113,
+        "Poetry and Wisdom": 2.6375858476812226,
+        "Prophets": 2.2210841154322907,
+        "Gospels": 2.170970656393223,
+        "Acts": 3.707783141766683,
+        "Romans to Philemon": 4.89753460557349,
+        "Hebrews to Revelation": 3.0952600549568814
+      },
+      "largest_drops": {
+        "genesis_5": -4.835157861411574,
+        "1chronicles_27": -1.1744242867488737,
+        "deuteronomy_34": -1.145862630424375,
+        "psalms_53": -0.776960167563729,
+        "2chronicles_36": -0.6917200445747937
+      }
+    },
+    "edited-original minus draft-original": {
+      "balanced_delta": 2.232381660593205,
+      "paired_chapter_95_interval": [
+        1.9053031720838205,
+        2.6007187401384537
+      ],
+      "chapters_won": 104,
+      "chapters_tied": 0,
+      "chapters_lost": 15,
+      "by_section": {
+        "Law": 0.8754883377390286,
+        "History": 1.762394114738811,
+        "Poetry and Wisdom": 2.5244736597915534,
+        "Prophets": 1.761056107292987,
+        "Gospels": 1.5447437682964278,
+        "Acts": 2.0693028647013207,
+        "Romans to Philemon": 4.062725475408868,
+        "Hebrews to Revelation": 3.2588689567766664
+      },
+      "largest_drops": {
+        "genesis_5": -4.129858881456599,
+        "deuteronomy_12": -2.7389687195835535,
+        "matthew_2": -1.8155661922490367,
+        "deuteronomy_7": -1.3686704787739217,
+        "deuteronomy_34": -0.9209583099035967
+      }
+    },
+    "draft-original minus draft-english": {
+      "balanced_delta": 0.9761206907930529,
+      "paired_chapter_95_interval": [
+        0.7121550886962326,
+        1.2584999002357817
+      ],
+      "chapters_won": 85,
+      "chapters_tied": 0,
+      "chapters_lost": 34,
+      "by_section": {
+        "Law": 1.6618047937006537,
+        "History": 0.043362282398348384,
+        "Poetry and Wisdom": 0.13024024367494746,
+        "Prophets": 0.9669840745954161,
+        "Gospels": 0.9747748722419374,
+        "Acts": 1.8439357475429077,
+        "Romans to Philemon": 1.7301296781175708,
+        "Hebrews to Revelation": 0.4577338340727266
+      },
+      "largest_drops": {
+        "ecclesiastes_8": -3.4201379395111218,
+        "psalms_53": -3.0067109200430338,
+        "2samuel_5": -2.0809836707053506,
+        "psalms_76": -1.911332574159431,
+        "1samuel_1": -1.8090104829628189
+      }
+    }
+  }
+}

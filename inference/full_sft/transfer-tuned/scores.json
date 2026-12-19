@@ -1,0 +1,20 @@
+{
+  "zh-hant": {
+    "checkpoint": "runs/passage-full-01/step-419",
+    "passages": 37,
+    "verses": 106,
+    "chrf": 0.9999739822196938,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+    "passages_with_target_script": 4,
+    "reference_sha256": "967452637929d0f59721d1d6ecbcefdf8d03021d1e1fcb3891fcf7a9577618de"
+  },
+  "ja": {
+    "checkpoint": "runs/passage-full-01/step-419",
+    "passages": 37,
+    "verses": 106,
+    "chrf": 3.191645480858016,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+    "passages_with_target_script": 7,
+    "reference_sha256": "4e2ea820c2e721ccc0a3c27244116dbabce631adc39604b6410be8267b9b7335"
+  }
+}

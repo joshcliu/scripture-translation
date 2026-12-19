@@ -1,0 +1,214 @@
+{
+  "all": {
+    "two": {
+      "n": 381,
+      "chrF++": 73.18513795171228,
+      "word_edits_per_100": 33.992723965438834,
+      "exact": 11,
+      "comparison_baseline": "two",
+      "different_from_baseline": 0,
+      "max_prompt_tokens": 749,
+      "incomplete": 0
+    },
+    "twelve": {
+      "n": 381,
+      "chrF++": 73.73740304393606,
+      "word_edits_per_100": 33.2537517053206,
+      "exact": 17,
+      "comparison_baseline": "two",
+      "different_from_baseline": 220,
+      "max_prompt_tokens": 1642,
+      "incomplete": 0
+    },
+    "paired_edits_interval": {
+      "delta": -0.7389722601182356,
+      "interval": [
+        -1.3351474748098646,
+        -0.1839765108461412
+      ]
+    },
+    "paired_chrf": {
+      "delta": 0.5522650922237773,
+      "interval": [
+        0.14406303945875615,
+        0.9589070693442485
+      ]
+    },
+    "greek": {
+      "two": 71.28895030149418,
+      "twelve": 71.51470834600896
+    },
+    "hebrew": {
+      "two": 74.9987166143252,
+      "twelve": 75.86238516532407
+    }
+  },
+  "matched": {
+    "two": {
+      "n": 24,
+      "chrF++": 75.756646317691,
+      "word_edits_per_100": 33.333333333333336,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 12,
+      "max_prompt_tokens": 622,
+      "incomplete": 0
+    },
+    "twelve": {
+      "n": 24,
+      "chrF++": 75.61762007205614,
+      "word_edits_per_100": 33.493589743589745,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 0,
+      "max_prompt_tokens": 1353,
+      "incomplete": 0
+    },
+    "note": {
+      "n": 24,
+      "chrF++": 75.38086276875772,
+      "word_edits_per_100": 33.493589743589745,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 3,
+      "max_prompt_tokens": 1401,
+      "incomplete": 0
+    },
+    "study": {
+      "n": 24,
+      "chrF++": 75.74081399214636,
+      "word_edits_per_100": 33.17307692307692,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 5,
+      "max_prompt_tokens": 1403,
+      "incomplete": 0
+    },
+    "both": {
+      "n": 24,
+      "chrF++": 75.60750711668696,
+      "word_edits_per_100": 33.17307692307692,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 6,
+      "max_prompt_tokens": 1421,
+      "incomplete": 0
+    },
+    "unrelated": {
+      "n": 24,
+      "chrF++": 75.7500204609052,
+      "word_edits_per_100": 32.8525641025641,
+      "exact": 1,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 7,
+      "max_prompt_tokens": 1417,
+      "incomplete": 0
+    },
+    "excerpt-note": {
+      "n": 24,
+      "chrF++": 75.01830500851906,
+      "word_edits_per_100": 33.65384615384615,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 6,
+      "max_prompt_tokens": 1481,
+      "incomplete": 0
+    },
+    "excerpt-study": {
+      "n": 24,
+      "chrF++": 75.313397335526,
+      "word_edits_per_100": 33.81410256410256,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 4,
+      "max_prompt_tokens": 1478,
+      "incomplete": 0
+    },
+    "excerpt-both": {
+      "n": 24,
+      "chrF++": 75.33504030480725,
+      "word_edits_per_100": 33.81410256410256,
+      "exact": 0,
+      "comparison_baseline": "twelve",
+      "different_from_baseline": 4,
+      "max_prompt_tokens": 1576,
+      "incomplete": 0
+    }
+  },
+  "interpretation": {
+    "unaided": {
+      "correct_both_orders": 23,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_2"
+      ]
+    },
+    "note": {
+      "correct_both_orders": 23,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_2"
+      ]
+    },
+    "study": {
+      "correct_both_orders": 23,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_2"
+      ]
+    },
+    "both": {
+      "correct_both_orders": 24,
+      "invalid_responses": 0,
+      "misses": []
+    },
+    "unrelated": {
+      "correct_both_orders": 23,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_2"
+      ]
+    }
+  },
+  "spanish_choice": {
+    "unaided": {
+      "correct_both_orders": 10,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_17",
+        "philippians_1_19"
+      ]
+    },
+    "note": {
+      "correct_both_orders": 11,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_17"
+      ]
+    },
+    "study": {
+      "correct_both_orders": 10,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_17",
+        "philippians_1_19"
+      ]
+    },
+    "both": {
+      "correct_both_orders": 11,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_17"
+      ]
+    },
+    "unrelated": {
+      "correct_both_orders": 9,
+      "invalid_responses": 0,
+      "misses": [
+        "joshua_1_17",
+        "matthew_16_18",
+        "philippians_1_19"
+      ]
+    }
+  }
+}

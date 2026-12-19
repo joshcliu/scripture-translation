@@ -1,0 +1,20 @@
+{
+  "benchmark": "recovery-en-es-v1",
+  "split": "dev",
+  "primary_comparison": [
+    "edited-english",
+    "edited-original",
+    "google"
+  ],
+  "additional_arms": [
+    "draft-english",
+    "draft-original"
+  ],
+  "inputs": "Run the two existing step-1475 full-SFT checkpoints with adjacent English and two identical, protected bilingual examples. Only the original-trained draft receives the aligned Hebrew or Greek when available.",
+  "revision": "Give both drafts separately to the same pinned Gemma 4 31B ordinary editor with adjacent English, the aligned original when available, and the same twelve training-only bilingual examples. Deduplicate identical drafts within a verse. Use deterministic decoding. Exclude published target verses, Spanish options, commentaries and labels from generation.",
+  "google": "Use the native Google Sheets GOOGLETRANSLATE function with explicit English and Spanish codes, one source verse per formula. Archive every result and verify the source and ID. This service does not expose a model revision.",
+  "evaluation": "Score all five systems on every development verse. Use the 54 preselected benchmark reading verses, one per chapter. Hide system identities, merge identical renderings within verse, grade material changes to meaning, and rank faithful renderings for Recovery Version voice with ties. Report all three primary pairwise comparisons and before/after for each draft, with net paired uncertainty resampled by chapter within biblical section. Calibrated automated flags are supplementary. Development has been used for model selection.",
+  "development_inputs_sha256": "99dc9b57751af50810c80bdbfdfb603103e59ed5cafcc34d2ddbf596cce87daf",
+  "development_references_sha256": "ccf69376f6fe5bd440bae894c34d4749f397638c4349536dbae351d5585185d8",
+  "retrieval_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a"
+}

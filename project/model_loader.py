@@ -10,7 +10,6 @@ from .config import get_adapter_path, load_config
 
 
 WORD_BOUNDARY = re.compile(r"(\W+)")
-SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
 
 
 class TranslationBackend:
@@ -156,25 +155,36 @@ class HuggingFaceTranslationBackend(TranslationBackend):
         self._model.to(self._device)
         self._model.eval()
 
+    def disable_adapter(self):
+        """Temporarily run the same model and decoder without the trained LoRA."""
+        return self._model.disable_adapter()
+
     def generate(self, prompt: str, source_text: str, target_lang: str) -> str:
         tokenizer = self._tokenizer
         model = self._model
         inputs = tokenizer(prompt, return_tensors="pt")
         inputs = {key: value.to(self._device) for key, value in inputs.items()}
-        generation_config = self._generation_config(source_text=source_text)
+        source_tokens = len(tokenizer.encode(source_text, add_special_tokens=False))
+        prompt_length = inputs["input_ids"].shape[-1]
+        available = model.config.max_position_embeddings - prompt_length
+        if available < 1:
+            raise ValueError("Translation prompt exceeds the model context window")
+        max_new_tokens = min(available, max(64, 3 * source_tokens + 24))
+        def completed_line(input_ids, scores, **kwargs):
+            text = tokenizer.decode(input_ids[0, prompt_length:], skip_special_tokens=True)
+            return self._translation_line(text)[1]
+
         with self._torch.no_grad():
             output_tokens = model.generate(
                 **inputs,
-                max_new_tokens=generation_config["max_new_tokens"],
+                max_new_tokens=max_new_tokens,
                 do_sample=False,
-                temperature=0.0,
-                repetition_penalty=generation_config["repetition_penalty"],
-                no_repeat_ngram_size=generation_config["no_repeat_ngram_size"],
+                stopping_criteria=[completed_line],
                 pad_token_id=tokenizer.eos_token_id,
                 eos_token_id=tokenizer.eos_token_id,
             )
-        decoded = tokenizer.decode(output_tokens[0][inputs["input_ids"].shape[-1] :], skip_special_tokens=True)
-        return self._cleanup_generated_text(decoded=decoded, source_text=source_text)
+        decoded = tokenizer.decode(output_tokens[0, prompt_length:], skip_special_tokens=True)
+        return self._cleanup_generated_text(decoded)
 
     @staticmethod
     def _select_device(torch):
@@ -192,33 +202,16 @@ class HuggingFaceTranslationBackend(TranslationBackend):
             return torch.float16
         return torch.float32
 
-    def _generation_config(self, source_text: str) -> dict[str, float | int]:
-        source_words = max(1, len(source_text.split()))
-        if self.mode == "bible":
-            return {
-                "max_new_tokens": min(96, max(24, int(source_words * 2.2))),
-                "repetition_penalty": 1.18,
-                "no_repeat_ngram_size": 4,
-            }
-        return {
-            "max_new_tokens": min(192, max(48, int(source_words * 2.8))),
-            "repetition_penalty": 1.1,
-            "no_repeat_ngram_size": 5,
-        }
+    @staticmethod
+    def _translation_line(decoded: str) -> tuple[str, bool]:
+        # Ignore leading formatting before checking for the trained end-of-line.
+        body = re.sub(r"^Output:\s*", "", decoded.lstrip(), flags=re.IGNORECASE)
+        line, newline, _ = body.partition("\n")
+        return line.strip(), bool(newline)
 
-    def _cleanup_generated_text(self, decoded: str, source_text: str) -> str:
-        text = re.sub(r"\s+", " ", decoded).strip()
-        text = re.sub(r"^(Output:\s*)", "", text, flags=re.IGNORECASE)
-        text = re.split(r"\n\s*\n", text, maxsplit=1)[0].strip()
-
-        if self.mode == "bible":
-            text = _dedupe_adjacent_sentences(text)
-            source_sentence_count = _sentence_count(source_text)
-            if source_sentence_count:
-                text = _limit_sentences(text, source_sentence_count)
-            elif len(source_text.split()) <= 12:
-                text = _limit_sentences(text, 1)
-        return text.strip()
+    @classmethod
+    def _cleanup_generated_text(cls, decoded: str) -> str:
+        return cls._translation_line(decoded)[0]
 
 
 def _has_real_adapter_weights(adapter_path: Path) -> bool:
@@ -266,32 +259,3 @@ def load_model(mode: str) -> LoadedModel:
         adapter_path=adapter_path,
         backend=backend,
     )
-
-
-def _dedupe_adjacent_sentences(text: str) -> str:
-    sentences = [sentence.strip() for sentence in SENTENCE_SPLIT_RE.split(text) if sentence.strip()]
-    if not sentences:
-        return text
-
-    deduped: list[str] = []
-    previous_normalized = ""
-    for sentence in sentences:
-        normalized = sentence.casefold()
-        if normalized == previous_normalized:
-            continue
-        deduped.append(sentence)
-        previous_normalized = normalized
-    return " ".join(deduped)
-
-
-def _sentence_count(text: str) -> int:
-    return len(re.findall(r"[.!?](?:\s|$)", text))
-
-
-def _limit_sentences(text: str, count: int) -> str:
-    if count <= 0:
-        return text
-    sentences = [sentence.strip() for sentence in SENTENCE_SPLIT_RE.split(text) if sentence.strip()]
-    if not sentences:
-        return text
-    return " ".join(sentences[:count])

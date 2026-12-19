@@ -1,0 +1,11 @@
+{
+  "winner": "marked-retrieval",
+  "eligible": [
+    "passage-plain",
+    "passage-retrieval",
+    "marked-plain",
+    "marked-retrieval"
+  ],
+  "checkpoint": "runs/marked-01/step-823",
+  "retrieval": true
+}

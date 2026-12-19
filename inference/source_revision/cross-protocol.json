@@ -1,0 +1,16 @@
+{
+  "design": "Exploratory follow-up specified after reading the eight primary arms and before generating these outputs. Use the same frozen 48 verses, weights, samples and prompts. Keep the first read for identical strings, blind only new strings on the same 16 verses, and score semantic error presence. No historical Spanish comparator in these arms.",
+  "new_arms": {
+    "original-only-at-editor": [true, "draft-en"],
+    "original-only-at-drafter": [false, "draft-original"],
+    "direct-en": [false, null]
+  },
+  "comparisons": [
+    ["original-only-at-editor", "revise-en"],
+    ["revise-original", "original-only-at-drafter"],
+    ["original-only-at-drafter", "revise-en"],
+    ["revise-original", "original-only-at-editor"],
+    ["revise-en", "direct-en"],
+    ["direct-original", "direct-en"]
+  ]
+}

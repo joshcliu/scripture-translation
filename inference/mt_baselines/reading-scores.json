@@ -1,0 +1,49 @@
+{
+  "errors": {
+    "google": 5,
+    "opus": 14,
+    "gemma": 5,
+    "editor": 2
+  },
+  "paired_against_editor": {
+    "google": {
+      "corrected": 3,
+      "introduced": 0,
+      "different": 3,
+      "n": 48,
+      "error_change_pp_interval": [
+        -12.5,
+        -2.083
+      ],
+      "editor_voice_wins": 19,
+      "editor_voice_losses": 11,
+      "voice_ties": 13
+    },
+    "opus": {
+      "corrected": 13,
+      "introduced": 1,
+      "different": 14,
+      "n": 48,
+      "error_change_pp_interval": [
+        -31.25,
+        -18.75
+      ],
+      "editor_voice_wins": 25,
+      "editor_voice_losses": 4,
+      "voice_ties": 4
+    },
+    "gemma": {
+      "corrected": 4,
+      "introduced": 1,
+      "different": 5,
+      "n": 48,
+      "error_change_pp_interval": [
+        -16.667,
+        2.083
+      ],
+      "editor_voice_wins": 18,
+      "editor_voice_losses": 14,
+      "voice_ties": 10
+    }
+  }
+}

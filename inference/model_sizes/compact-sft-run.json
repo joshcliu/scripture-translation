@@ -1,0 +1,28 @@
+{
+  "base_model": "runs/model-scale-01/native/index-2b",
+  "base_revision": null,
+  "trainable_parameters": 1881825088,
+  "world_size": 1,
+  "lr": 1e-05,
+  "seed": 37,
+  "tokens_per_gpu": 1280,
+  "epochs": 1,
+  "format": "marked",
+  "steps": 321,
+  "train_sha256": "86adfbf27e61cf66f4ee851691efde87ad981f78df2f035ae0c8b5578806a703",
+  "validation_sha256": "da741a898810ab060f02bd7f811f51e19baf05623be7a410287cbbb92e50336d",
+  "smoke": false,
+  "checkpoints": [
+    {
+      "step": 160,
+      "validation_nll": 0.8022448846517094
+    },
+    {
+      "step": 321,
+      "validation_nll": 0.7070170191797176
+    }
+  ],
+  "base_validation_nll": 1.5829278849869324,
+  "best_checkpoint": "step-321",
+  "complete": true
+}

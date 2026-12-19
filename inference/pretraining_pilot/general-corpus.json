@@ -1,0 +1,57 @@
+{
+  "corpus": "Europarl v7",
+  "source": "https://www.statmt.org/europarl/v7/es-en.tgz",
+  "sha256": "a545b5be4dc7593aab4db7b07dc9be2a381c31aca5a9a77cf18ff77c4370c473",
+  "base_model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "seed": 121101,
+  "layout": "Each block stores one causal prefix followed by 1000 supervised tokens. Adjacent blocks in each mode share one prefix token. Blocks are shuffled by the trainer.",
+  "eligible_source_pairs": 1937418,
+  "block_targets": 1000,
+  "splits": {
+    "train": {
+      "targets": 5000000,
+      "blocks": 5000,
+      "sha256": "e395d51e81e19654ca2e23ae7155e480d87da6536e51dabc472146e058774af4",
+      "mix": {
+        "spanish": {
+          "records": 58555,
+          "tokens": {
+            "es": 2441446,
+            "separator": 58554
+          }
+        },
+        "paired": {
+          "records": 34263,
+          "tokens": {
+            "en": 1016744,
+            "separator": 68525,
+            "es": 1414731
+          }
+        }
+      }
+    },
+    "validation": {
+      "targets": 50000,
+      "blocks": 50,
+      "sha256": "c33dcc7c04f124d28511c8716e8e979d6aef0e3e98d24c5fe3006335468567cf",
+      "mix": {
+        "spanish": {
+          "records": 597,
+          "tokens": {
+            "es": 24404,
+            "separator": 596
+          }
+        },
+        "paired": {
+          "records": 330,
+          "tokens": {
+            "en": 10225,
+            "separator": 659,
+            "es": 14116
+          }
+        }
+      }
+    }
+  }
+}

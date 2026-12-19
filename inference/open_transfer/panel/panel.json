@@ -1,0 +1,59 @@
+{
+  "name": "Open scripture transfer diagnostic 01",
+  "use": "Development only. Freeze these chapters before any supervised tuning or exemplar selection.",
+  "sources": {
+    "revision": "https://github.com/BibleNLP/ebible/tree/2bde52b4c2cfd7056cf4ed07c48969647df79744",
+    "English": "https://ebible.org/engwebp/copyright.htm",
+    "Spanish": "https://ebible.org/spaRV1909/copyright.htm"
+  },
+  "public_domain_files": {
+    "corpus/eng-engwebp.txt": "a9cbd39e2cf499d3dde45ac5c8991b257137e8e57fa89c1ce2508c87fedc3611",
+    "corpus/spa-spaRV1909.txt": "2c4f25159dec840dbb733331bf671b6c200a2e251d410fb5d09fc65aae3fb2e1",
+    "metadata/vref.txt": "a7575f550dd2260cf707f98c909a551f5b1ef9c0b52e1e3ccce96df1f2dba845"
+  },
+  "selection": "Exclude the Spanish v1 development, historical challenge and confirmation chapter IDs. Use consecutive bilingual chapters without unmatched verses or character ratios above 2.4 in either direction. Exclude Psalm first verses and pairs shorter than five words on either side. Use scripts.build_translation_benchmark.sample with purpose open-web-rv1909-probe-01, 4 chapters per section, 4 verses per chapter.",
+  "excluded_ids_from": [
+    "benchmarks/spanish_v1/manifest.json",
+    "data/processed/bible_es/manifest.json"
+  ],
+  "chapters": [
+    "1chronicles_16",
+    "1corinthians_11",
+    "1samuel_7",
+    "2corinthians_8",
+    "2kings_2",
+    "acts_18",
+    "acts_19",
+    "acts_2",
+    "acts_7",
+    "exodus_39",
+    "ezra_1",
+    "galatians_3",
+    "galatians_5",
+    "genesis_28",
+    "hebrews_8",
+    "james_4",
+    "jeremiah_29",
+    "jeremiah_5",
+    "john_21",
+    "luke_23",
+    "matthew_11",
+    "matthew_15",
+    "micah_7",
+    "numbers_16",
+    "numbers_25",
+    "proverbs_8",
+    "psalms_138",
+    "psalms_42",
+    "revelation_12",
+    "revelation_5",
+    "songofsongs_7",
+    "zechariah_12"
+  ],
+  "verses": 128,
+  "review": "Assistant checked the sampled verse alignment before running OPUS and flagged 12 potential edition differences. These are illustrative and not exhaustive. Compare meaning to the English and use Spanish as a wording reference.",
+  "hashes": {
+    "inputs.jsonl": "05110a8a789fd24c84a54ff8567906ce7d2c1ecc9c9c77b07535bf8bb263d003",
+    "references.jsonl": "84203c3e737edcb91428fd4f03bf4ed741379d9b1fe30e9b5967354299fed3a3"
+  }
+}

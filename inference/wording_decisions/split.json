@@ -1,0 +1,38 @@
+{
+  "test_chapters": [
+    "genesis_2",
+    "genesis_22",
+    "leviticus_2",
+    "ruth_1",
+    "john_3",
+    "romans_6",
+    "ephesians_2",
+    "hebrews_4"
+  ],
+  "splits": {
+    "test": {
+      "verses": 184,
+      "languages": {
+        "hebrew": 87,
+        "greek": 97
+      },
+      "sha256": "91d367040966da9fa0b82df21a58b26eadc8f1490318cf20e02f48519f58e859"
+    },
+    "train": {
+      "verses": 24312,
+      "languages": {
+        "hebrew": 18229,
+        "greek": 6083
+      },
+      "sha256": "f9bd44f0ba0b9029b7779cd74cf0015d2912aafb66ead4bb012fd42a243d2b33"
+    },
+    "validation": {
+      "verses": 2745,
+      "languages": {
+        "hebrew": 2068,
+        "greek": 677
+      },
+      "sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+    }
+  }
+}

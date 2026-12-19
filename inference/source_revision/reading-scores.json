@@ -1,0 +1,101 @@
+{
+  "systems": {
+    "direct-original": {
+      "verses": 16,
+      "with_error": 0,
+      "preferred_including_ties": 4
+    },
+    "direct-three": {
+      "verses": 16,
+      "with_error": 0,
+      "preferred_including_ties": 2
+    },
+    "revise-en": {
+      "verses": 16,
+      "with_error": 0,
+      "preferred_including_ties": 7
+    },
+    "draft-original": {
+      "verses": 16,
+      "with_error": 5,
+      "preferred_including_ties": 3
+    },
+    "evidence-editor": {
+      "verses": 16,
+      "with_error": 3,
+      "preferred_including_ties": 4
+    },
+    "revise-original": {
+      "verses": 16,
+      "with_error": 0,
+      "preferred_including_ties": 5
+    },
+    "revise-three": {
+      "verses": 16,
+      "with_error": 1,
+      "preferred_including_ties": 7
+    },
+    "draft-en": {
+      "verses": 16,
+      "with_error": 2,
+      "preferred_including_ties": 3
+    }
+  },
+  "changes": {
+    "draft-original vs draft-en": {
+      "fixed": [],
+      "introduced": [
+        "hebrews_9_17",
+        "john_2_9",
+        "2corinthians_2_17"
+      ]
+    },
+    "revise-en vs draft-en": {
+      "fixed": [
+        "isaiah_30_24",
+        "1thessalonians_3_2"
+      ],
+      "introduced": []
+    },
+    "revise-original vs draft-original": {
+      "fixed": [
+        "isaiah_30_24",
+        "hebrews_9_17",
+        "john_2_9",
+        "1thessalonians_3_2",
+        "2corinthians_2_17"
+      ],
+      "introduced": []
+    },
+    "revise-three vs revise-original": {
+      "fixed": [],
+      "introduced": [
+        "john_2_9"
+      ]
+    },
+    "revise-original vs direct-original": {
+      "fixed": [],
+      "introduced": []
+    },
+    "revise-three vs direct-three": {
+      "fixed": [],
+      "introduced": [
+        "john_2_9"
+      ]
+    },
+    "evidence-editor vs draft-original": {
+      "fixed": [
+        "1thessalonians_3_2",
+        "2corinthians_2_17"
+      ],
+      "introduced": []
+    },
+    "evidence-editor vs revise-three": {
+      "fixed": [],
+      "introduced": [
+        "isaiah_30_24",
+        "hebrews_9_17"
+      ]
+    }
+  }
+}

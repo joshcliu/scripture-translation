@@ -3,7 +3,6 @@ from __future__ import annotations
 import json
 import re
 from functools import lru_cache
-from pathlib import Path
 
 from .config import CONFIGS_DIR
 
@@ -22,7 +21,7 @@ def apply_terminology(text: str, mode: str) -> str:
     replacements.update(glossary.get("global", {}))
     replacements.update(glossary.get(mode, {}))
     for source, target in sorted(replacements.items(), key=lambda item: len(item[0]), reverse=True):
-        pattern = re.compile(re.escape(source), flags=re.IGNORECASE)
+        pattern = re.compile(rf"(?<!\w){re.escape(source)}(?!\w)", flags=re.IGNORECASE)
         text = pattern.sub(target, text)
     return _normalize_spacing(text)
 

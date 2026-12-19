@@ -1,0 +1,21 @@
+{
+  "version": "recovery-en-es-v1",
+  "split": "dev",
+  "ballot_sha256": "cd1c1796d81a4bd139de4dcc921ec1b3f0d355c0c20833581e3779305fb432e2",
+  "ratings_sha256": "2c508bb7daf2836d982421f610585f7f55f657a9dc67f77087d8cc6c2fe7679b",
+  "n": 54,
+  "baseline_errors": 14,
+  "candidate_errors": 2,
+  "corrected": 12,
+  "introduced": 0,
+  "both_faithful": 40,
+  "baseline_voice_wins": 11,
+  "candidate_voice_wins": 19,
+  "voice_ties": 10,
+  "baseline_errors_per_100": 25.925925925925927,
+  "candidate_errors_per_100": 3.7037037037037037,
+  "candidate_minus_baseline_errors_per_100_95_interval": [
+    -33.333333333333336,
+    -11.11111111111111
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "runtime": "ggml-org/llama.cpp@b12973",
+  "quantization": "Q8_0",
+  "validation": {
+    "seed": 34035,
+    "passages_per_testament": 40,
+    "qualitative_verses": 10
+  },
+  "selection": "Within each size tier, maximize validation chrF++ and break ties by verbatim verse count. Evaluate the two selected models on every original test passage.",
+  "test_reading": {
+    "john_14_17": "Retain Spirit of reality, both negatives, and the change from with you to in you.",
+    "psalms_31_16": "Retain both petitions and the edition's wording for lovingkindness.",
+    "deuteronomy_1_29": "Retain two negative exhortations addressed to a plural audience.",
+    "john_8_51": "Retain the repeated affirmation and the categorical denial of seeing death.",
+    "1samuel_1_5": "Identify Hannah as Ana, retain the double portion, and attribute the closed womb to Jehovah."
+  },
+  "large_sft_reading": {
+    "john_14_24": "Keep the two negatives in the first clause, plural words followed by singular word, and attribution to the Father.",
+    "1corinthians_2_10": "Keep both references to the Spirit, the full scope of the search, and the depths of God.",
+    "isaiah_26_16": "Retain the whispered prayer, the addressee, and the cause given for the prayer."
+  },
+  "large_sft_confirmation": "If supervised token loss improves on the separate 64-verse validation sample, evaluate the saved Gemma checkpoint with the deployed full-model decoder on all 3,043 test verses. This rule was set before the SFT run produced its post-training validation or generation results.",
+  "native_training_sources": {
+    "index-2b": {"repo": "IndexTeam/Index-Translate-2B", "revision": "9bc08445315723eb9b77d1b93505915eb03c3f01", "transformers": "5.3.0"},
+    "gemma-31b": {"repo": "google/gemma-4-31B-it", "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475", "transformers": "5.5.4"}
+  },
+  "models": {
+    "index-2b": {
+      "tier": "compact",
+      "repo": "IndexTeam/Index-Translate-2B-GGUF",
+      "revision": "3a0eca6ce931d88d00614d427ab3ed8ff0743902",
+      "file": "Index-Translate-2B.Q8_0.gguf",
+      "sha256": "a09d287f41d297206947a2e51acc29dd03c8b22356111fdb1e289c0c97c173f3"
+    },
+    "qwen-4b": {
+      "tier": "compact",
+      "repo": "ggml-org/Qwen3.5-4B-GGUF",
+      "revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+      "file": "Qwen3.5-4B-Q8_0.gguf",
+      "sha256": "1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5"
+    },
+    "index-35b": {
+      "tier": "large",
+      "repo": "IndexTeam/Index-Translate-35B-A3B-preview-GGUF",
+      "revision": "3319ce338363a181c6c20c06b7379063d9baf484",
+      "file": "Index-Translate-35B-A3B-preview.Q8_0.gguf",
+      "sha256": "066fe7db409c1fb41f5b0016e8c43cd1b683b6c6f61eb037283e4ad0a4ceac2a"
+    },
+    "gemma-31b": {
+      "tier": "large",
+      "repo": "ggml-org/gemma-4-31B-it-GGUF",
+      "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+      "file": "gemma-4-31B-it-Q8_0.gguf",
+      "sha256": "fcd52cebacb165a98df5abe6fb70dbf076835f4a06e064ffb33dd739b8835c9c"
+    },
+    "hy-7b": {
+      "tier": "compact",
+      "repo": "tencent/Hy-MT2-7B-GGUF",
+      "revision": "0924f827befbb4f3db4cea8a07dc74fa94024662",
+      "file": "HY-MT2-7B-Q8_0.gguf",
+      "sha256": "58b3ad55dd6f6fa08c695cddc34fb5f8f708a844f78ae10508071914b0ed67c0"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "splits": {
+    "train": {
+      "verses": 1722,
+      "verses_per_language": 574,
+      "chapters": [
+        [
+          "matthew",
+          40,
+          3
+        ],
+        [
+          "matthew",
+          40,
+          5
+        ],
+        [
+          "matthew",
+          40,
+          6
+        ],
+        [
+          "matthew",
+          40,
+          8
+        ],
+        [
+          "john",
+          43,
+          1
+        ],
+        [
+          "john",
+          43,
+          6
+        ],
+        [
+          "john",
+          43,
+          10
+        ],
+        [
+          "john",
+          43,
+          15
+        ],
+        [
+          "romans",
+          45,
+          1
+        ],
+        [
+          "romans",
+          45,
+          3
+        ],
+        [
+          "romans",
+          45,
+          5
+        ],
+        [
+          "romans",
+          45,
+          6
+        ],
+        [
+          "1corinthians",
+          46,
+          1
+        ],
+        [
+          "1corinthians",
+          46,
+          3
+        ],
+        [
+          "1corinthians",
+          46,
+          12
+        ],
+        [
+          "1corinthians",
+          46,
+          15
+        ]
+      ],
+      "sha256": "77268a24c9a096aeb0dab229943a88b693d5b4366790c902238c19aee6bc0446"
+    },
+    "validation": {
+      "verses": 315,
+      "verses_per_language": 105,
+      "chapters": [
+        [
+          "mark",
+          41,
+          2
+        ],
+        [
+          "john",
+          43,
+          2
+        ],
+        [
+          "romans",
+          45,
+          8
+        ],
+        [
+          "1corinthians",
+          46,
+          13
+        ]
+      ],
+      "sha256": "8b27aca583f4d312f52c1c608028aea6019c1b0976169ab25853ec8b517556ef"
+    }
+  }
+}

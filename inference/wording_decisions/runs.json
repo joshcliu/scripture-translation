@@ -1,0 +1,124 @@
+{
+  "common": {
+    "base_model": "Qwen/Qwen3-4B-Base",
+    "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "trainable_parameters": 4022468096,
+    "world_size": 4,
+    "lr": 0.00001,
+    "seed": 37,
+    "tokens_per_gpu": 2400,
+    "epochs": 1,
+    "format": "marked-original",
+    "match_original_batches": false,
+    "steps": 966,
+    "train_sha256": "f9bd44f0ba0b9029b7779cd74cf0015d2912aafb66ead4bb012fd42a243d2b33",
+    "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b",
+    "smoke": false,
+    "checkpoints": [
+      {
+        "step": 483,
+        "validation_nll": 0.5322806363324757
+      },
+      {
+        "step": 966,
+        "validation_nll": 0.48103128212359
+      }
+    ],
+    "base_validation_nll": 0.9029729829476812,
+    "best_checkpoint": "step-966",
+    "complete": true
+  },
+  "ordinary": {
+    "base_model": "runs/wording-01-common/step-966",
+    "base_revision": null,
+    "trainable_parameters": 4022468096,
+    "world_size": 2,
+    "lr": 0.000004,
+    "seed": 37,
+    "tokens_per_gpu": 2400,
+    "epochs": 2,
+    "format": "marked-original",
+    "match_original_batches": false,
+    "steps": 155,
+    "train_sha256": "f9bd44f0ba0b9029b7779cd74cf0015d2912aafb66ead4bb012fd42a243d2b33",
+    "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b",
+    "smoke": false,
+    "checkpoints": [
+      {
+        "step": 155,
+        "validation_nll": 0.674339183890356
+      }
+    ],
+    "curriculum_arm": "ordinary",
+    "curriculum_sha256": "8581832091f064b55c461b89ad35bd84fa0d230323801ec3828436230899609b",
+    "curriculum_rows": 960,
+    "batch_order_sha256": "64473356a06f35d6511c54bac2d4cd8285a64e9d4974af88e4a8c33dbca9327c",
+    "supervised_tokens_per_epoch": 38427,
+    "input_and_target_tokens_per_epoch": 323890,
+    "base_validation_nll": 0.4810067257664278,
+    "best_checkpoint": "step-155",
+    "complete": true
+  },
+  "choices": {
+    "base_model": "runs/wording-01-common/step-966",
+    "base_revision": null,
+    "trainable_parameters": 4022468096,
+    "world_size": 2,
+    "lr": 0.000004,
+    "seed": 37,
+    "tokens_per_gpu": 2400,
+    "epochs": 2,
+    "format": "marked-original",
+    "match_original_batches": false,
+    "steps": 155,
+    "train_sha256": "f9bd44f0ba0b9029b7779cd74cf0015d2912aafb66ead4bb012fd42a243d2b33",
+    "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b",
+    "smoke": false,
+    "checkpoints": [
+      {
+        "step": 155,
+        "validation_nll": 0.6699412172837614
+      }
+    ],
+    "curriculum_arm": "choices",
+    "curriculum_sha256": "8581832091f064b55c461b89ad35bd84fa0d230323801ec3828436230899609b",
+    "curriculum_rows": 960,
+    "batch_order_sha256": "64473356a06f35d6511c54bac2d4cd8285a64e9d4974af88e4a8c33dbca9327c",
+    "supervised_tokens_per_epoch": 39003,
+    "input_and_target_tokens_per_epoch": 328400,
+    "base_validation_nll": 0.4810067257664278,
+    "best_checkpoint": "step-155",
+    "complete": true
+  },
+  "decisions": {
+    "base_model": "runs/wording-01-common/step-966",
+    "base_revision": null,
+    "trainable_parameters": 4022468096,
+    "world_size": 2,
+    "lr": 0.000004,
+    "seed": 37,
+    "tokens_per_gpu": 2400,
+    "epochs": 2,
+    "format": "marked-original",
+    "match_original_batches": false,
+    "steps": 155,
+    "train_sha256": "f9bd44f0ba0b9029b7779cd74cf0015d2912aafb66ead4bb012fd42a243d2b33",
+    "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b",
+    "smoke": false,
+    "checkpoints": [
+      {
+        "step": 155,
+        "validation_nll": 0.6708981861038225
+      }
+    ],
+    "curriculum_arm": "decisions",
+    "curriculum_sha256": "8581832091f064b55c461b89ad35bd84fa0d230323801ec3828436230899609b",
+    "curriculum_rows": 960,
+    "batch_order_sha256": "64473356a06f35d6511c54bac2d4cd8285a64e9d4974af88e4a8c33dbca9327c",
+    "supervised_tokens_per_epoch": 39003,
+    "input_and_target_tokens_per_epoch": 331315,
+    "base_validation_nll": 0.4810067257664278,
+    "best_checkpoint": "step-155",
+    "complete": true
+  }
+}

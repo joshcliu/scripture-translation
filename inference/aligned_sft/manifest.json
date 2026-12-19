@@ -1,0 +1,140 @@
+{
+  "seed": 61207,
+  "oshb_revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "ebible_revision": "2bde52b4c2cfd7056cf4ed07c48969647df79744",
+  "excluded_before_splitting": {
+    "Aramaic, mixed language or missing Hebrew text": 269,
+    "partial or conflicting Hebrew versification": 16,
+    "unshifted Psalm first verse with possible superscription": 87,
+    "unavailable Greek or differing verse divisions": 86
+  },
+  "test_chapters": [
+    "genesis_10",
+    "deuteronomy_9",
+    "judges_7",
+    "joshua_1",
+    "proverbs_4",
+    "psalms_55",
+    "jeremiah_14",
+    "amos_3",
+    "matthew_1",
+    "matthew_16",
+    "acts_6",
+    "acts_23",
+    "2corinthians_9",
+    "philippians_1",
+    "revelation_9",
+    "revelation_19"
+  ],
+  "blind_passages": [
+    [
+      "genesis_10_11",
+      "genesis_10_12",
+      "genesis_10_13"
+    ],
+    [
+      "deuteronomy_9_23",
+      "deuteronomy_9_24",
+      "deuteronomy_9_25"
+    ],
+    [
+      "judges_7_20",
+      "judges_7_21",
+      "judges_7_22"
+    ],
+    [
+      "joshua_1_9",
+      "joshua_1_10",
+      "joshua_1_11"
+    ],
+    [
+      "proverbs_4_11",
+      "proverbs_4_12",
+      "proverbs_4_13"
+    ],
+    [
+      "psalms_55_1",
+      "psalms_55_2",
+      "psalms_55_3"
+    ],
+    [
+      "jeremiah_14_9",
+      "jeremiah_14_10",
+      "jeremiah_14_11"
+    ],
+    [
+      "amos_3_11",
+      "amos_3_12",
+      "amos_3_13"
+    ],
+    [
+      "matthew_1_23",
+      "matthew_1_24",
+      "matthew_1_25"
+    ],
+    [
+      "matthew_16_20",
+      "matthew_16_21",
+      "matthew_16_22"
+    ],
+    [
+      "acts_6_2",
+      "acts_6_3",
+      "acts_6_4"
+    ],
+    [
+      "acts_23_23",
+      "acts_23_24",
+      "acts_23_25"
+    ],
+    [
+      "2corinthians_9_3",
+      "2corinthians_9_4",
+      "2corinthians_9_5"
+    ],
+    [
+      "philippians_1_8",
+      "philippians_1_9",
+      "philippians_1_10"
+    ],
+    [
+      "revelation_9_2",
+      "revelation_9_3",
+      "revelation_9_4"
+    ],
+    [
+      "revelation_19_1",
+      "revelation_19_2",
+      "revelation_19_3"
+    ]
+  ],
+  "splits": {
+    "train": {
+      "verses": 24496,
+      "chapters": 928,
+      "languages": {
+        "hebrew": 18316,
+        "greek": 6180
+      },
+      "sha256": "3bab7c9cc16ee62e1170ff51b101b10e5651c9f7241426a1ef170c0d17fab6c4"
+    },
+    "validation": {
+      "verses": 2745,
+      "chapters": 118,
+      "languages": {
+        "hebrew": 2068,
+        "greek": 677
+      },
+      "sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+    },
+    "test": {
+      "verses": 381,
+      "chapters": 16,
+      "languages": {
+        "hebrew": 191,
+        "greek": 190
+      },
+      "sha256": "9c046211af58539f8e2b50efc984e944198bd6d6d7397ed7a20c65ed6bf2048c"
+    }
+  }
+}

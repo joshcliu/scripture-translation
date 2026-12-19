@@ -1,0 +1,18 @@
+{
+  "version": "open-scripture-transfer-01",
+  "name": "Helsinki OPUS-MT, English verse, four beams",
+  "base_models": [
+    "Helsinki-NLP/opus-mt-en-es@5bc4493d463cf000c1f0b50f8d56886a392ed4ab"
+  ],
+  "project_checkpoints": [],
+  "retrieval_sha256": [],
+  "target_access": "none",
+  "reserved_data_excluded": true,
+  "transformers": "5.3.0",
+  "num_beams": 4,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "inputs_sha256": "05110a8a789fd24c84a54ff8567906ce7d2c1ecc9c9c77b07535bf8bb263d003",
+  "predictions_sha256": "8edfefb4b9ba072bf26c70da4cfbccca0bf6860e1edddb7b0a1da3494da0e618",
+  "panel_sha256": "48afc73a5638b1c68946e4015017ef5ef155ff52093d5c061698609e440f9edf"
+}

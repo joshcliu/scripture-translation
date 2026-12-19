@@ -1,0 +1,14 @@
+{
+  "base": {
+    "verses": 106,
+    "passages": 37,
+    "chrf": 58.599985739912384,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1"
+  },
+  "tuned": {
+    "verses": 106,
+    "passages": 37,
+    "chrf": 70.49383517408916,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "version": "recovery-en-es-v1",
+  "split": "dev",
+  "verses": 54,
+  "judge_weights_sha256": "1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5",
+  "systems": {
+    "baseline": {
+      "file": "predictions.jsonl",
+      "sha256": "40adcca19da67b5a14561ec73d269ff8e3e3ce8227faf59e5469cf92a64699e4",
+      "run": {},
+      "archive_stop_reasons_before_subsetting": {
+        "eos": 1049
+      }
+    },
+    "candidate": {
+      "file": "predictions.jsonl",
+      "sha256": "295bb2737d72bb8dc35483a7834a4c777ed200cb302e5b77c6fe19e36874d025",
+      "run": {},
+      "archive_stop_reasons_before_subsetting": {
+        "stop": 1048,
+        "token_limit": 1
+      }
+    }
+  },
+  "controls": {
+    "observed": {
+      "errors": 12,
+      "caught": 9,
+      "faithful": 12,
+      "false_alarms": 2
+    },
+    "edited": {
+      "errors": 12,
+      "caught": 12,
+      "faithful": 12,
+      "false_alarms": 1
+    }
+  },
+  "flagged": {
+    "baseline": 13,
+    "candidate": 5
+  },
+  "new_flags": [
+    "1corinthians_4_10"
+  ],
+  "cleared_flags": [
+    "1samuel_19_21",
+    "1kings_18_38",
+    "isaiah_26_3",
+    "lamentations_3_48",
+    "john_8_7",
+    "acts_20_15",
+    "romans_12_19",
+    "1john_5_20",
+    "revelation_4_8"
+  ],
+  "flags": {
+    "baseline": {
+      "genesis_5_31": false,
+      "genesis_32_23": false,
+      "genesis_45_23": false,
+      "exodus_11_2": false,
+      "exodus_18_21": false,
+      "deuteronomy_1_37": false,
+      "deuteronomy_24_7": false,
+      "deuteronomy_28_45": false,
+      "joshua_5_1": false,
+      "1samuel_1_18": false,
+      "1samuel_19_21": true,
+      "2samuel_5_11": false,
+      "1kings_9_20": false,
+      "1kings_18_38": true,
+      "2chronicles_12_14": false,
+      "esther_7_9": false,
+      "job_10_11": false,
+      "job_36_11": false,
+      "psalms_49_7": false,
+      "psalms_97_8": false,
+      "psalms_141_5": true,
+      "psalms_147_12": true,
+      "ecclesiastes_1_14": false,
+      "ecclesiastes_8_4": false,
+      "isaiah_21_13": true,
+      "isaiah_26_3": true,
+      "isaiah_47_3": false,
+      "jeremiah_46_13": false,
+      "jeremiah_48_24": false,
+      "lamentations_3_48": true,
+      "daniel_3_27": false,
+      "amos_6_9": false,
+      "matthew_2_12": false,
+      "matthew_9_11": false,
+      "matthew_21_2": true,
+      "matthew_28_7": false,
+      "mark_8_22": false,
+      "john_8_7": true,
+      "john_12_14": false,
+      "john_14_2": false,
+      "acts_10_27": false,
+      "acts_12_18": false,
+      "acts_20_15": true,
+      "acts_21_3": false,
+      "romans_12_19": true,
+      "1corinthians_2_10": false,
+      "1corinthians_4_10": false,
+      "1corinthians_9_20": false,
+      "hebrews_2_14": false,
+      "james_5_17": false,
+      "1john_5_20": true,
+      "revelation_4_8": true,
+      "revelation_6_16": false,
+      "revelation_17_12": false
+    },
+    "candidate": {
+      "genesis_5_31": false,
+      "genesis_32_23": false,
+      "genesis_45_23": false,
+      "exodus_11_2": false,
+      "exodus_18_21": false,
+      "deuteronomy_1_37": false,
+      "deuteronomy_24_7": false,
+      "deuteronomy_28_45": false,
+      "joshua_5_1": false,
+      "1samuel_1_18": false,
+      "1samuel_19_21": false,
+      "2samuel_5_11": false,
+      "1kings_9_20": false,
+      "1kings_18_38": false,
+      "2chronicles_12_14": false,
+      "esther_7_9": false,
+      "job_10_11": false,
+      "job_36_11": false,
+      "psalms_49_7": false,
+      "psalms_97_8": false,
+      "psalms_141_5": true,
+      "psalms_147_12": true,
+      "ecclesiastes_1_14": false,
+      "ecclesiastes_8_4": false,
+      "isaiah_21_13": true,
+      "isaiah_26_3": false,
+      "isaiah_47_3": false,
+      "jeremiah_46_13": false,
+      "jeremiah_48_24": false,
+      "lamentations_3_48": false,
+      "daniel_3_27": false,
+      "amos_6_9": false,
+      "matthew_2_12": false,
+      "matthew_9_11": false,
+      "matthew_21_2": true,
+      "matthew_28_7": false,
+      "mark_8_22": false,
+      "john_8_7": false,
+      "john_12_14": false,
+      "john_14_2": false,
+      "acts_10_27": false,
+      "acts_12_18": false,
+      "acts_20_15": false,
+      "acts_21_3": false,
+      "romans_12_19": false,
+      "1corinthians_2_10": false,
+      "1corinthians_4_10": true,
+      "1corinthians_9_20": false,
+      "hebrews_2_14": false,
+      "james_5_17": false,
+      "1john_5_20": false,
+      "revelation_4_8": false,
+      "revelation_6_16": false,
+      "revelation_17_12": false
+    }
+  },
+  "agreement_with_blind_reader": {
+    "baseline": {
+      "caught": 6,
+      "missed": 8,
+      "false_alarms": 7,
+      "both_faithful": 33
+    },
+    "candidate": {
+      "caught": 1,
+      "missed": 1,
+      "false_alarms": 4,
+      "both_faithful": 48
+    }
+  }
+}

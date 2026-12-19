@@ -1,0 +1,1405 @@
+{
+  "version": "recovery-en-es-v1",
+  "manifest_sha256": "6ba1a9df4606097dd524232e2263dec500bbe660357be9e81ed4d1822e67aa6a",
+  "systems": {
+    "qwen-4b": {
+      "predictions": "inference/robustness/selected-test/predictions.jsonl",
+      "sha256": "40adcca19da67b5a14561ec73d269ff8e3e3ce8227faf59e5469cf92a64699e4",
+      "archive_stops": {
+        "eos": 1049
+      },
+      "quick": {
+        "balanced_chrf": 68.48495143046831,
+        "corpus_chrf": 69.59075275389051,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 216,
+        "chapters": 54,
+        "verbatim": 2,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 0,
+            "matches": 0
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 52,
+          "matching_counts": 50
+        },
+        "sections": {
+          "Law": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 72.36439738198413
+          },
+          "History": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 68.67350469362489
+          },
+          "Poetry and Wisdom": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 67.86256562699192
+          },
+          "Prophets": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 69.11772439472976
+          },
+          "Gospels": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 73.91399161664754
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 64.02610675688177
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 61.73991563762701
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 24,
+            "mean_chapter_chrf": 70.18140533525951
+          }
+        }
+      },
+      "dev": {
+        "balanced_chrf": 69.44444653019482,
+        "corpus_chrf": 71.49879055015766,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 3043,
+        "chapters": 119,
+        "verbatim": 79,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 20,
+            "matches": 20
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 1,
+            "matches": 1
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 1,
+            "matches": 1
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 4,
+            "matches": 4
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 8,
+            "matches": 8
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 781,
+          "matching_counts": 769
+        },
+        "sections": {
+          "Law": {
+            "chapters": 19,
+            "verses": 596,
+            "mean_chapter_chrf": 72.91723749250595
+          },
+          "History": {
+            "chapters": 25,
+            "verses": 637,
+            "mean_chapter_chrf": 73.64162086929734
+          },
+          "Poetry and Wisdom": {
+            "chapters": 22,
+            "verses": 390,
+            "mean_chapter_chrf": 71.30775990759346
+          },
+          "Prophets": {
+            "chapters": 27,
+            "verses": 602,
+            "mean_chapter_chrf": 71.48705957992314
+          },
+          "Gospels": {
+            "chapters": 12,
+            "verses": 477,
+            "mean_chapter_chrf": 72.26574841414987
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 151,
+            "mean_chapter_chrf": 61.90337343042047
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 85,
+            "mean_chapter_chrf": 62.29378752516849
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 105,
+            "mean_chapter_chrf": 69.73898502249989
+          }
+        }
+      }
+    },
+    "gemma-31b": {
+      "predictions": "inference/model_sizes/test/gemma-31b/predictions.jsonl",
+      "sha256": "295bb2737d72bb8dc35483a7834a4c777ed200cb302e5b77c6fe19e36874d025",
+      "archive_stops": {
+        "stop": 1048,
+        "token_limit": 1
+      },
+      "quick": {
+        "balanced_chrf": 68.26831920829176,
+        "corpus_chrf": 69.12600773875143,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 216,
+        "chapters": 54,
+        "verbatim": 1,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 0,
+            "matches": 0
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 52,
+          "matching_counts": 52
+        },
+        "sections": {
+          "Law": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 72.39344161676512
+          },
+          "History": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 67.92886449925412
+          },
+          "Poetry and Wisdom": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 67.78680645551006
+          },
+          "Prophets": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 67.75453542070306
+          },
+          "Gospels": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 73.12033294519081
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 64.54530162580403
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 62.14012860950033
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 24,
+            "mean_chapter_chrf": 70.47714249360651
+          }
+        }
+      },
+      "dev": {
+        "balanced_chrf": 69.58960034914499,
+        "corpus_chrf": 71.00424472547306,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 3043,
+        "chapters": 119,
+        "verbatim": 66,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 20,
+            "matches": 11
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 1,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 1,
+            "matches": 1
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 4,
+            "matches": 4
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 8,
+            "matches": 8
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 781,
+          "matching_counts": 772
+        },
+        "sections": {
+          "Law": {
+            "chapters": 19,
+            "verses": 596,
+            "mean_chapter_chrf": 72.36449784828234
+          },
+          "History": {
+            "chapters": 25,
+            "verses": 637,
+            "mean_chapter_chrf": 72.33264955799339
+          },
+          "Poetry and Wisdom": {
+            "chapters": 22,
+            "verses": 390,
+            "mean_chapter_chrf": 71.18001335314423
+          },
+          "Prophets": {
+            "chapters": 27,
+            "verses": 602,
+            "mean_chapter_chrf": 71.00870746938719
+          },
+          "Gospels": {
+            "chapters": 12,
+            "verses": 477,
+            "mean_chapter_chrf": 71.37479691092254
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 151,
+            "mean_chapter_chrf": 62.67064514209966
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 85,
+            "mean_chapter_chrf": 65.00374477324092
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 105,
+            "mean_chapter_chrf": 70.78174773808965
+          }
+        }
+      }
+    },
+    "index-2b-sft": {
+      "predictions": "inference/model_sizes/test/index-2b-sft/predictions.jsonl",
+      "sha256": "226186a0f60011b6c246248db00647e960782a12530ce4502b24340d8f4ee0a1",
+      "archive_stops": {
+        "stop": 1049
+      },
+      "quick": {
+        "balanced_chrf": 65.20093997602842,
+        "corpus_chrf": 66.239177061895,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 216,
+        "chapters": 54,
+        "verbatim": 1,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 0,
+            "matches": 0
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 52,
+          "matching_counts": 51
+        },
+        "sections": {
+          "Law": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 70.42875923911653
+          },
+          "History": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 64.57133774837456
+          },
+          "Poetry and Wisdom": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 63.262010961590164
+          },
+          "Prophets": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 66.06762789128645
+          },
+          "Gospels": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 68.27103187397616
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 59.592628263327015
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 60.954858588892236
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 24,
+            "mean_chapter_chrf": 68.45926524166428
+          }
+        }
+      },
+      "dev": {
+        "balanced_chrf": 66.06502088036524,
+        "corpus_chrf": 67.88759768449624,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 3043,
+        "chapters": 119,
+        "verbatim": 38,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 20,
+            "matches": 20
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 2,
+            "matches": 1
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 1,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 2,
+            "matches": 1
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 1,
+            "matches": 1
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 4,
+            "matches": 4
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 8,
+            "matches": 8
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 781,
+          "matching_counts": 763
+        },
+        "sections": {
+          "Law": {
+            "chapters": 19,
+            "verses": 596,
+            "mean_chapter_chrf": 69.807187365121
+          },
+          "History": {
+            "chapters": 25,
+            "verses": 637,
+            "mean_chapter_chrf": 70.00247091110958
+          },
+          "Poetry and Wisdom": {
+            "chapters": 22,
+            "verses": 390,
+            "mean_chapter_chrf": 66.93127479447608
+          },
+          "Prophets": {
+            "chapters": 27,
+            "verses": 602,
+            "mean_chapter_chrf": 67.75847338559676
+          },
+          "Gospels": {
+            "chapters": 12,
+            "verses": 477,
+            "mean_chapter_chrf": 68.26403251744806
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 151,
+            "mean_chapter_chrf": 58.804065170976145
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 85,
+            "mean_chapter_chrf": 61.086022870173665
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 105,
+            "mean_chapter_chrf": 65.86664002802068
+          }
+        }
+      }
+    },
+    "hy-mt2-7b": {
+      "predictions": "inference/model_sizes/test/hy-7b/predictions.jsonl",
+      "sha256": "b8763c30ddef58ecbc928d903c9113285cb4122177c1b5722a42a70788dfc5b2",
+      "archive_stops": {
+        "stop": 1049
+      },
+      "quick": {
+        "balanced_chrf": 64.9254608015013,
+        "corpus_chrf": 65.43193136205583,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 216,
+        "chapters": 54,
+        "verbatim": 2,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 0,
+            "matches": 0
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 52,
+          "matching_counts": 50
+        },
+        "sections": {
+          "Law": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 68.5467713456
+          },
+          "History": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 64.66991743158863
+          },
+          "Poetry and Wisdom": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 66.59673655637384
+          },
+          "Prophets": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 63.62659876164285
+          },
+          "Gospels": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 66.23912405936082
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 58.936050121883554
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 60.96026935104027
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 24,
+            "mean_chapter_chrf": 69.82821878452046
+          }
+        }
+      },
+      "dev": {
+        "balanced_chrf": 64.88548670093368,
+        "corpus_chrf": 66.19853630018349,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 3043,
+        "chapters": 119,
+        "verbatim": 46,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 20,
+            "matches": 9
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 2,
+            "matches": 1
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 1,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 1,
+            "matches": 1
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 4,
+            "matches": 3
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 8,
+            "matches": 8
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 781,
+          "matching_counts": 737
+        },
+        "sections": {
+          "Law": {
+            "chapters": 19,
+            "verses": 596,
+            "mean_chapter_chrf": 68.16504215736433
+          },
+          "History": {
+            "chapters": 25,
+            "verses": 637,
+            "mean_chapter_chrf": 67.95542048450548
+          },
+          "Poetry and Wisdom": {
+            "chapters": 22,
+            "verses": 390,
+            "mean_chapter_chrf": 65.10941984313334
+          },
+          "Prophets": {
+            "chapters": 27,
+            "verses": 602,
+            "mean_chapter_chrf": 65.97353258084354
+          },
+          "Gospels": {
+            "chapters": 12,
+            "verses": 477,
+            "mean_chapter_chrf": 66.84124745854916
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 151,
+            "mean_chapter_chrf": 57.86650690422623
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 85,
+            "mean_chapter_chrf": 59.48409583260728
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 105,
+            "mean_chapter_chrf": 67.68862834624005
+          }
+        }
+      }
+    },
+    "opus-mt": {
+      "predictions": "benchmarks/spanish_v1/opus-predictions.jsonl",
+      "sha256": "841d61dee5a03763fd34e82f55282c0a642ff95b33b95f419f2c1c2ce299978a",
+      "archive_stops": {},
+      "quick": {
+        "balanced_chrf": 63.98031164340343,
+        "corpus_chrf": 64.32226368918825,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 216,
+        "chapters": 54,
+        "verbatim": 0,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 2,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 0,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 0,
+            "matches": 0
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 52,
+          "matching_counts": 39
+        },
+        "sections": {
+          "Law": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 64.96834797806996
+          },
+          "History": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 65.1669299956418
+          },
+          "Poetry and Wisdom": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 60.74075384101546
+          },
+          "Prophets": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 62.28991349419418
+          },
+          "Gospels": {
+            "chapters": 8,
+            "verses": 32,
+            "mean_chapter_chrf": 67.00680214976806
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 60.969327522408975
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 16,
+            "mean_chapter_chrf": 64.03550403022165
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 24,
+            "mean_chapter_chrf": 66.66491413590737
+          }
+        }
+      },
+      "dev": {
+        "balanced_chrf": 63.83772151525755,
+        "corpus_chrf": 64.90342048207924,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "verses": 3043,
+        "chapters": 119,
+        "verbatim": 24,
+        "empty": 0,
+        "edition_terms": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "eligible_verses": 20,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "eligible_verses": 2,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Espíritu de realidad",
+            "eligible_verses": 1,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "eligible_verses": 2,
+            "matches": 2
+          },
+          "soulish": {
+            "target": "anímico",
+            "eligible_verses": 1,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "eligible_verses": 4,
+            "matches": 2
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "eligible_verses": 8,
+            "matches": 8
+          }
+        },
+        "poetry_breaks": {
+          "eligible_verses": 781,
+          "matching_counts": 553
+        },
+        "sections": {
+          "Law": {
+            "chapters": 19,
+            "verses": 596,
+            "mean_chapter_chrf": 66.8023122078617
+          },
+          "History": {
+            "chapters": 25,
+            "verses": 637,
+            "mean_chapter_chrf": 67.14405312163255
+          },
+          "Poetry and Wisdom": {
+            "chapters": 22,
+            "verses": 390,
+            "mean_chapter_chrf": 62.091466870729356
+          },
+          "Prophets": {
+            "chapters": 27,
+            "verses": 602,
+            "mean_chapter_chrf": 63.26266136256204
+          },
+          "Gospels": {
+            "chapters": 12,
+            "verses": 477,
+            "mean_chapter_chrf": 65.3587213026888
+          },
+          "Acts": {
+            "chapters": 4,
+            "verses": 151,
+            "mean_chapter_chrf": 58.79768106865163
+          },
+          "Romans to Philemon": {
+            "chapters": 4,
+            "verses": 85,
+            "mean_chapter_chrf": 60.867412692126635
+          },
+          "Hebrews to Revelation": {
+            "chapters": 6,
+            "verses": 105,
+            "mean_chapter_chrf": 66.37746349580766
+          }
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "meaning_qwen_judge": {
+      "observed": {
+        "errors": 12,
+        "caught": 9,
+        "faithful": 12,
+        "false_alarms": 2
+      },
+      "edited": {
+        "errors": 12,
+        "caught": 12,
+        "faithful": 12,
+        "false_alarms": 1
+      }
+    },
+    "wording_gemma_bare": {
+      "items": 96,
+      "correct_both_orders": 89,
+      "order_disagreements": 5,
+      "exclusive": 64,
+      "exclusive_correct": 62,
+      "both_faithful": 32,
+      "both_faithful_correct": 27
+    },
+    "wording_gemma_evidence": {
+      "items": 96,
+      "correct_both_orders": 92,
+      "order_disagreements": 3,
+      "exclusive": 64,
+      "exclusive_correct": 64,
+      "both_faithful": 32,
+      "both_faithful_correct": 28
+    }
+  },
+  "historical_challenge": {
+    "verses": 96,
+    "chapters": 8,
+    "corpus_chrf": {
+      "opus": 66.43850916110759,
+      "google": 72.20167923506075,
+      "gemma": 73.19198417441454,
+      "qwen_editor": 74.90938326999489,
+      "google_editor": 76.29580436780502
+    }
+  },
+  "matched_sketch5_quick": {
+    "verses": 216,
+    "same_retrieved_examples": true,
+    "files": {
+      "english": {
+        "file": "quick.english-sft.jsonl",
+        "sha256": "098499384734871d070b55c43075a2634b6c8514e0fdfa8ea128d326a4ab899d",
+        "run": {
+          "version": "recovery-en-es-v1",
+          "name": "runs/aligned-02-english/step-1475",
+          "base_models": [
+            "Qwen/Qwen3-4B-Base"
+          ],
+          "project_checkpoints": [
+            {
+              "train_sha256": "3bab7c9cc16ee62e1170ff51b101b10e5651c9f7241426a1ef170c0d17fab6c4",
+              "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+            }
+          ],
+          "training_record_sha256": "65524c9f7c94d7024585b6d48b887826fff1f200d4192d56b2440a42117a5b60",
+          "retrieval_sha256": [
+            "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a"
+          ],
+          "target_access": "protected-training-only",
+          "prompt_format": "marked",
+          "examples": 2,
+          "original_missing_fallback_to_english": 0,
+          "inputs_sha256": "d59e65d09b4b8031b1727108a6f63cbe85e6608c1c898413a44c3dedd56fe735",
+          "predictions_sha256": "098499384734871d070b55c43075a2634b6c8514e0fdfa8ea128d326a4ab899d"
+        },
+        "archive_stop_reasons_before_subsetting": {
+          "eos": 216
+        }
+      },
+      "original": {
+        "file": "quick.original-sft.jsonl",
+        "sha256": "c01205a8e83f35285ba7e0b2f5a9d2ee2468ea4fe3da404e2cb31605a186af62",
+        "run": {
+          "version": "recovery-en-es-v1",
+          "name": "runs/aligned-02-original/step-1475",
+          "base_models": [
+            "Qwen/Qwen3-4B-Base"
+          ],
+          "project_checkpoints": [
+            {
+              "train_sha256": "3bab7c9cc16ee62e1170ff51b101b10e5651c9f7241426a1ef170c0d17fab6c4",
+              "validation_sha256": "375fc55e63a5fe0c3a3ec13a9536eb4e33c60d715e384a4146d2f686f6fff81b"
+            }
+          ],
+          "training_record_sha256": "7599ed59547dc9babe9d51426ccabee26ef92fec5a1c8734a1242fc720029836",
+          "retrieval_sha256": [
+            "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a"
+          ],
+          "target_access": "protected-training-only",
+          "prompt_format": "marked-original",
+          "examples": 2,
+          "original_missing_fallback_to_english": 1,
+          "inputs_sha256": "6d14ee294d31712383de0f32d7eaf4bf1442b0e9021c4d5c81761e00089fe14e",
+          "predictions_sha256": "c01205a8e83f35285ba7e0b2f5a9d2ee2468ea4fe3da404e2cb31605a186af62"
+        },
+        "archive_stop_reasons_before_subsetting": {
+          "eos": 216
+        }
+      }
+    },
+    "balanced_chrf": {
+      "english": 69.19761227945595,
+      "original": 69.79897494621987
+    },
+    "original_minus_english": {
+      "balanced_delta": 0.6013626667639187,
+      "paired_chapter_95_interval": [
+        -0.09806179230135273,
+        1.3192511684738972
+      ],
+      "chapters_won": 31,
+      "chapters_tied": 0,
+      "chapters_lost": 23,
+      "by_section": {
+        "Law": 2.2941893732215703,
+        "History": -0.892291133580656,
+        "Poetry and Wisdom": -0.035687487277002106,
+        "Prophets": -0.3212490522445961,
+        "Gospels": 2.2300855856315565,
+        "Acts": -0.3044167376468465,
+        "Romans to Philemon": 1.3848933311246654,
+        "Hebrews to Revelation": 0.4553774548826368
+      },
+      "largest_drops": {
+        "1samuel_6": -6.8382794334210715,
+        "deuteronomy_1": -4.8212934605196125,
+        "isaiah_59": -4.300701148914726,
+        "lamentations_3": -4.22566573101264,
+        "2kings_10": -3.8109736842283297
+      }
+    }
+  },
+  "versus_qwen": {
+    "quick": {
+      "gemma-31b": {
+        "balanced_delta": -0.21663222217655687,
+        "paired_chapter_95_interval": [
+          -1.3325316774546965,
+          0.9306465317497037
+        ],
+        "chapters_won": 24,
+        "chapters_tied": 0,
+        "chapters_lost": 30,
+        "by_section": {
+          "Law": 0.029044234780982947,
+          "History": -0.7446401943707741,
+          "Poetry and Wisdom": -0.07575917148186306,
+          "Prophets": -1.3631889740266985,
+          "Gospels": -0.7936586714567255,
+          "Acts": 0.5191948689222556,
+          "Romans to Philemon": 0.40021297187332294,
+          "Hebrews to Revelation": 0.295737158346995
+        },
+        "largest_drops": {
+          "genesis_45": -13.036433639736956,
+          "matthew_14": -8.39542014080584,
+          "mark_3": -8.146570479304529,
+          "amos_6": -7.974752637362336,
+          "psalms_94": -6.95260937789142
+        }
+      },
+      "index-2b-sft": {
+        "balanced_delta": -3.2840114544398915,
+        "paired_chapter_95_interval": [
+          -4.314931948137717,
+          -2.2522584136726516
+        ],
+        "chapters_won": 11,
+        "chapters_tied": 0,
+        "chapters_lost": 43,
+        "by_section": {
+          "Law": -1.935638142867603,
+          "History": -4.102166945250332,
+          "Poetry and Wisdom": -4.600554665401759,
+          "Prophets": -3.0500965034433136,
+          "Gospels": -5.64295974267138,
+          "Acts": -4.433478493554759,
+          "Romans to Philemon": -0.785057048734771,
+          "Hebrews to Revelation": -1.722140093595229
+        },
+        "largest_drops": {
+          "psalms_94": -17.042976545518115,
+          "matthew_28": -15.281275320437878,
+          "matthew_14": -9.551861358085617,
+          "revelation_4": -8.280637765701343,
+          "1chronicles_27": -8.229113136404365
+        }
+      },
+      "hy-mt2-7b": {
+        "balanced_delta": -3.559490628967012,
+        "paired_chapter_95_interval": [
+          -5.109750199593272,
+          -2.0494969441668096
+        ],
+        "chapters_won": 16,
+        "chapters_tied": 0,
+        "chapters_lost": 38,
+        "by_section": {
+          "Law": -3.8176260363841266,
+          "History": -4.0035872620362625,
+          "Poetry and Wisdom": -1.2658290706180821,
+          "Prophets": -5.491125633086909,
+          "Gospels": -7.674867557286717,
+          "Acts": -5.09005663499822,
+          "Romans to Philemon": -0.7796462865867397,
+          "Hebrews to Revelation": -0.3531865507390535
+        },
+        "largest_drops": {
+          "deuteronomy_1": -22.045450375173466,
+          "genesis_45": -17.105408621537464,
+          "mark_3": -16.550126143066706,
+          "john_8": -15.299413457436053,
+          "matthew_14": -14.804243765115842
+        }
+      },
+      "opus-mt": {
+        "balanced_delta": -4.504639787064882,
+        "paired_chapter_95_interval": [
+          -5.666757674609522,
+          -3.266601374201645
+        ],
+        "chapters_won": 8,
+        "chapters_tied": 0,
+        "chapters_lost": 46,
+        "by_section": {
+          "Law": -7.396049403914176,
+          "History": -3.5065746979830976,
+          "Poetry and Wisdom": -7.121811785976462,
+          "Prophets": -6.827810900535582,
+          "Gospels": -6.907189466879473,
+          "Acts": -3.056779234472799,
+          "Romans to Philemon": 2.295588392594638,
+          "Hebrews to Revelation": -3.5164911993521457
+        },
+        "largest_drops": {
+          "matthew_14": -16.867837885705868,
+          "john_8": -13.666368257054145,
+          "jeremiah_41": -13.494053558238178,
+          "deuteronomy_7": -12.697936255736543,
+          "psalms_31": -12.556928079533861
+        }
+      }
+    },
+    "dev": {
+      "gemma-31b": {
+        "balanced_delta": 0.14515381895016333,
+        "paired_chapter_95_interval": [
+          -0.33830817173133504,
+          0.6479461107351874
+        ],
+        "chapters_won": 56,
+        "chapters_tied": 0,
+        "chapters_lost": 63,
+        "by_section": {
+          "Law": -0.5527396442236068,
+          "History": -1.3089713113039494,
+          "Poetry and Wisdom": -0.12774655444923155,
+          "Prophets": -0.47835211053595117,
+          "Gospels": -0.8909515032273276,
+          "Acts": 0.7672717116791858,
+          "Romans to Philemon": 2.7099572480724348,
+          "Hebrews to Revelation": 1.0427627155897596
+        },
+        "largest_drops": {
+          "psalms_4": -7.682784973252041,
+          "psalms_53": -7.359091871838373,
+          "2kings_1": -6.242238117468958,
+          "1samuel_8": -5.89416778378294,
+          "numbers_32": -4.996588607477747
+        }
+      },
+      "index-2b-sft": {
+        "balanced_delta": -3.379425649829585,
+        "paired_chapter_95_interval": [
+          -3.8000952243711423,
+          -2.9520874157303285
+        ],
+        "chapters_won": 9,
+        "chapters_tied": 0,
+        "chapters_lost": 110,
+        "by_section": {
+          "Law": -3.1100501273849517,
+          "History": -3.639149958187758,
+          "Poetry and Wisdom": -4.376485113117383,
+          "Prophets": -3.7285861943263825,
+          "Gospels": -4.0017158967018105,
+          "Acts": -3.099308259444328,
+          "Romans to Philemon": -1.2077646549948255,
+          "Hebrews to Revelation": -3.8723449944792065
+        },
+        "largest_drops": {
+          "psalms_53": -11.552023128277298,
+          "psalms_4": -11.473636580903829,
+          "psalms_21": -9.46118951603627,
+          "genesis_5": -7.961905563481849,
+          "1kings_19": -7.706177733432014
+        }
+      },
+      "hy-mt2-7b": {
+        "balanced_delta": -4.558959829261141,
+        "paired_chapter_95_interval": [
+          -5.099282076647529,
+          -4.003787837459472
+        ],
+        "chapters_won": 7,
+        "chapters_tied": 0,
+        "chapters_lost": 112,
+        "by_section": {
+          "Law": -4.7521953351416215,
+          "History": -5.68620038479186,
+          "Poetry and Wisdom": -6.198340064460126,
+          "Prophets": -5.513526999079602,
+          "Gospels": -5.424500955600706,
+          "Acts": -4.036866526194245,
+          "Romans to Philemon": -2.809691692561209,
+          "Hebrews to Revelation": -2.050356676259838
+        },
+        "largest_drops": {
+          "psalms_21": -13.857401352938453,
+          "psalms_4": -13.596065111947482,
+          "psalms_53": -12.663038176776112,
+          "joshua_5": -11.594404325813727,
+          "1samuel_19": -11.27676507965925
+        }
+      },
+      "opus-mt": {
+        "balanced_delta": -5.606725014937275,
+        "paired_chapter_95_interval": [
+          -6.164923083786555,
+          -5.0327557615918765
+        ],
+        "chapters_won": 5,
+        "chapters_tied": 0,
+        "chapters_lost": 114,
+        "by_section": {
+          "Law": -6.114925284644244,
+          "History": -6.497567747664789,
+          "Poetry and Wisdom": -9.216293036864109,
+          "Prophets": -8.224398217361099,
+          "Gospels": -6.907027111461062,
+          "Acts": -3.1056923617688454,
+          "Romans to Philemon": -1.426374833041855,
+          "Hebrews to Revelation": -3.361521526692229
+        },
+        "largest_drops": {
+          "amos_2": -16.27917185636292,
+          "psalms_21": -15.243935331366927,
+          "psalms_101": -14.699260850593369,
+          "leviticus_1": -14.45165990953464,
+          "psalms_4": -14.22173520828143
+        }
+      }
+    }
+  },
+  "blind_development_reading": {
+    "version": "recovery-en-es-v1",
+    "split": "dev",
+    "ballot_sha256": "cd1c1796d81a4bd139de4dcc921ec1b3f0d355c0c20833581e3779305fb432e2",
+    "ratings_sha256": "2c508bb7daf2836d982421f610585f7f55f657a9dc67f77087d8cc6c2fe7679b",
+    "n": 54,
+    "baseline_errors": 14,
+    "candidate_errors": 2,
+    "corrected": 12,
+    "introduced": 0,
+    "both_faithful": 40,
+    "baseline_voice_wins": 11,
+    "candidate_voice_wins": 19,
+    "voice_ties": 10,
+    "baseline_errors_per_100": 25.925925925925927,
+    "candidate_errors_per_100": 3.7037037037037037,
+    "candidate_minus_baseline_errors_per_100_95_interval": [
+      -33.333333333333336,
+      -11.11111111111111
+    ]
+  },
+  "automated_meaning": {
+    "quick": {
+      "verses": 216,
+      "flagged": {
+        "baseline": 76,
+        "candidate": 65
+      },
+      "controls": {
+        "observed": {
+          "errors": 12,
+          "caught": 9,
+          "faithful": 12,
+          "false_alarms": 2
+        },
+        "edited": {
+          "errors": 12,
+          "caught": 12,
+          "faithful": 12,
+          "false_alarms": 1
+        }
+      },
+      "scores_sha256": "c007954cb8dccecf84a05c03f722bdb37aec8426fa2bd0ef1946223e177ce21c"
+    },
+    "reading": {
+      "verses": 54,
+      "flagged": {
+        "baseline": 13,
+        "candidate": 5
+      },
+      "controls": {
+        "observed": {
+          "errors": 12,
+          "caught": 9,
+          "faithful": 12,
+          "false_alarms": 2
+        },
+        "edited": {
+          "errors": 12,
+          "caught": 12,
+          "faithful": 12,
+          "false_alarms": 1
+        }
+      },
+      "agreement_with_blind_reader": {
+        "baseline": {
+          "caught": 6,
+          "missed": 8,
+          "false_alarms": 7,
+          "both_faithful": 33
+        },
+        "candidate": {
+          "caught": 1,
+          "missed": 1,
+          "false_alarms": 4,
+          "both_faithful": 48
+        }
+      },
+      "scores_sha256": "2ddf09dc522b331b54beb36ee47e2627cc81e89b138556d762a74cf05d8e4ff1"
+    }
+  }
+}

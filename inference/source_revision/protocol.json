@@ -1,0 +1,59 @@
+{
+  "draft": "runs/marked-01/step-823",
+  "reviser": "Gemma 4 31B IT Q8_0",
+  "evaluator": "Qwen3.5-4B Q8_0",
+  "sampling_seed": 61206,
+  "blind_review_seed": 6812,
+  "blind_verses": [
+    "nahum_2_11",
+    "psalms_14_4",
+    "isaiah_30_24",
+    "jeremiah_38_25",
+    "proverbs_9_16",
+    "2chronicles_15_19",
+    "genesis_12_8",
+    "psalms_29_2",
+    "hebrews_9_17",
+    "john_2_9",
+    "1thessalonians_3_2",
+    "2corinthians_4_18",
+    "revelation_8_13",
+    "revelation_20_8",
+    "mark_2_10",
+    "2corinthians_2_17"
+  ],
+  "eligibility": "Validation only. 12 chapters per testament. One contiguous pair in each. Exclude calibration chapters. Require both sources and comparator. Separate 16-verse blind close reading, one verse per selected chapter.",
+  "main_comparisons": [
+    [
+      "draft-original",
+      "draft-en"
+    ],
+    [
+      "revise-en",
+      "draft-en"
+    ],
+    [
+      "revise-original",
+      "draft-original"
+    ],
+    [
+      "revise-three",
+      "revise-original"
+    ],
+    [
+      "revise-original",
+      "direct-original"
+    ],
+    [
+      "revise-three",
+      "direct-three"
+    ]
+  ],
+  "calibration": "Report sensitivity, false alarms and pairwise preference separately for archived and controlled examples. Lexical cutoffs leave out the whole verse. Treat machine judgments as exploratory if fewer than 10 of 12 positives or more than 2 of 12 false alarms in either group.",
+  "review": "Blind to system and duplicate answers. Flag a verse if at least one consequential semantic change. Record specific error. Prefer voice/cadence among faithful drafts, allow ties. AI reading, subject to bilingual human adjudication. Paired resampling of chapters for wording and machine-flag changes.",
+  "sha256": {
+    "calibration.json": "16d55d6574c505de3a5ea53ca47413fadead1dfccac4169b8a8b4f43d17b64e3",
+    "panel.json": "83e6344ba7d93a58a421e1d86bfe99091eed5615e629089a2b35770d1d19b251"
+  },
+  "additional_arm": "Specified after evaluator calibration and before reading translation outputs. Gemma reviews the original-informed draft against the original, English and RV1909. Return keep, one source-quoted local edit, or human referral. Retain the input draft for referred cases when scoring all 48. Compare with the original-informed draft and the unconstrained three-source revision."
+}

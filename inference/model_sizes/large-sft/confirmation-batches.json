@@ -1,0 +1,25 @@
+[
+  {
+    "batch_size": 32,
+    "start": 0,
+    "end": 160
+  },
+  {
+    "batch_size": 96,
+    "start": 160,
+    "end": 160,
+    "return_code": 1
+  },
+  {
+    "batch_size": 64,
+    "start": 160,
+    "end": 1440,
+    "return_code": 1
+  },
+  {
+    "batch_size": 32,
+    "start": 1440,
+    "end": 3043,
+    "return_code": 0
+  }
+]

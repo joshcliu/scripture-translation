@@ -1,0 +1,26 @@
+{
+  "base": "Qwen/Qwen3-4B-Base@906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "training": "One epoch of full SFT in each arm. Same verse IDs, batches, target loss, initialization, optimizer and schedule. Only the original arm sees the aligned original during drafting. Select each checkpoint by minimum validation target NLL.",
+  "editor": "Gemma 4 31B IT Q8_0. Previous unrestricted revision prompt with identical English neighbors, aligned original and two examples from the new training split. Greedy decoding. Target Spanish hidden during generation.",
+  "holdout": "Eight OT and eight NT complete chapters from the former training pool, excluded from both new checkpoints and retrieval. Two per sampling stratum. See manifest.json for frozen chapter and close-reading IDs.",
+  "primary": "Blinded reading of the same 48 final verses in sixteen contiguous three-verse passages. Mark each candidate for any consequential change to actor, action, meaning, scope, attachment, negation or omission. Record a specific reason. Only if both are faithful, compare Recovery voice, repetition, register, cadence and parallel structure; allow ties. Identical texts must receive the same judgment. One AI reader, no human adjudication.",
+  "secondary": "Word edits per 100 reference words, corpus chrF++, exact matches, truncated generations and reference-aware Qwen3.5-4B flags. Report draft and revised separately, pooled and by testament. Summarize paired differences with 3000 bootstrap resamples of whole chapters stratified by testament. The previous calibration makes machine error flags exploratory.",
+  "reading_notes_before_generation": {
+    "genesis_10": "Distinguish the person who travels from the land entered, preserve the location of Resen and the sequence of descendants. Allow conventional Spanish place-name spellings.",
+    "deuteronomy_9": "Track who is sent and who rebels. Preserve both denials and the repeated prostration with forty days and forty nights.",
+    "judges_7": "Track the two hands, the three companies, three hundred trumpets, who flees and who turns the swords against whom.",
+    "joshua_1": "Retain the paired imperatives and negatives, who gives the orders, the three days, and the purpose of taking possession.",
+    "proverbs_4": "Track who teaches and leads. Attend to walking versus running, paired lines, and personified instruction.",
+    "psalms_55": "Track the direction of hiding and hostility. Hear the repeated cause clauses and direct petition.",
+    "jeremiah_14": "Track the switch from a petition to Jehovah speaking about the people, then to His injunction to the prophet.",
+    "amos_3": "Preserve the encircling adversary and the rescue analogy with its few surviving fragments.",
+    "matthew_1": "Retain the interpretation of Emmanuel, the angel’s command and the temporal limit on Joseph knowing his wife.",
+    "matthew_16": "Retain the charge to silence, agents of suffering, passive resurrection and the force of Peter’s objection.",
+    "acts_6": "Preserve the contrast in responsibilities, the seven men, both qualifications and sustained prayer and ministry.",
+    "acts_23": "Check the counts, the third hour of the night, who is mounted, and the safe delivery to Felix.",
+    "2corinthians_9": "Track who might be ashamed, advance preparation, and the contrast between a blessing and covetousness.",
+    "philippians_1": "Track whose inward parts express the longing, increasing love in knowledge and discernment, and testing and approving what is excellent.",
+    "revelation_9": "Keep pit, smoke and darkening connected, who receives authority, and the restriction on whom the locusts may harm.",
+    "revelation_19": "Preserve ownership of salvation, the agent responsible for the blood, the second Hallelujah and the continuing smoke."
+  }
+}

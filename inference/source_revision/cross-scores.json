@@ -1,0 +1,246 @@
+{
+  "systems": {
+    "original-only-at-editor/all": {
+      "verses": 48,
+      "flagged": 11,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 31.555555555555557,
+      "chrf": 74.87644720004249
+    },
+    "original-only-at-editor/hebrew": {
+      "verses": 24,
+      "flagged": 6,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 23.570190641247834,
+      "chrf": 79.4733015943662
+    },
+    "original-only-at-editor/greek": {
+      "verses": 24,
+      "flagged": 5,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 39.96350364963504,
+      "chrf": 70.08664063757938
+    },
+    "original-only-at-drafter/all": {
+      "verses": 48,
+      "flagged": 13,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 31.733333333333334,
+      "chrf": 74.08002288210706
+    },
+    "original-only-at-drafter/hebrew": {
+      "verses": 24,
+      "flagged": 8,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 25.303292894280762,
+      "chrf": 78.2713800895495
+    },
+    "original-only-at-drafter/greek": {
+      "verses": 24,
+      "flagged": 5,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 38.503649635036496,
+      "chrf": 69.7075184225006
+    },
+    "direct-en/all": {
+      "verses": 48,
+      "flagged": 14,
+      "exact": 1,
+      "limit": 0,
+      "edits_per_100": 34.22222222222222,
+      "chrf": 72.07101636849168
+    },
+    "direct-en/hebrew": {
+      "verses": 24,
+      "flagged": 7,
+      "exact": 1,
+      "limit": 0,
+      "edits_per_100": 29.2894280762565,
+      "chrf": 74.50640405389535
+    },
+    "direct-en/greek": {
+      "verses": 24,
+      "flagged": 7,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 39.416058394160586,
+      "chrf": 69.5148652447853
+    },
+    "revise-en/all": {
+      "verses": 48,
+      "flagged": 11,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 31.555555555555557,
+      "chrf": 74.46482724273764
+    },
+    "revise-en/hebrew": {
+      "verses": 24,
+      "flagged": 6,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 24.4367417677643,
+      "chrf": 79.00613300588985
+    },
+    "revise-en/greek": {
+      "verses": 24,
+      "flagged": 5,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 39.051094890510946,
+      "chrf": 69.71933395558489
+    },
+    "revise-original/all": {
+      "verses": 48,
+      "flagged": 10,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 31.466666666666665,
+      "chrf": 74.35786465282355
+    },
+    "revise-original/hebrew": {
+      "verses": 24,
+      "flagged": 7,
+      "exact": 2,
+      "limit": 0,
+      "edits_per_100": 24.263431542461007,
+      "chrf": 78.9602516787873
+    },
+    "revise-original/greek": {
+      "verses": 24,
+      "flagged": 3,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 39.051094890510946,
+      "chrf": 69.5589737046739
+    },
+    "direct-original/all": {
+      "verses": 48,
+      "flagged": 11,
+      "exact": 1,
+      "limit": 0,
+      "edits_per_100": 34.48888888888889,
+      "chrf": 71.93848548405961
+    },
+    "direct-original/hebrew": {
+      "verses": 24,
+      "flagged": 6,
+      "exact": 1,
+      "limit": 0,
+      "edits_per_100": 29.80935875216638,
+      "chrf": 74.43484237454413
+    },
+    "direct-original/greek": {
+      "verses": 24,
+      "flagged": 5,
+      "exact": 0,
+      "limit": 0,
+      "edits_per_100": 39.416058394160586,
+      "chrf": 69.32610394451896
+    }
+  },
+  "paired": {
+    "original-only-at-editor minus revise-en": {
+      "flagged_per_100": {
+        "delta": 0.0,
+        "interval": [
+          -6.25,
+          6.25
+        ]
+      },
+      "edits_per_100": {
+        "delta": 0.0,
+        "interval": [
+          -1.4976919738006331,
+          1.5249716769405075
+        ]
+      }
+    },
+    "revise-original minus original-only-at-drafter": {
+      "flagged_per_100": {
+        "delta": -6.25,
+        "interval": [
+          -12.5,
+          0.0
+        ]
+      },
+      "edits_per_100": {
+        "delta": -0.26666666666666666,
+        "interval": [
+          -1.7543859649122806,
+          1.1475746183837379
+        ]
+      }
+    },
+    "original-only-at-drafter minus revise-en": {
+      "flagged_per_100": {
+        "delta": 4.166666666666667,
+        "interval": [
+          -6.25,
+          14.635416666666856
+        ]
+      },
+      "edits_per_100": {
+        "delta": 0.17777777777777778,
+        "interval": [
+          -1.8337831166399212,
+          2.0722053690736684
+        ]
+      }
+    },
+    "revise-original minus original-only-at-editor": {
+      "flagged_per_100": {
+        "delta": -2.0833333333333335,
+        "interval": [
+          -8.333333333333334,
+          4.166666666666667
+        ]
+      },
+      "edits_per_100": {
+        "delta": -0.08888888888888889,
+        "interval": [
+          -1.7437341286720218,
+          1.4555223382488711
+        ]
+      }
+    },
+    "revise-en minus direct-en": {
+      "flagged_per_100": {
+        "delta": -6.25,
+        "interval": [
+          -14.583333333333334,
+          2.0833333333333335
+        ]
+      },
+      "edits_per_100": {
+        "delta": -2.6666666666666665,
+        "interval": [
+          -5.532505910165485,
+          0.15447902721999165
+        ]
+      }
+    },
+    "direct-original minus direct-en": {
+      "flagged_per_100": {
+        "delta": -6.25,
+        "interval": [
+          -12.5,
+          0.0
+        ]
+      },
+      "edits_per_100": {
+        "delta": 0.26666666666666666,
+        "interval": [
+          -1.489745636180539,
+          2.3629489603024574
+        ]
+      }
+    }
+  }
+}

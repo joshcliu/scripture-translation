@@ -1,0 +1,68 @@
+{
+  "verses": 3043,
+  "flags": {
+    "draft-english": 896,
+    "draft-original": 883,
+    "edited-english": 492,
+    "edited-original": 492,
+    "google": 722
+  },
+  "controls_by_shard": [
+    {
+      "observed": {
+        "errors": 12,
+        "caught": 8,
+        "faithful": 12,
+        "false_alarms": 2
+      },
+      "edited": {
+        "errors": 12,
+        "caught": 12,
+        "faithful": 12,
+        "false_alarms": 1
+      }
+    },
+    {
+      "observed": {
+        "errors": 12,
+        "caught": 9,
+        "faithful": 12,
+        "false_alarms": 2
+      },
+      "edited": {
+        "errors": 12,
+        "caught": 12,
+        "faithful": 12,
+        "false_alarms": 1
+      }
+    }
+  ],
+  "agreement_with_reader": {
+    "draft-english": {
+      "missed": 5,
+      "both_faithful": 34,
+      "caught": 6,
+      "false_alarm": 9
+    },
+    "draft-original": {
+      "false_alarm": 5,
+      "caught": 12,
+      "missed": 5,
+      "both_faithful": 32
+    },
+    "edited-english": {
+      "both_faithful": 49,
+      "false_alarm": 5
+    },
+    "edited-original": {
+      "both_faithful": 48,
+      "false_alarm": 6
+    },
+    "google": {
+      "both_faithful": 43,
+      "missed": 4,
+      "false_alarm": 4,
+      "caught": 3
+    }
+  }
+}

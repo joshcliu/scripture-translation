@@ -4,6 +4,9 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+
+from project.bible_books import CHAPTERS
 
 from project.recovery_version_scraper import (
     NEW_TESTAMENT_BOOKS,
@@ -72,7 +75,8 @@ SPANISH_JOHN_1_HTML = """
 <head><title>Juan Versión Recobro</title></head>
 <body>
 <div class="chapter-links">
-<a href="43_John_1.htm">1</a>
+<a href="#Joh1">1</a> <a class="chapter" href="43_John_2.htm#Joh2">2</a>
+<a href="43_John_2.htm#Joh2">2</a> <a href="42_Luke_3.htm">3</a>
 </div>
 <section id="verses">
 <p id="Joh1-1" class="verse"><b><a href="43_John_1.htm">Juan 1</a><a href="43_John_1.htm">:1</a> </b>En el principio era la Palabra.</p>
@@ -83,6 +87,12 @@ SPANISH_JOHN_1_HTML = """
 
 
 class RecoveryVersionScraperTests(unittest.TestCase):
+    def setUp(self):
+        # The HTML fixtures represent miniature books with one or two chapters.
+        patcher = patch.dict(CHAPTERS, {"John": 2, "Matthew": 2, "Luke": 1})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_parse_chapter_page_extracts_verse_records(self) -> None:
         verses = parse_chapter_page(JOHN_1_HTML, "https://text.recoveryversion.bible/43_John_1.htm")
         self.assertEqual(len(verses), 2)
@@ -174,6 +184,7 @@ class RecoveryVersionScraperTests(unittest.TestCase):
                 "John",
                 output_path=output_path,
                 fetcher=fetcher,
+                chapters=[1],
                 base_url=get_site_base_url("es"),
                 language_code="es",
             )
@@ -211,23 +222,50 @@ class RecoveryVersionScraperTests(unittest.TestCase):
         self.assertEqual(len(OLD_TESTAMENT_BOOKS), 39)
         self.assertEqual(len(NEW_TESTAMENT_BOOKS), 27)
 
-    def test_scrape_books_can_skip_existing_outputs(self) -> None:
+    def test_partial_or_empty_cache_is_repaired_then_reused(self):
+        responses = {
+            get_site_base_url("en"): INDEX_HTML,
+            get_site_base_url("en") + "43_John_1.htm": JOHN_1_HTML,
+            get_site_base_url("en") + "43_John_2.htm": JOHN_2_HTML,
+        }
         with tempfile.TemporaryDirectory() as temp_dir:
-            existing = Path(temp_dir) / "recovery_version_john_en.json"
-            existing.write_text("[]", encoding="utf-8")
+            path = Path(temp_dir) / "recovery_version_john_en.json"
+            for content in ("[]", json.dumps([vars(v) for v in parse_chapter_page(
+                    JOHN_1_HTML, get_site_base_url("en") + "43_John_1.htm")])):
+                path.write_text(content)
+                scrape_books(["John"], temp_dir, responses.__getitem__, chapter_delay_seconds=0)
+                self.assertEqual(len(json.loads(path.read_text())), 3)
+            def no_fetch(url):
+                self.fail(f"Unexpected fetch {url}")
+            self.assertEqual(scrape_books(["John"], temp_dir, no_fetch), [path])
 
-            def fetcher(url: str) -> str:
-                raise AssertionError(f"fetcher should not be called for existing outputs: {url}")
+    def test_missing_chapter_link_is_an_error_and_preserves_prior_output(self):
+        base = get_site_base_url("en")
+        responses = {base: INDEX_HTML, base + "43_John_1.htm":
+                     JOHN_1_HTML.replace('<a href="43_John_2.htm">2</a>', '')}
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "book.json"
+            path.write_text("previous")
+            with self.assertRaisesRegex(ValueError, "Incomplete chapter navigation"):
+                scrape_book("John", path, fetcher=responses.__getitem__)
+            self.assertEqual(path.read_text(), "previous")
 
-            paths = scrape_books(
-                books=["John"],
-                output_dir=temp_dir,
-                fetcher=fetcher,
-                chapter_delay_seconds=0.0,
-                book_delay_seconds=0.0,
-                skip_existing=True,
-            )
-            self.assertEqual(paths, [existing])
+    def test_verse_parser_handles_markup_and_rejects_a_missing_final_anchor(self):
+        url = get_site_base_url("es") + "62_1John_2.htm"
+        html = """<title>1 JUAN 2 Versión Recobro</title>
+        <p class='verse extra' id='FJo2-1'><b>1 Jn 2:1</b>Uno &amp; dos<br>tres.</p>"""
+        verse, = parse_chapter_page(html, url)
+        self.assertEqual((verse.id, verse.text), ("1john_2_1", "Uno & dos tres."))
+        with self.assertRaisesRegex(ValueError, "Invalid verse anchor"):
+            parse_chapter_page(html + "<p class='verse'>missing</p>", url)
+
+    def test_spanish_ot_uses_english_filename_but_reads_spanish_content(self):
+        en, es = get_site_base_url("en"), get_site_base_url("es")
+        responses = {en: '<a href="31_Obadiah_1.htm">Oba</a>',
+                     es: '<a href="43_John_1.htm">Juan</a>',
+                     es + "31_Obadiah_1.htm": "<title>Abdías Versión Recobro</title>"}
+        self.assertEqual(discover_chapter_urls("Obadiah", responses.__getitem__, es),
+                         [es + "31_Obadiah_1.htm"])
 
 
 if __name__ == "__main__":

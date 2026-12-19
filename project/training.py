@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 from urllib import request
 
+from .data_pipeline import render_prompt
 from .config import MODE_TO_ADAPTER, REPO_ROOT, get_adapter_path, get_tinker_api_key, load_config
 
 
@@ -227,18 +228,13 @@ def _load_examples(dataset_path: Path) -> list[dict[str, str]]:
     return examples
 
 
-def _render_prompt(example: dict[str, str]) -> str:
-    return (
-        f"Instruction:\n{example['instruction']}\n\n"
-        f"Input:\n{example['input']}\n\n"
-        "Output:"
-    )
-
-
 def _example_to_datum(example: dict[str, str], tokenizer: Any, tinker_module: Any) -> Any:
-    prompt = _render_prompt(example)
+    prompt = render_prompt(example["instruction"], example["input"])
     prompt_tokens = tokenizer.encode(prompt, add_special_tokens=True)
     completion_tokens = tokenizer.encode(f" {example['output']}\n", add_special_tokens=False)
+
+    if tokenizer.eos_token_id is not None:
+        completion_tokens.append(tokenizer.eos_token_id)
 
     tokens = prompt_tokens + completion_tokens
     weights = [0] * len(prompt_tokens) + [1] * len(completion_tokens)

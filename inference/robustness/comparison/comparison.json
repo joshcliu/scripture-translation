@@ -1,0 +1,58 @@
+{
+  "passage-plain": {
+    "chrf_pp": 71.11273288744474,
+    "verbatim": 73,
+    "aligned_passages": 972,
+    "token_limit": 0,
+    "paired_chrf_delta_95": [
+      0.0,
+      0.0
+    ],
+    "names_present": 902,
+    "names_expected": 912,
+    "negative_marker_present": 569,
+    "negative_marker_expected": 572
+  },
+  "passage-retrieval": {
+    "chrf_pp": 71.28273887852829,
+    "verbatim": 77,
+    "aligned_passages": 972,
+    "token_limit": 1,
+    "paired_chrf_delta_95": [
+      -0.08708061983300971,
+      0.4255872421496468
+    ],
+    "names_present": 900,
+    "names_expected": 912,
+    "negative_marker_present": 568,
+    "negative_marker_expected": 572
+  },
+  "marked-plain": {
+    "chrf_pp": 71.81440513583037,
+    "verbatim": 78,
+    "aligned_passages": 975,
+    "token_limit": 0,
+    "paired_chrf_delta_95": [
+      0.4414899530675928,
+      0.9457976526303356
+    ],
+    "names_present": 910,
+    "names_expected": 912,
+    "negative_marker_present": 571,
+    "negative_marker_expected": 572
+  },
+  "marked-retrieval": {
+    "chrf_pp": 72.24345305349118,
+    "verbatim": 84,
+    "aligned_passages": 975,
+    "token_limit": 0,
+    "paired_chrf_delta_95": [
+      0.8608687302938879,
+      1.3847747792942307
+    ],
+    "names_present": 905,
+    "names_expected": 912,
+    "negative_marker_present": 571,
+    "negative_marker_expected": 572
+  }
+}

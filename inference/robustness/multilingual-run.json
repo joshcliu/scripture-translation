@@ -1,0 +1,36 @@
+{
+  "base_model": "Qwen/Qwen3-4B-Base",
+  "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "trainable_parameters": 4022468096,
+  "world_size": 2,
+  "lr": 1e-05,
+  "seed": 37,
+  "tokens_per_gpu": 3072,
+  "epochs": 2,
+  "format": "passage",
+  "steps": 51,
+  "train_sha256": "77268a24c9a096aeb0dab229943a88b693d5b4366790c902238c19aee6bc0446",
+  "validation_sha256": "8b27aca583f4d312f52c1c608028aea6019c1b0976169ab25853ec8b517556ef",
+  "smoke": false,
+  "checkpoints": [
+    {
+      "step": 13,
+      "validation_nll": 0.982712664206638
+    },
+    {
+      "step": 26,
+      "validation_nll": 0.921834654054164
+    },
+    {
+      "step": 38,
+      "validation_nll": 0.9449018529272731
+    },
+    {
+      "step": 51,
+      "validation_nll": 0.9411361443308364
+    }
+  ],
+  "base_validation_nll": 1.1202260114987308,
+  "best_checkpoint": "step-26",
+  "complete": true
+}

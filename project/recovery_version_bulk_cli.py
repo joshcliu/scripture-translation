@@ -53,7 +53,7 @@ def build_parser(testament: str, site: str) -> argparse.ArgumentParser:
         "--skip-existing",
         action=argparse.BooleanOptionalAction,
         default=True,
-        help="Skip books whose output JSON already exists",
+        help="Reuse cached books with complete chapter coverage and valid verse records",
     )
     return parser
 

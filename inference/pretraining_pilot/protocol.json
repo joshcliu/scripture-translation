@@ -1,0 +1,48 @@
+{
+  "name": "Qwen3-4B continued pretraining before aligned translation SFT",
+  "base_model": "Qwen/Qwen3-4B-Base",
+  "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "arms": [
+    "base then SFT",
+    "general CPT then SFT",
+    "Life-study CPT then SFT"
+  ],
+  "cpt": {
+    "targets": 5000000,
+    "spanish_monolingual_targets": 2500000,
+    "english_spanish_parallel_targets": 2500000,
+    "language_mix": "Report English, Spanish and separator totals. Match each language's share of total tokens between CPT arms to within one percentage point.",
+    "same_recipe": true,
+    "seed": 37,
+    "peak_lr": 1e-05,
+    "target_tokens_per_update": 8000,
+    "optimizer_steps": 625,
+    "checkpoint": "final"
+  },
+  "sft": {
+    "train_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+    "validation_sha256": "368852a358d02dc9068bc175fa6c0b10b10bf61bd9a9b80f92da9111cef3a7c3",
+    "format": "marked-original",
+    "epochs": 1,
+    "seed": 37,
+    "peak_lr": 1e-05,
+    "tokens_per_gpu": 3072,
+    "world_size": 2,
+    "checkpoint_selection": "Minimum validation Spanish token NLL at half and full epoch"
+  },
+  "evaluation": {
+    "benchmark_sha256": "6ba1a9df4606097dd524232e2263dec500bbe660357be9e81ed4d1822e67aa6a",
+    "split": "confirmation",
+    "chapters": 75,
+    "verses": 1736,
+    "blind_reading_verses": 53,
+    "source_sha256": "017519fcf4fdb49f60b352c1851b72c2eff37c39a5afb721445eb4c5dfdd04d0",
+    "reference_sha256": "0bda630ec1238d715090c523aecceb9b5c39ea6a6390e6c0f2fc4fc779cde0d9",
+    "shared_retrieval_sha256": "62c935af567729af2a12dbd74fba3c646331ca613fcae9481d1e55cc51b7076a",
+    "examples": 2,
+    "decode": "Qwen single-verse drafts, scored before any Gemma editing",
+    "primary": "Blinded consequential meaning errors, then voice preference on mutually faithful verses, ties allowed. Report paired chapter uncertainty.",
+    "secondary": "Balanced and corpus chrF++, exact verses, section breakdown and original-language fallbacks."
+  },
+  "corpus_protection": "Before domain training, exclude Life-study messages directly covering a protected chapter or discussing it elsewhere, audit both languages for quotations and near-duplicate spans, and exclude unknown or ambiguous alignment from bilingual training. Before confirmation scoring, validate all training and retrieval exposure records."
+}

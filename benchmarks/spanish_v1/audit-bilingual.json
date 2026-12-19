@@ -1,0 +1,14 @@
+{
+  "version": "recovery-en-es-v1",
+  "matching_pools": [
+    "bilingual"
+  ],
+  "train": {
+    "verses": 22593,
+    "protected_overlaps": 0
+  },
+  "validation": {
+    "verses": 1946,
+    "protected_overlaps": 0
+  }
+}

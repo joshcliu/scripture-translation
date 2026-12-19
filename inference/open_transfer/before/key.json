@@ -1,0 +1,171 @@
+{
+  "version": "open-scripture-transfer-01",
+  "split": "open-transfer-01",
+  "baseline": {
+    "checkpoint": "Qwen/Qwen3-4B-Base",
+    "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "general": false,
+    "sft": false,
+    "train_sha256": "738819a979eff79dd7ab24138c012fe56fee1a31925472bc657ca024e719baba",
+    "input_files": {
+      "inputs.jsonl": "05110a8a789fd24c84a54ff8567906ce7d2c1ecc9c9c77b07535bf8bb263d003",
+      "synthetic-inputs.jsonl": "b4cdcd0eccecf38ad2b11a73ead1303a8e3c59668f1d6cf51d6eea0354bba9cd"
+    },
+    "examples": [
+      "genesis_1_4",
+      "mark_1_9"
+    ],
+    "decode": "greedy single-verse, 16 per batch",
+    "prompts_sha256": "026de66333a11e74788859562ffc912cb7d6f87e09286931980cbfb76ab5dbe8",
+    "predictions_sha256": "dfa21a5dc6a1e4c81e6d4a7e454420bd3b5b1017200c7a3a1948b8c7b20c1004"
+  },
+  "candidate": {
+    "checkpoint": "runs/cpt-pilot-01-general/final",
+    "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "general": true,
+    "sft": false,
+    "train_sha256": "738819a979eff79dd7ab24138c012fe56fee1a31925472bc657ca024e719baba",
+    "input_files": {
+      "inputs.jsonl": "05110a8a789fd24c84a54ff8567906ce7d2c1ecc9c9c77b07535bf8bb263d003",
+      "synthetic-inputs.jsonl": "b4cdcd0eccecf38ad2b11a73ead1303a8e3c59668f1d6cf51d6eea0354bba9cd"
+    },
+    "examples": [
+      "genesis_1_4",
+      "mark_1_9"
+    ],
+    "decode": "greedy single-verse, 16 per batch",
+    "prompts_sha256": "026de66333a11e74788859562ffc912cb7d6f87e09286931980cbfb76ab5dbe8",
+    "predictions_sha256": "ba32ce1c4514702012930c0a6bb5b237c716dda9a429dd4b764195741dc91bde"
+  },
+  "ballot_sha256": "809fc9b76e6d85b078c232d2a911d9d4eb9bd4d840327c2133f606191d51ac2d",
+  "order": {
+    "galatians_3_25": [
+      "baseline",
+      "candidate"
+    ],
+    "revelation_12_6": [
+      "baseline",
+      "candidate"
+    ],
+    "galatians_5_13": [
+      "baseline",
+      "candidate"
+    ],
+    "1samuel_7_12": [
+      "candidate",
+      "baseline"
+    ],
+    "john_21_20": [
+      "baseline",
+      "candidate"
+    ],
+    "matthew_11_30": [
+      "candidate",
+      "baseline"
+    ],
+    "2corinthians_8_13": [
+      "candidate",
+      "baseline"
+    ],
+    "hebrews_8_13": [
+      "candidate",
+      "baseline"
+    ],
+    "psalms_138_5": [
+      "baseline",
+      "candidate"
+    ],
+    "micah_7_3": [
+      "baseline",
+      "candidate"
+    ],
+    "luke_23_45": [
+      "baseline",
+      "candidate"
+    ],
+    "matthew_15_26": [
+      "candidate",
+      "baseline"
+    ],
+    "ezra_1_6": [
+      "candidate",
+      "baseline"
+    ],
+    "zechariah_12_12": [
+      "candidate",
+      "baseline"
+    ],
+    "1chronicles_16_40": [
+      "candidate",
+      "baseline"
+    ],
+    "songofsongs_7_11": [
+      "baseline",
+      "candidate"
+    ],
+    "james_4_2": [
+      "candidate",
+      "baseline"
+    ],
+    "jeremiah_5_19": [
+      "baseline",
+      "candidate"
+    ],
+    "psalms_42_6": [
+      "baseline",
+      "candidate"
+    ],
+    "numbers_16_11": [
+      "candidate",
+      "baseline"
+    ],
+    "jeremiah_29_21": [
+      "candidate",
+      "baseline"
+    ],
+    "acts_2_42": [
+      "baseline",
+      "candidate"
+    ],
+    "acts_19_6": [
+      "baseline",
+      "candidate"
+    ],
+    "genesis_28_3": [
+      "baseline",
+      "candidate"
+    ],
+    "proverbs_8_26": [
+      "baseline",
+      "candidate"
+    ],
+    "acts_7_31": [
+      "baseline",
+      "candidate"
+    ],
+    "exodus_39_36": [
+      "baseline",
+      "candidate"
+    ],
+    "2kings_2_18": [
+      "candidate",
+      "baseline"
+    ],
+    "numbers_25_10": [
+      "candidate",
+      "baseline"
+    ],
+    "1corinthians_11_12": [
+      "baseline",
+      "candidate"
+    ],
+    "revelation_5_14": [
+      "baseline",
+      "candidate"
+    ],
+    "acts_18_18": [
+      "candidate",
+      "baseline"
+    ]
+  }
+}

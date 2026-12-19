@@ -1,0 +1,276 @@
+{
+  "errors": {
+    "draft": 10,
+    "editor": 2,
+    "choose": 1,
+    "consult": 1,
+    "ordinary": 11,
+    "ordinary+note": 10,
+    "choices": 10,
+    "choices+note": 9,
+    "practice": 9,
+    "practice+note": 9
+  },
+  "choice_and_verse": {
+    "choose": {
+      "correct_choice/focus_faithful": 46,
+      "correct_choice/verse_faithful": 45,
+      "missed_choice/focus_faithful": 2,
+      "missed_choice/verse_faithful": 2,
+      "correct_choice/verse_error": 1
+    },
+    "consult": {
+      "correct_choice/focus_faithful": 48,
+      "correct_choice/verse_faithful": 47,
+      "correct_choice/verse_error": 1
+    },
+    "ordinary": {
+      "missed_choice/focus_faithful": 29,
+      "missed_choice/verse_faithful": 25,
+      "correct_choice/focus_faithful": 14,
+      "correct_choice/verse_faithful": 12,
+      "missed_choice/focus_error": 2,
+      "missed_choice/verse_error": 6,
+      "correct_choice/focus_error": 3,
+      "correct_choice/verse_error": 5
+    },
+    "ordinary+note": {
+      "correct_choice/focus_faithful": 19,
+      "correct_choice/verse_faithful": 17,
+      "missed_choice/focus_faithful": 25,
+      "missed_choice/verse_faithful": 21,
+      "missed_choice/focus_error": 3,
+      "missed_choice/verse_error": 7,
+      "correct_choice/verse_error": 3,
+      "correct_choice/focus_error": 1
+    },
+    "choices": {
+      "correct_choice/focus_faithful": 27,
+      "correct_choice/verse_faithful": 25,
+      "missed_choice/focus_faithful": 16,
+      "missed_choice/verse_faithful": 13,
+      "correct_choice/focus_error": 4,
+      "correct_choice/verse_error": 6,
+      "missed_choice/verse_error": 4,
+      "missed_choice/focus_error": 1
+    },
+    "choices+note": {
+      "correct_choice/focus_faithful": 31,
+      "correct_choice/verse_faithful": 29,
+      "missed_choice/focus_faithful": 13,
+      "missed_choice/verse_faithful": 10,
+      "correct_choice/focus_error": 3,
+      "correct_choice/verse_error": 5,
+      "missed_choice/verse_error": 4,
+      "missed_choice/focus_error": 1
+    },
+    "practice": {
+      "correct_choice/focus_faithful": 33,
+      "correct_choice/verse_faithful": 28,
+      "missed_choice/focus_faithful": 12,
+      "missed_choice/verse_faithful": 11,
+      "correct_choice/focus_error": 2,
+      "correct_choice/verse_error": 7,
+      "missed_choice/focus_error": 1,
+      "missed_choice/verse_error": 2
+    },
+    "practice+note": {
+      "correct_choice/focus_faithful": 34,
+      "correct_choice/verse_faithful": 30,
+      "missed_choice/focus_faithful": 10,
+      "missed_choice/verse_faithful": 9,
+      "correct_choice/focus_error": 3,
+      "correct_choice/verse_error": 7,
+      "missed_choice/focus_error": 1,
+      "missed_choice/verse_error": 2
+    }
+  },
+  "independent_flags_on_unique_readings": {
+    "unflagged_faithful": 152,
+    "flagged_faithful": 36,
+    "unflagged_error": 16,
+    "flagged_error": 23
+  },
+  "focal_errors": {
+    "draft": 4,
+    "editor": 0,
+    "choose": 0,
+    "consult": 0,
+    "ordinary": 5,
+    "ordinary+note": 4,
+    "choices": 5,
+    "choices+note": 4,
+    "practice": 3,
+    "practice+note": 4
+  },
+  "pairs": {
+    "draft -> editor": {
+      "corrected": 8,
+      "introduced": 0,
+      "different": 8,
+      "n": 48,
+      "net_errors_per_100": -16.666666666666668,
+      "delta_pp_interval": [
+        -20.833,
+        -12.5
+      ],
+      "voice_wins": 19,
+      "voice_losses": 6,
+      "voice_ties": 13
+    },
+    "editor -> choose": {
+      "corrected": 1,
+      "introduced": 0,
+      "different": 1,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        0.0
+      ],
+      "voice_wins": 15,
+      "voice_losses": 6,
+      "voice_ties": 25
+    },
+    "choose -> consult": {
+      "corrected": 0,
+      "introduced": 0,
+      "different": 0,
+      "n": 48,
+      "net_errors_per_100": 0.0,
+      "delta_pp_interval": [
+        0.0,
+        0.0
+      ],
+      "voice_wins": 1,
+      "voice_losses": 7,
+      "voice_ties": 39
+    },
+    "editor -> consult": {
+      "corrected": 1,
+      "introduced": 0,
+      "different": 1,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        0.0
+      ],
+      "voice_wins": 12,
+      "voice_losses": 8,
+      "voice_ties": 26
+    },
+    "ordinary -> choices": {
+      "corrected": 1,
+      "introduced": 0,
+      "different": 1,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        0.0
+      ],
+      "voice_wins": 3,
+      "voice_losses": 4,
+      "voice_ties": 30
+    },
+    "ordinary+note -> choices+note": {
+      "corrected": 1,
+      "introduced": 0,
+      "different": 1,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        0.0
+      ],
+      "voice_wins": 4,
+      "voice_losses": 1,
+      "voice_ties": 33
+    },
+    "choices -> practice": {
+      "corrected": 2,
+      "introduced": 1,
+      "different": 3,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -8.333,
+        4.167
+      ],
+      "voice_wins": 0,
+      "voice_losses": 2,
+      "voice_ties": 35
+    },
+    "choices+note -> practice+note": {
+      "corrected": 0,
+      "introduced": 0,
+      "different": 0,
+      "n": 48,
+      "net_errors_per_100": 0.0,
+      "delta_pp_interval": [
+        0.0,
+        0.0
+      ],
+      "voice_wins": 2,
+      "voice_losses": 2,
+      "voice_ties": 35
+    },
+    "ordinary -> practice": {
+      "corrected": 2,
+      "introduced": 0,
+      "different": 2,
+      "n": 48,
+      "net_errors_per_100": -4.166666666666667,
+      "delta_pp_interval": [
+        -8.333,
+        0.0
+      ],
+      "voice_wins": 3,
+      "voice_losses": 5,
+      "voice_ties": 29
+    },
+    "ordinary+note -> practice+note": {
+      "corrected": 1,
+      "introduced": 0,
+      "different": 1,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        0.0
+      ],
+      "voice_wins": 5,
+      "voice_losses": 2,
+      "voice_ties": 31
+    },
+    "ordinary -> ordinary+note": {
+      "corrected": 3,
+      "introduced": 2,
+      "different": 5,
+      "n": 48,
+      "net_errors_per_100": -2.0833333333333335,
+      "delta_pp_interval": [
+        -6.25,
+        4.167
+      ],
+      "voice_wins": 5,
+      "voice_losses": 8,
+      "voice_ties": 22
+    },
+    "practice -> practice+note": {
+      "corrected": 2,
+      "introduced": 2,
+      "different": 4,
+      "n": 48,
+      "net_errors_per_100": 0.0,
+      "delta_pp_interval": [
+        -6.25,
+        8.333
+      ],
+      "voice_wins": 9,
+      "voice_losses": 4,
+      "voice_ties": 24
+    }
+  }
+}

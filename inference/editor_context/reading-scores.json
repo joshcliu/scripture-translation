@@ -1,0 +1,80 @@
+{
+  "twelve-versus-two": {
+    "verses": 48,
+    "meaning_errors": 3,
+    "baseline_errors": 3,
+    "repaired": 0,
+    "introduced": 0,
+    "voice_tie": 25,
+    "voice_win": 14,
+    "voice_loss": 6
+  },
+  "note-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 2,
+    "baseline_errors": 2,
+    "repaired": 0,
+    "introduced": 0,
+    "voice_tie": 21,
+    "voice_win": 1
+  },
+  "study-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 1,
+    "baseline_errors": 2,
+    "repaired": 1,
+    "introduced": 0,
+    "voice_tie": 19,
+    "voice_loss": 2,
+    "voice_win": 1
+  },
+  "both-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 2,
+    "baseline_errors": 2,
+    "repaired": 0,
+    "introduced": 0,
+    "voice_tie": 20,
+    "voice_loss": 1,
+    "voice_win": 1
+  },
+  "unrelated-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 2,
+    "baseline_errors": 2,
+    "repaired": 0,
+    "introduced": 0,
+    "voice_tie": 21,
+    "voice_win": 1
+  },
+  "excerpt-note-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 2,
+    "baseline_errors": 2,
+    "repaired": 0,
+    "introduced": 0,
+    "voice_tie": 18,
+    "voice_loss": 3,
+    "voice_win": 1
+  },
+  "excerpt-study-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 1,
+    "baseline_errors": 2,
+    "repaired": 1,
+    "introduced": 0,
+    "voice_tie": 20,
+    "voice_loss": 1,
+    "voice_win": 1
+  },
+  "excerpt-both-versus-twelve": {
+    "verses": 24,
+    "meaning_errors": 1,
+    "baseline_errors": 2,
+    "repaired": 1,
+    "introduced": 0,
+    "voice_tie": 19,
+    "voice_loss": 2,
+    "voice_win": 1
+  }
+}

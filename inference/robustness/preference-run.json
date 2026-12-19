@@ -1,0 +1,32 @@
+{
+  "start": "runs/passage-full-01/step-419",
+  "parameters": 4022468096,
+  "lr": 5e-07,
+  "beta": 0.1,
+  "seed": 47,
+  "steps": 72,
+  "pairs": {
+    "train": {
+      "address": 96,
+      "terminology": 96,
+      "omitted_clause": 96,
+      "added_clause": 96,
+      "negation": 96,
+      "name": 96
+    },
+    "validation": {
+      "omitted_clause": 24,
+      "negation": 24,
+      "address": 24,
+      "name": 24,
+      "terminology": 24,
+      "added_clause": 24
+    }
+  },
+  "validation_pairs": 144,
+  "increased_relative_preference": 142,
+  "higher_raw_logp_before": 143,
+  "higher_raw_logp_after": 143,
+  "mean_change_chosen_minus_rejected_logp": 8.77964613172743,
+  "complete": true
+}

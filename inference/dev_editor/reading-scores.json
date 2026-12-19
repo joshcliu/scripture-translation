@@ -1,0 +1,110 @@
+{
+  "n": 54,
+  "ballot_sha256": "ad291103f53398f99c4b125c5b5647a6d7a44364cb4740aa1c0297a72fc1d27f",
+  "ratings_sha256": "353548450033c7963c2216d33cc618485b584cbc2eb4575acc64f59a8df69c58",
+  "meaning_errors": {
+    "draft-english": 11,
+    "draft-original": 17,
+    "edited-english": 0,
+    "edited-original": 0,
+    "google": 7
+  },
+  "paired": {
+    "edited-english vs google": {
+      "introduced": 0,
+      "corrected": 7,
+      "error_delta_pp_interval": [
+        -22.22,
+        -5.56
+      ],
+      "mutually_faithful": 47,
+      "candidate_voice_wins": 26,
+      "baseline_voice_wins": 10,
+      "voice_ties": 11,
+      "net_voice_preference_pp_interval": [
+        10.87,
+        55.33
+      ]
+    },
+    "edited-original vs google": {
+      "introduced": 0,
+      "corrected": 7,
+      "error_delta_pp_interval": [
+        -22.22,
+        -5.56
+      ],
+      "mutually_faithful": 47,
+      "candidate_voice_wins": 25,
+      "baseline_voice_wins": 10,
+      "voice_ties": 12,
+      "net_voice_preference_pp_interval": [
+        10.0,
+        53.19
+      ]
+    },
+    "edited-original vs edited-english": {
+      "introduced": 0,
+      "corrected": 0,
+      "error_delta_pp_interval": [
+        0.0,
+        0.0
+      ],
+      "mutually_faithful": 54,
+      "candidate_voice_wins": 11,
+      "baseline_voice_wins": 8,
+      "voice_ties": 35,
+      "net_voice_preference_pp_interval": [
+        -9.26,
+        20.37
+      ]
+    },
+    "edited-english vs draft-english": {
+      "introduced": 0,
+      "corrected": 11,
+      "error_delta_pp_interval": [
+        -31.48,
+        -11.11
+      ],
+      "mutually_faithful": 43,
+      "candidate_voice_wins": 22,
+      "baseline_voice_wins": 4,
+      "voice_ties": 17,
+      "net_voice_preference_pp_interval": [
+        23.07,
+        60.0
+      ]
+    },
+    "edited-original vs draft-original": {
+      "introduced": 0,
+      "corrected": 17,
+      "error_delta_pp_interval": [
+        -44.44,
+        -20.37
+      ],
+      "mutually_faithful": 37,
+      "candidate_voice_wins": 15,
+      "baseline_voice_wins": 2,
+      "voice_ties": 20,
+      "net_voice_preference_pp_interval": [
+        16.28,
+        52.63
+      ]
+    },
+    "draft-original vs draft-english": {
+      "introduced": 10,
+      "corrected": 4,
+      "error_delta_pp_interval": [
+        0.0,
+        24.07
+      ],
+      "mutually_faithful": 33,
+      "candidate_voice_wins": 7,
+      "baseline_voice_wins": 6,
+      "voice_ties": 20,
+      "net_voice_preference_pp_interval": [
+        -16.0,
+        23.53
+      ]
+    }
+  }
+}

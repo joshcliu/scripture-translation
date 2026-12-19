@@ -1,0 +1,330 @@
+{
+  "verses": {
+    "draft": {
+      "n": 96,
+      "chrf": 72.7486592638379,
+      "word_edits_per_100": 33.71501272264631,
+      "automatic_flags": 26,
+      "exact": 1,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "editor": {
+      "n": 96,
+      "chrf": 74.90845318293603,
+      "word_edits_per_100": 31.12807463952502,
+      "automatic_flags": 12,
+      "exact": 3,
+      "stop": {
+        "stop": 96
+      }
+    },
+    "choose": {
+      "n": 96,
+      "chrf": 75.60820733097061,
+      "word_edits_per_100": 29.55894826123834,
+      "automatic_flags": 17,
+      "exact": 3,
+      "stop": {
+        "stop": 96
+      }
+    },
+    "consult": {
+      "n": 96,
+      "chrf": 75.67784613069631,
+      "word_edits_per_100": 29.431721798134014,
+      "automatic_flags": 17,
+      "exact": 4,
+      "stop": {
+        "stop": 96
+      }
+    },
+    "ordinary": {
+      "n": 96,
+      "chrf": 72.15570124564242,
+      "word_edits_per_100": 35.072094995759116,
+      "automatic_flags": 36,
+      "exact": 1,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "ordinary+note": {
+      "n": 96,
+      "chrf": 72.1150011404744,
+      "word_edits_per_100": 35.15691263782867,
+      "automatic_flags": 35,
+      "exact": 1,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "choices": {
+      "n": 96,
+      "chrf": 71.95440835938112,
+      "word_edits_per_100": 35.24173027989822,
+      "automatic_flags": 36,
+      "exact": 2,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "choices+note": {
+      "n": 96,
+      "chrf": 72.31657456813024,
+      "word_edits_per_100": 34.732824427480914,
+      "automatic_flags": 33,
+      "exact": 3,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "practice": {
+      "n": 96,
+      "chrf": 71.72492706113961,
+      "word_edits_per_100": 35.15691263782867,
+      "automatic_flags": 37,
+      "exact": 1,
+      "stop": {
+        "eos": 96
+      }
+    },
+    "practice+note": {
+      "n": 96,
+      "chrf": 72.56558152109795,
+      "word_edits_per_100": 34.52078032230704,
+      "automatic_flags": 37,
+      "exact": 3,
+      "stop": {
+        "eos": 96
+      }
+    }
+  },
+  "automatic_transitions": {
+    "draft -> editor": {
+      "corrected": 15,
+      "introduced": 1,
+      "different": 16,
+      "n": 96,
+      "changed_text": 83
+    },
+    "editor -> choose": {
+      "corrected": 4,
+      "introduced": 9,
+      "different": 13,
+      "n": 96,
+      "changed_text": 63
+    },
+    "choose -> consult": {
+      "corrected": 1,
+      "introduced": 1,
+      "different": 2,
+      "n": 96,
+      "changed_text": 17
+    },
+    "editor -> consult": {
+      "corrected": 5,
+      "introduced": 10,
+      "different": 15,
+      "n": 96,
+      "changed_text": 63
+    },
+    "ordinary -> choices": {
+      "corrected": 4,
+      "introduced": 4,
+      "different": 8,
+      "n": 96,
+      "changed_text": 32
+    },
+    "ordinary+note -> choices+note": {
+      "corrected": 6,
+      "introduced": 4,
+      "different": 10,
+      "n": 96,
+      "changed_text": 37
+    },
+    "choices -> practice": {
+      "corrected": 2,
+      "introduced": 3,
+      "different": 5,
+      "n": 96,
+      "changed_text": 23
+    },
+    "choices+note -> practice+note": {
+      "corrected": 0,
+      "introduced": 4,
+      "different": 4,
+      "n": 96,
+      "changed_text": 17
+    },
+    "ordinary -> practice": {
+      "corrected": 4,
+      "introduced": 5,
+      "different": 9,
+      "n": 96,
+      "changed_text": 32
+    },
+    "ordinary+note -> practice+note": {
+      "corrected": 5,
+      "introduced": 7,
+      "different": 12,
+      "n": 96,
+      "changed_text": 42
+    },
+    "ordinary -> ordinary+note": {
+      "corrected": 8,
+      "introduced": 7,
+      "different": 15,
+      "n": 96,
+      "changed_text": 55
+    },
+    "practice -> practice+note": {
+      "corrected": 8,
+      "introduced": 8,
+      "different": 16,
+      "n": 96,
+      "changed_text": 55
+    }
+  },
+  "choice": {
+    "gemma/bare": {
+      "n": 96,
+      "primary_correct": 92,
+      "strict_correct": 89,
+      "order_disagreements": 5,
+      "one_faithful_correct": 62,
+      "called_both_primary": 28,
+      "both_faithful_correct": 27
+    },
+    "gemma/evidence": {
+      "n": 96,
+      "primary_correct": 93,
+      "strict_correct": 92,
+      "order_disagreements": 3,
+      "one_faithful_correct": 64,
+      "called_both_primary": 29,
+      "both_faithful_correct": 28
+    },
+    "ordinary/bare": {
+      "n": 96,
+      "primary_correct": 56,
+      "strict_correct": 38,
+      "order_disagreements": 38,
+      "one_faithful_correct": 23,
+      "called_both_primary": 45,
+      "both_faithful_correct": 15
+    },
+    "ordinary/evidence": {
+      "n": 96,
+      "primary_correct": 62,
+      "strict_correct": 47,
+      "order_disagreements": 39,
+      "one_faithful_correct": 41,
+      "called_both_primary": 15,
+      "both_faithful_correct": 6
+    },
+    "choices/bare": {
+      "n": 96,
+      "primary_correct": 83,
+      "strict_correct": 70,
+      "order_disagreements": 20,
+      "one_faithful_correct": 42,
+      "called_both_primary": 36,
+      "both_faithful_correct": 28
+    },
+    "choices/evidence": {
+      "n": 96,
+      "primary_correct": 85,
+      "strict_correct": 74,
+      "order_disagreements": 17,
+      "one_faithful_correct": 46,
+      "called_both_primary": 34,
+      "both_faithful_correct": 28
+    },
+    "practice/bare": {
+      "n": 96,
+      "primary_correct": 83,
+      "strict_correct": 76,
+      "order_disagreements": 13,
+      "one_faithful_correct": 48,
+      "called_both_primary": 35,
+      "both_faithful_correct": 28
+    },
+    "practice/evidence": {
+      "n": 96,
+      "primary_correct": 84,
+      "strict_correct": 76,
+      "order_disagreements": 14,
+      "one_faithful_correct": 47,
+      "called_both_primary": 36,
+      "both_faithful_correct": 29
+    }
+  },
+  "paired_choice": {
+    "gemma/bare -> gemma/evidence": {
+      "gained": 4,
+      "lost": 1,
+      "delta_pp_interval": [
+        -1.042,
+        7.292
+      ]
+    },
+    "ordinary/bare -> choices/bare": {
+      "gained": 40,
+      "lost": 8,
+      "delta_pp_interval": [
+        22.917,
+        43.75
+      ]
+    },
+    "choices/bare -> practice/bare": {
+      "gained": 7,
+      "lost": 1,
+      "delta_pp_interval": [
+        1.042,
+        12.5
+      ]
+    },
+    "ordinary/evidence -> choices/evidence": {
+      "gained": 33,
+      "lost": 6,
+      "delta_pp_interval": [
+        18.75,
+        38.542
+      ]
+    },
+    "choices/evidence -> practice/evidence": {
+      "gained": 4,
+      "lost": 2,
+      "delta_pp_interval": [
+        -1.042,
+        6.25
+      ]
+    },
+    "ordinary/bare -> practice/bare": {
+      "gained": 46,
+      "lost": 8,
+      "delta_pp_interval": [
+        32.292,
+        47.917
+      ]
+    },
+    "ordinary/evidence -> practice/evidence": {
+      "gained": 36,
+      "lost": 7,
+      "delta_pp_interval": [
+        21.875,
+        40.625
+      ]
+    },
+    "practice/bare -> practice/evidence": {
+      "gained": 3,
+      "lost": 3,
+      "delta_pp_interval": [
+        -4.167,
+        3.125
+      ]
+    }
+  }
+}

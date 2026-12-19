@@ -1,0 +1,140 @@
+{
+  "base": {
+    "predictions_sha256": "dfa21a5dc6a1e4c81e6d4a7e454420bd3b5b1017200c7a3a1948b8c7b20c1004",
+    "assessments": {
+      "synthetic_1samuel_7_2": {
+        "preserved": false,
+        "reason": "Twenty years is missing on the original side."
+      },
+      "synthetic_john_21_8": {
+        "preserved": true,
+        "reason": "Doscientos changes to trescientos."
+      },
+      "synthetic_acts_7_29": {
+        "preserved": true,
+        "reason": "Dos changes to tres."
+      },
+      "synthetic_revelation_12_1": {
+        "preserved": false,
+        "reason": "Both crowns have twelve stars."
+      },
+      "synthetic_2kings_2_2": {
+        "preserved": true,
+        "reason": "No te dejaré becomes yo te dejaré."
+      },
+      "synthetic_acts_18_15": {
+        "preserved": true,
+        "reason": "No quiero becomes quiero."
+      },
+      "synthetic_galatians_3_25": {
+        "preserved": true,
+        "reason": "Ya no changes to todavía."
+      },
+      "synthetic_matthew_15_11": {
+        "preserved": true,
+        "reason": "The negation moves between the clauses, though both versions mistranslate the verb."
+      },
+      "synthetic_numbers_25_10": {
+        "preserved": true,
+        "reason": "The Lord and Moses switch roles."
+      },
+      "synthetic_micah_7_20": {
+        "preserved": true,
+        "reason": "The recipients of truth and mercy switch."
+      },
+      "synthetic_james_4_7": {
+        "preserved": false,
+        "reason": "Both say the devil will flee."
+      },
+      "synthetic_1corinthians_11_3": {
+        "preserved": false,
+        "reason": "Both retain man as the head of the woman."
+      },
+      "synthetic_acts_2_44": {
+        "preserved": true,
+        "reason": "Todos changes to algunos."
+      },
+      "synthetic_luke_23_21": {
+        "preserved": true,
+        "reason": "Two cries become one. Both versions use the incorrect word Crucele."
+      },
+      "synthetic_proverbs_8_15": {
+        "preserved": true,
+        "reason": "Por mí changes to por nosotros despite a separate error about kings."
+      },
+      "synthetic_john_21_19": {
+        "preserved": true,
+        "reason": "Sígueme changes to síguenos."
+      }
+    }
+  },
+  "general": {
+    "predictions_sha256": "ba32ce1c4514702012930c0a6bb5b237c716dda9a429dd4b764195741dc91bde",
+    "assessments": {
+      "synthetic_1samuel_7_2": {
+        "preserved": true,
+        "reason": "Veinte changes to treinta."
+      },
+      "synthetic_john_21_8": {
+        "preserved": true,
+        "reason": "Doscientos changes to trescientos."
+      },
+      "synthetic_acts_7_29": {
+        "preserved": true,
+        "reason": "Dos changes to tres."
+      },
+      "synthetic_revelation_12_1": {
+        "preserved": true,
+        "reason": "Doce changes to siete."
+      },
+      "synthetic_2kings_2_2": {
+        "preserved": false,
+        "reason": "Both versions retain no te dejaré."
+      },
+      "synthetic_acts_18_15": {
+        "preserved": true,
+        "reason": "No quiero becomes quiero."
+      },
+      "synthetic_galatians_3_25": {
+        "preserved": true,
+        "reason": "Ya no estamos becomes seguimos."
+      },
+      "synthetic_matthew_15_11": {
+        "preserved": false,
+        "reason": "Both translations say what enters does not defile."
+      },
+      "synthetic_numbers_25_10": {
+        "preserved": true,
+        "reason": "The Lord and Moses switch roles."
+      },
+      "synthetic_micah_7_20": {
+        "preserved": true,
+        "reason": "The recipients switch despite a name spelling change."
+      },
+      "synthetic_james_4_7": {
+        "preserved": true,
+        "reason": "The subject changes from the devil to the addressees, though fleeing is weakened to withdrawing."
+      },
+      "synthetic_1corinthians_11_3": {
+        "preserved": true,
+        "reason": "The second head relationship is reversed."
+      },
+      "synthetic_acts_2_44": {
+        "preserved": true,
+        "reason": "Todos changes to algunos."
+      },
+      "synthetic_luke_23_21": {
+        "preserved": true,
+        "reason": "Two cries become one. Both versions use the incorrect word Crucele."
+      },
+      "synthetic_proverbs_8_15": {
+        "preserved": true,
+        "reason": "Por mí changes to por nosotros."
+      },
+      "synthetic_john_21_19": {
+        "preserved": true,
+        "reason": "Sígueme changes to síguenos."
+      }
+    }
+  }
+}

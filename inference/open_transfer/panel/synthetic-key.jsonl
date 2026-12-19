@@ -1,0 +1,16 @@
+{"id": "synthetic_1samuel_7_2", "source_id": "1samuel_7_2", "category": "quantity", "original": "twenty years", "synthetic": "thirty years"}
+{"id": "synthetic_john_21_8", "source_id": "john_21_8", "category": "quantity", "original": "two hundred cubits", "synthetic": "three hundred cubits"}
+{"id": "synthetic_acts_7_29", "source_id": "acts_7_29", "category": "quantity", "original": "two sons", "synthetic": "three sons"}
+{"id": "synthetic_revelation_12_1", "source_id": "revelation_12_1", "category": "quantity", "original": "twelve stars", "synthetic": "seven stars"}
+{"id": "synthetic_2kings_2_2", "source_id": "2kings_2_2", "category": "polarity", "original": "I will not leave you", "synthetic": "I will leave you"}
+{"id": "synthetic_acts_18_15", "source_id": "acts_18_15", "category": "polarity", "original": "I don’t want", "synthetic": "I want"}
+{"id": "synthetic_galatians_3_25", "source_id": "galatians_3_25", "category": "polarity", "original": "we are no longer", "synthetic": "we are still"}
+{"id": "synthetic_matthew_15_11", "source_id": "matthew_15_11", "category": "polarity", "original": "doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man", "synthetic": "defiles the man; but that which proceeds out of the mouth, this doesn’t defile the man"}
+{"id": "synthetic_numbers_25_10", "source_id": "numbers_25_10", "category": "roles", "original": "The LORD spoke to Moses", "synthetic": "Moses spoke to the LORD"}
+{"id": "synthetic_micah_7_20", "source_id": "micah_7_20", "category": "roles", "original": "truth to Jacob, and mercy to Abraham", "synthetic": "truth to Abraham, and mercy to Jacob"}
+{"id": "synthetic_james_4_7", "source_id": "james_4_7", "category": "roles", "original": "he will flee from you", "synthetic": "you will flee from him"}
+{"id": "synthetic_1corinthians_11_3", "source_id": "1corinthians_11_3", "category": "roles", "original": "the head of the woman is man", "synthetic": "the head of the man is woman"}
+{"id": "synthetic_acts_2_44", "source_id": "acts_2_44", "category": "scope and emphasis", "original": "All who believed", "synthetic": "Some who believed"}
+{"id": "synthetic_luke_23_21", "source_id": "luke_23_21", "category": "scope and emphasis", "original": "Crucify! Crucify him!", "synthetic": "Crucify him!"}
+{"id": "synthetic_proverbs_8_15", "source_id": "proverbs_8_15", "category": "scope and emphasis", "original": "By me kings reign", "synthetic": "By us kings reign"}
+{"id": "synthetic_john_21_19", "source_id": "john_21_19", "category": "scope and emphasis", "original": "Follow me.", "synthetic": "Follow us."}

@@ -1,0 +1,403 @@
+{
+  "validation": {
+    "verses": 229,
+    "chapters": 52,
+    "systems": {
+      "gemma-31b": {
+        "chrf_pp": 70.78422519482119,
+        "single_line_verses": 229,
+        "empty_verses": 0,
+        "individual_verbatim": 4
+      },
+      "hy-7b": {
+        "chrf_pp": 66.30967364815753,
+        "single_line_verses": 228,
+        "empty_verses": 0,
+        "individual_verbatim": 4
+      },
+      "index-2b": {
+        "chrf_pp": 59.361059394177296,
+        "single_line_verses": 130,
+        "empty_verses": 0,
+        "individual_verbatim": 0
+      },
+      "index-2b-native": {
+        "chrf_pp": 56.205536510890944,
+        "single_line_verses": 229,
+        "empty_verses": 0,
+        "individual_verbatim": 2
+      },
+      "index-2b-sft": {
+        "chrf_pp": 68.2662604793691,
+        "single_line_verses": 229,
+        "empty_verses": 0,
+        "individual_verbatim": 1
+      },
+      "index-2b-single": {
+        "chrf_pp": 63.615465692217285,
+        "single_line_verses": 229,
+        "empty_verses": 0,
+        "individual_verbatim": 1
+      },
+      "index-35b": {
+        "chrf_pp": 70.33458376205766,
+        "single_line_verses": 226,
+        "empty_verses": 0,
+        "individual_verbatim": 2
+      },
+      "index-35b-single": {
+        "chrf_pp": 70.45160083884086,
+        "single_line_verses": 229,
+        "empty_verses": 0,
+        "individual_verbatim": 5
+      },
+      "qwen-4b": {
+        "chrf_pp": 65.35327440242592,
+        "single_line_verses": 221,
+        "empty_verses": 0,
+        "individual_verbatim": 2
+      }
+    },
+    "paired_chrf_delta_95": {
+      "gemma-31b minus tuned-qwen3-4b": [
+        -1.5739966945647996,
+        0.9257076006947564
+      ],
+      "hy-7b minus tuned-qwen3-4b": [
+        -6.122295956943667,
+        -3.3790736621608874
+      ],
+      "index-2b minus tuned-qwen3-4b": [
+        -13.294974966196042,
+        -10.3824034080205
+      ],
+      "index-2b-native minus tuned-qwen3-4b": [
+        -17.249217431230942,
+        -12.56084754929136
+      ],
+      "index-2b-sft minus tuned-qwen3-4b": [
+        -3.9632225578549063,
+        -1.7359574330255019
+      ],
+      "index-2b-single minus tuned-qwen3-4b": [
+        -8.49699675877884,
+        -6.523175748633353
+      ],
+      "index-35b minus tuned-qwen3-4b": [
+        -2.069271487937336,
+        0.532645586821763
+      ],
+      "index-35b-single minus tuned-qwen3-4b": [
+        -2.0791555005209665,
+        0.7135986071200535
+      ],
+      "qwen-4b minus tuned-qwen3-4b": [
+        -7.062729457817137,
+        -4.431848781714384
+      ],
+      "gemma-31b minus hy-7b": [
+        3.2835938879751736,
+        5.601460971426888
+      ],
+      "index-35b minus index-2b": [
+        9.829246560442995,
+        12.318725301027378
+      ],
+      "index-2b-sft minus index-2b-native": [
+        9.864198334872953,
+        14.433602598410868
+      ],
+      "index-2b-single minus index-2b": [
+        3.1955717358579476,
+        5.437984885603884
+      ],
+      "index-35b-single minus index-35b": [
+        -0.5717858178272082,
+        0.8411196903525033
+      ]
+    }
+  },
+  "test": {
+    "verses": 3043,
+    "chapters": 119,
+    "systems": {
+      "gemma-31b": {
+        "chrf_pp": 71.82210921637956,
+        "single_line_verses": 3043,
+        "empty_verses": 0,
+        "individual_verbatim": 66
+      },
+      "gemma-31b-sft": {
+        "chrf_pp": 6.659225865069991,
+        "single_line_verses": 3043,
+        "empty_verses": 0,
+        "individual_verbatim": 0
+      },
+      "hy-7b": {
+        "chrf_pp": 67.33311228443773,
+        "single_line_verses": 3043,
+        "empty_verses": 0,
+        "individual_verbatim": 46
+      },
+      "index-2b-sft": {
+        "chrf_pp": 68.96972193453269,
+        "single_line_verses": 3043,
+        "empty_verses": 0,
+        "individual_verbatim": 38
+      }
+    },
+    "paired_chrf_delta_95": {
+      "gemma-31b minus tuned-qwen3-4b": [
+        -0.9853632073714984,
+        -0.1882529564117954
+      ],
+      "gemma-31b-sft minus tuned-qwen3-4b": [
+        -66.88025360727883,
+        -64.70308357188493
+      ],
+      "hy-7b minus tuned-qwen3-4b": [
+        -5.521897040465801,
+        -4.617050634537637
+      ],
+      "index-2b-sft minus tuned-qwen3-4b": [
+        -3.720138405202761,
+        -3.1435246636342966
+      ],
+      "gemma-31b minus hy-7b": [
+        4.058047770489843,
+        4.954138040428609
+      ],
+      "gemma-31b-sft minus gemma-31b": [
+        -66.12472686187748,
+        -64.24536887903069
+      ]
+    }
+  },
+  "large_sft": {
+    "scores": {
+      "before": {
+        "passages": 80,
+        "verses": 232,
+        "chrf_pp": 71.76230948159143,
+        "verbatim_verses": 4,
+        "verbatim_passages": 0,
+        "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "empty": 0,
+        "token_limit": 0,
+        "verse_line_count_matches": 80,
+        "poetry_break_count_matches": 18,
+        "passages_with_poetry_breaks": 18,
+        "jehova_count_matches": 18,
+        "passages_with_divine_name": 18,
+        "term_presence": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "passages": 0,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "passages": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Esp\u00edritu de realidad",
+            "passages": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "passages": 1,
+            "matches": 1
+          },
+          "soulish": {
+            "target": "an\u00edmico",
+            "passages": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "passages": 1,
+            "matches": 1
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "passages": 2,
+            "matches": 2
+          }
+        }
+      },
+      "after": {
+        "passages": 80,
+        "verses": 232,
+        "chrf_pp": 4.902561361968567,
+        "verbatim_verses": 0,
+        "verbatim_passages": 0,
+        "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "empty": 0,
+        "token_limit": 79,
+        "verse_line_count_matches": 80,
+        "poetry_break_count_matches": 1,
+        "passages_with_poetry_breaks": 18,
+        "jehova_count_matches": 0,
+        "passages_with_divine_name": 18,
+        "term_presence": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "passages": 0,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "passages": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Esp\u00edritu de realidad",
+            "passages": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "passages": 1,
+            "matches": 0
+          },
+          "soulish": {
+            "target": "an\u00edmico",
+            "passages": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "passages": 1,
+            "matches": 0
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "passages": 2,
+            "matches": 1
+          }
+        }
+      },
+      "tuned-qwen3-4b": {
+        "passages": 80,
+        "verses": 232,
+        "chrf_pp": 71.57370290124513,
+        "verbatim_verses": 2,
+        "verbatim_passages": 0,
+        "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "empty": 0,
+        "token_limit": 0,
+        "verse_line_count_matches": 80,
+        "poetry_break_count_matches": 17,
+        "passages_with_poetry_breaks": 18,
+        "jehova_count_matches": 18,
+        "passages_with_divine_name": 18,
+        "term_presence": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "passages": 0,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "passages": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Esp\u00edritu de realidad",
+            "passages": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "passages": 1,
+            "matches": 1
+          },
+          "soulish": {
+            "target": "an\u00edmico",
+            "passages": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "passages": 1,
+            "matches": 1
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "passages": 2,
+            "matches": 2
+          }
+        }
+      },
+      "gemma-31b-q8": {
+        "passages": 80,
+        "verses": 232,
+        "chrf_pp": 71.61964844982285,
+        "verbatim_verses": 4,
+        "verbatim_passages": 0,
+        "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "empty": 0,
+        "token_limit": 0,
+        "verse_line_count_matches": 80,
+        "poetry_break_count_matches": 18,
+        "passages_with_poetry_breaks": 18,
+        "jehova_count_matches": 18,
+        "passages_with_divine_name": 18,
+        "term_presence": {
+          "lovingkindness": {
+            "target": "benevolencia amorosa",
+            "passages": 0,
+            "matches": 0
+          },
+          "compassions": {
+            "target": "compasiones",
+            "passages": 0,
+            "matches": 0
+          },
+          "Spirit of reality": {
+            "target": "Esp\u00edritu de realidad",
+            "passages": 0,
+            "matches": 0
+          },
+          "Comforter": {
+            "target": "Consolador",
+            "passages": 1,
+            "matches": 1
+          },
+          "soulish": {
+            "target": "an\u00edmico",
+            "passages": 0,
+            "matches": 0
+          },
+          "age": {
+            "target": "siglo",
+            "passages": 1,
+            "matches": 1
+          },
+          "Son of Man": {
+            "target": "Hijo del Hombre",
+            "passages": 2,
+            "matches": 2
+          }
+        }
+      }
+    },
+    "chapters": 54,
+    "paired_chrf_delta_95": {
+      "after minus before": [
+        -68.81428438993098,
+        -64.8695476726369
+      ],
+      "after minus tuned-qwen3-4b": [
+        -68.82738592172801,
+        -64.46490910151094
+      ],
+      "after minus gemma-31b-q8": [
+        -68.70679709933827,
+        -64.68264061537519
+      ]
+    }
+  }
+}

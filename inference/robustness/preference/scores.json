@@ -1,0 +1,163 @@
+{
+  "checkpoint": "runs/preference-01/checkpoint",
+  "split": "validation",
+  "format": "passage",
+  "retrieval": false,
+  "split_sha256": "7e79d3b881b04606c3ba964c09420ede9eb2e9137deb7f3c4c5affb19914d8c8",
+  "all": {
+    "passages": 975,
+    "verses": 2785,
+    "chrf_pp": 71.21325487176838,
+    "verbatim_verses": 71,
+    "verbatim_passages": 2,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+    "empty": 0,
+    "token_limit": 0,
+    "verse_line_count_matches": 974,
+    "poetry_break_count_matches": 279,
+    "passages_with_poetry_breaks": 296,
+    "jehova_count_matches": 336,
+    "passages_with_divine_name": 340,
+    "term_presence": {
+      "lovingkindness": {
+        "target": "benevolencia amorosa",
+        "passages": 18,
+        "matches": 18
+      },
+      "compassions": {
+        "target": "compasiones",
+        "passages": 1,
+        "matches": 1
+      },
+      "Spirit of reality": {
+        "target": "Esp\u00edritu de realidad",
+        "passages": 0,
+        "matches": 0
+      },
+      "Comforter": {
+        "target": "Consolador",
+        "passages": 0,
+        "matches": 0
+      },
+      "soulish": {
+        "target": "an\u00edmico",
+        "passages": 0,
+        "matches": 0
+      },
+      "age": {
+        "target": "siglo",
+        "passages": 2,
+        "matches": 2
+      },
+      "Son of Man": {
+        "target": "Hijo del Hombre",
+        "passages": 6,
+        "matches": 6
+      }
+    }
+  },
+  "OT": {
+    "passages": 737,
+    "verses": 2108,
+    "chrf_pp": 72.10297802946806,
+    "verbatim_verses": 60,
+    "verbatim_passages": 2,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+    "empty": 0,
+    "token_limit": 0,
+    "verse_line_count_matches": 736,
+    "poetry_break_count_matches": 279,
+    "passages_with_poetry_breaks": 296,
+    "jehova_count_matches": 336,
+    "passages_with_divine_name": 340,
+    "term_presence": {
+      "lovingkindness": {
+        "target": "benevolencia amorosa",
+        "passages": 18,
+        "matches": 18
+      },
+      "compassions": {
+        "target": "compasiones",
+        "passages": 1,
+        "matches": 1
+      },
+      "Spirit of reality": {
+        "target": "Esp\u00edritu de realidad",
+        "passages": 0,
+        "matches": 0
+      },
+      "Comforter": {
+        "target": "Consolador",
+        "passages": 0,
+        "matches": 0
+      },
+      "soulish": {
+        "target": "an\u00edmico",
+        "passages": 0,
+        "matches": 0
+      },
+      "age": {
+        "target": "siglo",
+        "passages": 0,
+        "matches": 0
+      },
+      "Son of Man": {
+        "target": "Hijo del Hombre",
+        "passages": 1,
+        "matches": 1
+      }
+    }
+  },
+  "NT": {
+    "passages": 238,
+    "verses": 677,
+    "chrf_pp": 68.11955828511071,
+    "verbatim_verses": 11,
+    "verbatim_passages": 0,
+    "metric": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+    "empty": 0,
+    "token_limit": 0,
+    "verse_line_count_matches": 238,
+    "poetry_break_count_matches": 0,
+    "passages_with_poetry_breaks": 0,
+    "jehova_count_matches": 0,
+    "passages_with_divine_name": 0,
+    "term_presence": {
+      "lovingkindness": {
+        "target": "benevolencia amorosa",
+        "passages": 0,
+        "matches": 0
+      },
+      "compassions": {
+        "target": "compasiones",
+        "passages": 0,
+        "matches": 0
+      },
+      "Spirit of reality": {
+        "target": "Esp\u00edritu de realidad",
+        "passages": 0,
+        "matches": 0
+      },
+      "Comforter": {
+        "target": "Consolador",
+        "passages": 0,
+        "matches": 0
+      },
+      "soulish": {
+        "target": "an\u00edmico",
+        "passages": 0,
+        "matches": 0
+      },
+      "age": {
+        "target": "siglo",
+        "passages": 2,
+        "matches": 2
+      },
+      "Son of Man": {
+        "target": "Hijo del Hombre",
+        "passages": 5,
+        "matches": 5
+      }
+    }
+  }
+}

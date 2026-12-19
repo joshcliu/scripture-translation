@@ -1,0 +1,14 @@
+{
+  "marked-retrieval minus marked-plain": [
+    0.24099689022929205,
+    0.6382832076317303
+  ],
+  "marked-plain minus passage-plain": [
+    0.4414899530675928,
+    0.9457976526303356
+  ],
+  "passage-retrieval minus passage-plain": [
+    -0.08708061983300971,
+    0.4255872421496468
+  ]
+}
